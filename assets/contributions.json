@@ -1,17 +1,45 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-11-28T05:52:05Z",
+  "generated": "2026-11-28T19:26:30Z",
   "excludes_own_repos": true,
-  "merged": 40,
-  "in_review": 78,
+  "merged": 44,
+  "in_review": 74,
   "repo_count": 32,
   "all_prs_including_own": 149,
   "repos": [
     {
       "repo": "openlit/openlit",
-      "merged": 6,
-      "open": 14,
+      "merged": 10,
+      "open": 10,
       "prs": [
+        {
+          "number": 1986,
+          "title": "fix(go/openai): record finish reasons on streams that end with a usage chunk",
+          "url": "https://github.com/openlit/openlit/pull/1986",
+          "state": "merged",
+          "updated": "2026-11-28"
+        },
+        {
+          "number": 1815,
+          "title": "fix(ai21): report cache read and cache creation tokens",
+          "url": "https://github.com/openlit/openlit/pull/1815",
+          "state": "merged",
+          "updated": "2026-11-28"
+        },
+        {
+          "number": 1812,
+          "title": "fix(azure-ai-inference): report reasoning tokens from usage",
+          "url": "https://github.com/openlit/openlit/pull/1812",
+          "state": "merged",
+          "updated": "2026-11-28"
+        },
+        {
+          "number": 1811,
+          "title": "fix(vertexai): report reasoning tokens from thoughtsTokenCount",
+          "url": "https://github.com/openlit/openlit/pull/1811",
+          "state": "merged",
+          "updated": "2026-11-28"
+        },
         {
           "number": 2008,
           "title": "fix(python-sdk): keep reasoning_content for Gradient chat completions",
@@ -62,13 +90,6 @@
           "updated": "2026-11-22"
         },
         {
-          "number": 1986,
-          "title": "fix(go/openai): record finish reasons on streams that end with a usage chunk",
-          "url": "https://github.com/openlit/openlit/pull/1986",
-          "state": "open",
-          "updated": "2026-11-22"
-        },
-        {
           "number": 1757,
           "title": "fix(typescript): report the streamed Anthropic output token total",
           "url": "https://github.com/openlit/openlit/pull/1757",
@@ -83,30 +104,9 @@
           "updated": "2026-11-07"
         },
         {
-          "number": 1815,
-          "title": "fix(ai21): report cache read and cache creation tokens",
-          "url": "https://github.com/openlit/openlit/pull/1815",
-          "state": "open",
-          "updated": "2026-10-20"
-        },
-        {
           "number": 1813,
           "title": "fix(mistral): report cached prompt and cache creation tokens",
           "url": "https://github.com/openlit/openlit/pull/1813",
-          "state": "open",
-          "updated": "2026-10-20"
-        },
-        {
-          "number": 1812,
-          "title": "fix(azure-ai-inference): report reasoning tokens from usage",
-          "url": "https://github.com/openlit/openlit/pull/1812",
-          "state": "open",
-          "updated": "2026-10-20"
-        },
-        {
-          "number": 1811,
-          "title": "fix(vertexai): report reasoning tokens from thoughtsTokenCount",
-          "url": "https://github.com/openlit/openlit/pull/1811",
           "state": "open",
           "updated": "2026-10-20"
         },
@@ -381,17 +381,24 @@
       "open": 2,
       "prs": [
         {
-          "number": 2935,
-          "title": "Keep litellm model and provider attributes when token counts are missing",
-          "url": "https://github.com/pydantic/logfire/pull/2935",
-          "state": "merged",
-          "updated": "2026-11-27"
+          "number": 2936,
+          "title": "Record the prompt of legacy OpenAI completions as gen_ai.input.messages",
+          "url": "https://github.com/pydantic/logfire/pull/2936",
+          "state": "open",
+          "updated": "2026-11-28"
         },
         {
           "number": 2934,
           "title": "Set gen_ai.operation.name and cache read tokens on OpenAI Agents generation spans",
           "url": "https://github.com/pydantic/logfire/pull/2934",
           "state": "open",
+          "updated": "2026-11-28"
+        },
+        {
+          "number": 2935,
+          "title": "Keep litellm model and provider attributes when token counts are missing",
+          "url": "https://github.com/pydantic/logfire/pull/2935",
+          "state": "merged",
           "updated": "2026-11-27"
         },
         {
@@ -420,13 +427,6 @@
           "title": "Set gen_ai.provider.name on OpenAI Agents spans",
           "url": "https://github.com/pydantic/logfire/pull/2906",
           "state": "merged",
-          "updated": "2026-11-26"
-        },
-        {
-          "number": 2936,
-          "title": "Record the prompt of legacy OpenAI completions as gen_ai.input.messages",
-          "url": "https://github.com/pydantic/logfire/pull/2936",
-          "state": "open",
           "updated": "2026-11-26"
         }
       ],
