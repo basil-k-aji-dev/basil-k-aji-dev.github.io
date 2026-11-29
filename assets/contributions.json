@@ -1,17 +1,31 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-11-29T05:01:09Z",
+  "generated": "2026-11-29T19:49:02Z",
   "excludes_own_repos": true,
-  "merged": 44,
-  "in_review": 74,
+  "merged": 46,
+  "in_review": 72,
   "repo_count": 32,
   "all_prs_including_own": 149,
   "repos": [
     {
       "repo": "openlit/openlit",
-      "merged": 10,
-      "open": 10,
+      "merged": 12,
+      "open": 8,
       "prs": [
+        {
+          "number": 2007,
+          "title": "fix(python-sdk): report prompt-cache tokens for Gradient chat spans",
+          "url": "https://github.com/openlit/openlit/pull/2007",
+          "state": "merged",
+          "updated": "2026-11-29"
+        },
+        {
+          "number": 1980,
+          "title": "docs(gpu-collector): document CAP_SYS_PTRACE for cross-user CUDA library discovery",
+          "url": "https://github.com/openlit/openlit/pull/1980",
+          "state": "merged",
+          "updated": "2026-11-29"
+        },
         {
           "number": 1986,
           "title": "fix(go/openai): record finish reasons on streams that end with a usage chunk",
@@ -48,13 +62,6 @@
           "updated": "2026-11-25"
         },
         {
-          "number": 2007,
-          "title": "fix(python-sdk): report prompt-cache tokens for Gradient chat spans",
-          "url": "https://github.com/openlit/openlit/pull/2007",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
           "number": 1988,
           "title": "fix(go-sdk): set error.type on the span of a failed non-streaming call",
           "url": "https://github.com/openlit/openlit/pull/1988",
@@ -65,13 +72,6 @@
           "number": 1981,
           "title": "fix(openai-agents): keep create_agent instructions out of traces when the SDK excludes sensitive data",
           "url": "https://github.com/openlit/openlit/pull/1981",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 1980,
-          "title": "docs(gpu-collector): document CAP_SYS_PTRACE for cross-user CUDA library discovery",
-          "url": "https://github.com/openlit/openlit/pull/1980",
           "state": "open",
           "updated": "2026-11-24"
         },
