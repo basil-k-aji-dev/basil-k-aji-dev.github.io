@@ -1,17 +1,31 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-11-30T05:41:07Z",
+  "generated": "2026-12-01T00:49:02Z",
   "excludes_own_repos": true,
-  "merged": 46,
-  "in_review": 72,
+  "merged": 51,
+  "in_review": 67,
   "repo_count": 32,
   "all_prs_including_own": 149,
   "repos": [
     {
       "repo": "openlit/openlit",
-      "merged": 12,
-      "open": 8,
+      "merged": 14,
+      "open": 6,
       "prs": [
+        {
+          "number": 2008,
+          "title": "fix(python-sdk): keep reasoning_content for Gradient chat completions",
+          "url": "https://github.com/openlit/openlit/pull/2008",
+          "state": "merged",
+          "updated": "2026-11-30"
+        },
+        {
+          "number": 1810,
+          "title": "fix(google-ai): keep reasoning and cache token counts on streaming calls",
+          "url": "https://github.com/openlit/openlit/pull/1810",
+          "state": "merged",
+          "updated": "2026-11-30"
+        },
         {
           "number": 2007,
           "title": "fix(python-sdk): report prompt-cache tokens for Gradient chat spans",
@@ -53,13 +67,6 @@
           "url": "https://github.com/openlit/openlit/pull/1811",
           "state": "merged",
           "updated": "2026-11-28"
-        },
-        {
-          "number": 2008,
-          "title": "fix(python-sdk): keep reasoning_content for Gradient chat completions",
-          "url": "https://github.com/openlit/openlit/pull/2008",
-          "state": "open",
-          "updated": "2026-11-25"
         },
         {
           "number": 1988,
@@ -107,13 +114,6 @@
           "number": 1813,
           "title": "fix(mistral): report cached prompt and cache creation tokens",
           "url": "https://github.com/openlit/openlit/pull/1813",
-          "state": "open",
-          "updated": "2026-10-20"
-        },
-        {
-          "number": 1810,
-          "title": "fix(google-ai): keep reasoning and cache token counts on streaming calls",
-          "url": "https://github.com/openlit/openlit/pull/1810",
           "state": "open",
           "updated": "2026-10-20"
         },
@@ -377,22 +377,22 @@
     },
     {
       "repo": "pydantic/logfire",
-      "merged": 5,
-      "open": 2,
+      "merged": 7,
+      "open": 0,
       "prs": [
         {
           "number": 2936,
           "title": "Record the prompt of legacy OpenAI completions as gen_ai.input.messages",
           "url": "https://github.com/pydantic/logfire/pull/2936",
-          "state": "open",
-          "updated": "2026-11-28"
+          "state": "merged",
+          "updated": "2026-11-30"
         },
         {
           "number": 2934,
           "title": "Set gen_ai.operation.name and cache read tokens on OpenAI Agents generation spans",
           "url": "https://github.com/pydantic/logfire/pull/2934",
-          "state": "open",
-          "updated": "2026-11-28"
+          "state": "merged",
+          "updated": "2026-11-30"
         },
         {
           "number": 2935,
@@ -434,9 +434,16 @@
     },
     {
       "repo": "microsoft/semantic-kernel",
-      "merged": 0,
-      "open": 7,
+      "merged": 1,
+      "open": 6,
       "prs": [
+        {
+          "number": 14875,
+          "title": "Python: report the effective settings model id on every streamed OpenAI chunk",
+          "url": "https://github.com/microsoft/semantic-kernel/pull/14875",
+          "state": "merged",
+          "updated": "2026-11-30"
+        },
         {
           "number": 14877,
           "title": "Python: record the finish reason value, not its enum repr, in model diagnostics",
@@ -448,13 +455,6 @@
           "number": 14876,
           "title": "Python: record zero-valued settings and token counts in model diagnostics",
           "url": "https://github.com/microsoft/semantic-kernel/pull/14876",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 14875,
-          "title": "Python: use the service model id for the OpenAI streaming usage chunk",
-          "url": "https://github.com/microsoft/semantic-kernel/pull/14875",
           "state": "open",
           "updated": "2026-11-25"
         },
