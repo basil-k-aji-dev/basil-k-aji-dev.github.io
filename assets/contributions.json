@@ -1,17 +1,73 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-01T00:49:02Z",
+  "generated": "2026-12-02T09:57:34Z",
   "excludes_own_repos": true,
-  "merged": 51,
-  "in_review": 67,
+  "merged": 54,
+  "in_review": 81,
   "repo_count": 32,
-  "all_prs_including_own": 149,
+  "all_prs_including_own": 166,
   "repos": [
     {
       "repo": "openlit/openlit",
       "merged": 14,
-      "open": 6,
+      "open": 14,
       "prs": [
+        {
+          "number": 2075,
+          "title": "fix(openai): keep usage and status on Responses streams that end incomplete or failed",
+          "url": "https://github.com/openlit/openlit/pull/2075",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 2073,
+          "title": "fix(openai): record max_completion_tokens as gen_ai.request.max_tokens",
+          "url": "https://github.com/openlit/openlit/pull/2073",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 2071,
+          "title": "fix(openai): record reasoning tokens on chat completion spans",
+          "url": "https://github.com/openlit/openlit/pull/2071",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 2067,
+          "title": "fix(cohere): record the SDK's camelCase request parameters",
+          "url": "https://github.com/openlit/openlit/pull/2067",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 2065,
+          "title": "fix(mistral): read the SDK's camelCase request parameters",
+          "url": "https://github.com/openlit/openlit/pull/2065",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 2069,
+          "title": "fix(cohere): record the response id from responseId",
+          "url": "https://github.com/openlit/openlit/pull/2069",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2063,
+          "title": "fix(mistral): record tool calls from non-streaming chat responses",
+          "url": "https://github.com/openlit/openlit/pull/2063",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2061,
+          "title": "fix(mistral): use the token usage Mistral reports on streamed chat",
+          "url": "https://github.com/openlit/openlit/pull/2061",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
         {
           "number": 2008,
           "title": "fix(python-sdk): keep reasoning_content for Gradient chat completions",
@@ -153,13 +209,34 @@
           "updated": "2026-10-13"
         }
       ],
-      "total": 20
+      "total": 28
     },
     {
       "repo": "alibaba/open-code-review",
       "merged": 8,
-      "open": 2,
+      "open": 5,
       "prs": [
+        {
+          "number": 2148,
+          "title": "fix(config): mask MCP env and header values echoed by ocr config set",
+          "url": "https://github.com/alibaba/open-code-review/pull/2148",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2147,
+          "title": "fix(examples): post Codeup findings when ocr review is incomplete, and don't report them as clean",
+          "url": "https://github.com/alibaba/open-code-review/pull/2147",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2146,
+          "title": "fix(gitflic_ci): don't post a check mark on a failed or partial review",
+          "url": "https://github.com/alibaba/open-code-review/pull/2146",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
         {
           "number": 1873,
           "title": "fix(llm): fold tool calls from extra choices into the first choice",
@@ -231,13 +308,112 @@
           "updated": "2026-09-14"
         }
       ],
-      "total": 10
+      "total": 13
+    },
+    {
+      "repo": "pydantic/logfire",
+      "merged": 9,
+      "open": 3,
+      "prs": [
+        {
+          "number": 2976,
+          "title": "Record cache read and write tokens on litellm spans",
+          "url": "https://github.com/pydantic/logfire/pull/2976",
+          "state": "merged",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2974,
+          "title": "Don't label OpenAI Agents LiteLLM generation spans as OpenAI",
+          "url": "https://github.com/pydantic/logfire/pull/2974",
+          "state": "merged",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2977,
+          "title": "Set gen_ai.operation.name on litellm chat spans",
+          "url": "https://github.com/pydantic/logfire/pull/2977",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2975,
+          "title": "Record reasoning from chat completions as reasoning parts in gen_ai.output.messages",
+          "url": "https://github.com/pydantic/logfire/pull/2975",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2973,
+          "title": "Set gen_ai.request parameters on OpenAI Agents generation spans",
+          "url": "https://github.com/pydantic/logfire/pull/2973",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 2936,
+          "title": "Record the prompt of legacy OpenAI completions as gen_ai.input.messages",
+          "url": "https://github.com/pydantic/logfire/pull/2936",
+          "state": "merged",
+          "updated": "2026-11-30"
+        },
+        {
+          "number": 2934,
+          "title": "Set gen_ai.operation.name and cache read tokens on OpenAI Agents generation spans",
+          "url": "https://github.com/pydantic/logfire/pull/2934",
+          "state": "merged",
+          "updated": "2026-11-30"
+        },
+        {
+          "number": 2935,
+          "title": "Keep litellm model and provider attributes when token counts are missing",
+          "url": "https://github.com/pydantic/logfire/pull/2935",
+          "state": "merged",
+          "updated": "2026-11-27"
+        },
+        {
+          "number": 2909,
+          "title": "Record error.type on failed non-streaming LLM requests",
+          "url": "https://github.com/pydantic/logfire/pull/2909",
+          "state": "merged",
+          "updated": "2026-11-26"
+        },
+        {
+          "number": 2908,
+          "title": "Recognise gpt-5, o-series and chatgpt model names as OpenAI",
+          "url": "https://github.com/pydantic/logfire/pull/2908",
+          "state": "merged",
+          "updated": "2026-11-26"
+        },
+        {
+          "number": 2907,
+          "title": "Set gen_ai.provider.name on litellm spans",
+          "url": "https://github.com/pydantic/logfire/pull/2907",
+          "state": "merged",
+          "updated": "2026-11-26"
+        },
+        {
+          "number": 2906,
+          "title": "Set gen_ai.provider.name on OpenAI Agents spans",
+          "url": "https://github.com/pydantic/logfire/pull/2906",
+          "state": "merged",
+          "updated": "2026-11-26"
+        }
+      ],
+      "total": 12
     },
     {
       "repo": "traceloop/openllmetry-js",
       "merged": 0,
       "open": 10,
       "prs": [
+        {
+          "number": 1048,
+          "title": "fix(instrumentation-llamaindex): end the span when a streaming call fails or is abandoned",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1048",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
         {
           "number": 1050,
           "title": "fix(traceloop-sdk): end workflow, task, agent and tool spans when the function fails",
@@ -249,13 +425,6 @@
           "number": 1049,
           "title": "fix(instrumentation-anthropic): rebuild streamed tool_use arguments and thinking text",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1049",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 1048,
-          "title": "fix(instrumentation-llamaindex): end the span when a streaming call fails or is abandoned",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1048",
           "state": "open",
           "updated": "2026-11-25"
         },
@@ -317,6 +486,13 @@
       "open": 8,
       "prs": [
         {
+          "number": 4741,
+          "title": "fix(together): record request parameters on chat and completion spans",
+          "url": "https://github.com/traceloop/openllmetry/pull/4741",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
           "number": 4749,
           "title": "fix(ollama): record request options on the span",
           "url": "https://github.com/traceloop/openllmetry/pull/4749",
@@ -359,13 +535,6 @@
           "updated": "2026-11-24"
         },
         {
-          "number": 4741,
-          "title": "fix(together): record request parameters on chat and completion spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4741",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
           "number": 4470,
           "title": "fix(qdrant): restore search instrumentation on qdrant-client >= 1.12",
           "url": "https://github.com/traceloop/openllmetry/pull/4470",
@@ -376,67 +545,17 @@
       "total": 8
     },
     {
-      "repo": "pydantic/logfire",
-      "merged": 7,
-      "open": 0,
-      "prs": [
-        {
-          "number": 2936,
-          "title": "Record the prompt of legacy OpenAI completions as gen_ai.input.messages",
-          "url": "https://github.com/pydantic/logfire/pull/2936",
-          "state": "merged",
-          "updated": "2026-11-30"
-        },
-        {
-          "number": 2934,
-          "title": "Set gen_ai.operation.name and cache read tokens on OpenAI Agents generation spans",
-          "url": "https://github.com/pydantic/logfire/pull/2934",
-          "state": "merged",
-          "updated": "2026-11-30"
-        },
-        {
-          "number": 2935,
-          "title": "Keep litellm model and provider attributes when token counts are missing",
-          "url": "https://github.com/pydantic/logfire/pull/2935",
-          "state": "merged",
-          "updated": "2026-11-27"
-        },
-        {
-          "number": 2909,
-          "title": "Record error.type on failed non-streaming LLM requests",
-          "url": "https://github.com/pydantic/logfire/pull/2909",
-          "state": "merged",
-          "updated": "2026-11-26"
-        },
-        {
-          "number": 2908,
-          "title": "Recognise gpt-5, o-series and chatgpt model names as OpenAI",
-          "url": "https://github.com/pydantic/logfire/pull/2908",
-          "state": "merged",
-          "updated": "2026-11-26"
-        },
-        {
-          "number": 2907,
-          "title": "Set gen_ai.provider.name on litellm spans",
-          "url": "https://github.com/pydantic/logfire/pull/2907",
-          "state": "merged",
-          "updated": "2026-11-26"
-        },
-        {
-          "number": 2906,
-          "title": "Set gen_ai.provider.name on OpenAI Agents spans",
-          "url": "https://github.com/pydantic/logfire/pull/2906",
-          "state": "merged",
-          "updated": "2026-11-26"
-        }
-      ],
-      "total": 7
-    },
-    {
       "repo": "microsoft/semantic-kernel",
       "merged": 1,
       "open": 6,
       "prs": [
+        {
+          "number": 14872,
+          "title": "Python: allow non-string Azure AI Inference embedding extra_parameters",
+          "url": "https://github.com/microsoft/semantic-kernel/pull/14872",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
         {
           "number": 14875,
           "title": "Python: report the effective settings model id on every streamed OpenAI chunk",
@@ -469,13 +588,6 @@
           "number": 14873,
           "title": "Python: set ai_model_id on non-streaming Azure AI Inference responses",
           "url": "https://github.com/microsoft/semantic-kernel/pull/14873",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 14872,
-          "title": "Python: allow non-string Azure AI Inference embedding extra_parameters",
-          "url": "https://github.com/microsoft/semantic-kernel/pull/14872",
           "state": "open",
           "updated": "2026-11-25"
         },
@@ -540,6 +652,49 @@
       "total": 6
     },
     {
+      "repo": "tigerless-labs/autoharness",
+      "merged": 4,
+      "open": 1,
+      "prs": [
+        {
+          "number": 321,
+          "title": "fix(session-start): skip a skill with an unreadable sidecar in the archive pass",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/321",
+          "state": "open",
+          "updated": "2026-12-01"
+        },
+        {
+          "number": 308,
+          "title": "fix(promoter): carry use and view counts to the umbrella on absorb",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/308",
+          "state": "merged",
+          "updated": "2026-11-09"
+        },
+        {
+          "number": 193,
+          "title": "fix(intent_queue): serialize appends so a large intent cannot tear",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/193",
+          "state": "merged",
+          "updated": "2026-10-09"
+        },
+        {
+          "number": 192,
+          "title": "fix(capture): seek past the offset instead of reading the whole transcript",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/192",
+          "state": "merged",
+          "updated": "2026-10-06"
+        },
+        {
+          "number": 169,
+          "title": "fix(dispatch): guard the 3.11 floor before the module-level import chain",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/169",
+          "state": "merged",
+          "updated": "2026-09-30"
+        }
+      ],
+      "total": 5
+    },
+    {
       "repo": "braintrustdata/braintrust-sdk-javascript",
       "merged": 0,
       "open": 5,
@@ -581,42 +736,6 @@
         }
       ],
       "total": 5
-    },
-    {
-      "repo": "tigerless-labs/autoharness",
-      "merged": 4,
-      "open": 0,
-      "prs": [
-        {
-          "number": 308,
-          "title": "fix(promoter): carry use and view counts to the umbrella on absorb",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/308",
-          "state": "merged",
-          "updated": "2026-11-09"
-        },
-        {
-          "number": 193,
-          "title": "fix(intent_queue): serialize appends so a large intent cannot tear",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/193",
-          "state": "merged",
-          "updated": "2026-10-09"
-        },
-        {
-          "number": 192,
-          "title": "fix(capture): seek past the offset instead of reading the whole transcript",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/192",
-          "state": "merged",
-          "updated": "2026-10-06"
-        },
-        {
-          "number": 169,
-          "title": "fix(dispatch): guard the 3.11 floor before the module-level import chain",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/169",
-          "state": "merged",
-          "updated": "2026-09-30"
-        }
-      ],
-      "total": 4
     },
     {
       "repo": "BerriAI/litellm",
@@ -750,29 +869,29 @@
     },
     {
       "repo": "comet-ml/opik",
-      "merged": 0,
-      "open": 3,
+      "merged": 1,
+      "open": 2,
       "prs": [
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
+        },
         {
           "number": 9768,
           "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
           "url": "https://github.com/comet-ml/opik/pull/9768",
           "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "open",
-          "updated": "2026-11-24"
+          "updated": "2026-12-01"
         },
         {
           "number": 9764,
           "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
           "url": "https://github.com/comet-ml/opik/pull/9764",
           "state": "open",
-          "updated": "2026-11-24"
+          "updated": "2026-12-01"
         }
       ],
       "total": 3
