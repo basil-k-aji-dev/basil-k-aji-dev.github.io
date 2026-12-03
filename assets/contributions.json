@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-02T09:57:34Z",
+  "generated": "2026-12-03T14:19:15Z",
   "excludes_own_repos": true,
-  "merged": 54,
-  "in_review": 81,
+  "merged": 55,
+  "in_review": 80,
   "repo_count": 32,
   "all_prs_including_own": 166,
   "repos": [
@@ -312,9 +312,16 @@
     },
     {
       "repo": "pydantic/logfire",
-      "merged": 9,
-      "open": 3,
+      "merged": 10,
+      "open": 2,
       "prs": [
+        {
+          "number": 2975,
+          "title": "Record reasoning from chat completions as reasoning parts in gen_ai.output.messages",
+          "url": "https://github.com/pydantic/logfire/pull/2975",
+          "state": "merged",
+          "updated": "2026-12-02"
+        },
         {
           "number": 2976,
           "title": "Record cache read and write tokens on litellm spans",
@@ -333,13 +340,6 @@
           "number": 2977,
           "title": "Set gen_ai.operation.name on litellm chat spans",
           "url": "https://github.com/pydantic/logfire/pull/2977",
-          "state": "open",
-          "updated": "2026-12-01"
-        },
-        {
-          "number": 2975,
-          "title": "Record reasoning from chat completions as reasoning parts in gen_ai.output.messages",
-          "url": "https://github.com/pydantic/logfire/pull/2975",
           "state": "open",
           "updated": "2026-12-01"
         },
@@ -550,6 +550,13 @@
       "open": 6,
       "prs": [
         {
+          "number": 14873,
+          "title": "Python: set ai_model_id on non-streaming Azure AI Inference responses",
+          "url": "https://github.com/microsoft/semantic-kernel/pull/14873",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
           "number": 14872,
           "title": "Python: allow non-string Azure AI Inference embedding extra_parameters",
           "url": "https://github.com/microsoft/semantic-kernel/pull/14872",
@@ -581,13 +588,6 @@
           "number": 14874,
           "title": "Python: report token usage from Ollama text completion",
           "url": "https://github.com/microsoft/semantic-kernel/pull/14874",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 14873,
-          "title": "Python: set ai_model_id on non-streaming Azure AI Inference responses",
-          "url": "https://github.com/microsoft/semantic-kernel/pull/14873",
           "state": "open",
           "updated": "2026-11-25"
         },
@@ -661,7 +661,7 @@
           "title": "fix(session-start): skip a skill with an unreadable sidecar in the archive pass",
           "url": "https://github.com/tigerless-labs/autoharness/pull/321",
           "state": "open",
-          "updated": "2026-12-01"
+          "updated": "2026-12-02"
         },
         {
           "number": 308,
@@ -747,26 +747,26 @@
           "title": "feat(presidio): opt-in stable PII tokens that survive across requests",
           "url": "https://github.com/BerriAI/litellm/pull/42138",
           "state": "open",
-          "updated": "2026-11-05"
+          "updated": "2026-12-02"
         },
         {
           "number": 42134,
           "title": "fix(gemini): keep grounding citations on streamed responses",
           "url": "https://github.com/BerriAI/litellm/pull/42134",
           "state": "open",
-          "updated": "2026-11-05"
-        },
-        {
-          "number": 42140,
-          "title": "feat(streaming): opt-in strict_stream_completion for truncated streams",
-          "url": "https://github.com/BerriAI/litellm/pull/42140",
-          "state": "open",
-          "updated": "2026-10-13"
+          "updated": "2026-12-02"
         },
         {
           "number": 42129,
           "title": "test(responses): pin the chat bridge's multi-turn replay invariants",
           "url": "https://github.com/BerriAI/litellm/pull/42129",
+          "state": "open",
+          "updated": "2026-12-02"
+        },
+        {
+          "number": 42140,
+          "title": "feat(streaming): opt-in strict_stream_completion for truncated streams",
+          "url": "https://github.com/BerriAI/litellm/pull/42140",
           "state": "open",
           "updated": "2026-10-13"
         }
@@ -873,25 +873,25 @@
       "open": 2,
       "prs": [
         {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "merged",
-          "updated": "2026-12-02"
-        },
-        {
           "number": 9768,
           "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
           "url": "https://github.com/comet-ml/opik/pull/9768",
           "state": "open",
-          "updated": "2026-12-01"
+          "updated": "2026-12-03"
         },
         {
           "number": 9764,
           "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
           "url": "https://github.com/comet-ml/opik/pull/9764",
           "state": "open",
-          "updated": "2026-12-01"
+          "updated": "2026-12-03"
+        },
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
         }
       ],
       "total": 3
