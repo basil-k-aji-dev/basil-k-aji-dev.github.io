@@ -1,30 +1,65 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-04T12:27:51Z",
+  "generated": "2026-12-05T05:38:34Z",
   "excludes_own_repos": true,
-  "merged": 55,
-  "in_review": 87,
-  "repo_count": 32,
-  "all_prs_including_own": 173,
+  "merged": 65,
+  "in_review": 84,
+  "repo_count": 35,
+  "all_prs_including_own": 184,
   "repos": [
     {
       "repo": "openlit/openlit",
-      "merged": 14,
-      "open": 14,
+      "merged": 21,
+      "open": 7,
       "prs": [
         {
           "number": 2075,
           "title": "fix(openai): keep usage and status on Responses streams that end incomplete or failed",
           "url": "https://github.com/openlit/openlit/pull/2075",
-          "state": "open",
-          "updated": "2026-12-02"
+          "state": "merged",
+          "updated": "2026-12-04"
         },
         {
           "number": 2073,
           "title": "fix(openai): record max_completion_tokens as gen_ai.request.max_tokens",
           "url": "https://github.com/openlit/openlit/pull/2073",
-          "state": "open",
-          "updated": "2026-12-02"
+          "state": "merged",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 2067,
+          "title": "fix(cohere): record the SDK's camelCase request parameters",
+          "url": "https://github.com/openlit/openlit/pull/2067",
+          "state": "merged",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 2065,
+          "title": "fix(mistral): read the SDK's camelCase request parameters",
+          "url": "https://github.com/openlit/openlit/pull/2065",
+          "state": "merged",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 2063,
+          "title": "fix(mistral): record tool calls from non-streaming chat responses",
+          "url": "https://github.com/openlit/openlit/pull/2063",
+          "state": "merged",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 2061,
+          "title": "fix(mistral): use the token usage Mistral reports on streamed chat",
+          "url": "https://github.com/openlit/openlit/pull/2061",
+          "state": "merged",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 1981,
+          "title": "fix(openai-agents): keep create_agent instructions out of traces when the SDK excludes sensitive data",
+          "url": "https://github.com/openlit/openlit/pull/1981",
+          "state": "merged",
+          "updated": "2026-12-04"
         },
         {
           "number": 2071,
@@ -34,37 +69,9 @@
           "updated": "2026-12-02"
         },
         {
-          "number": 2067,
-          "title": "fix(cohere): record the SDK's camelCase request parameters",
-          "url": "https://github.com/openlit/openlit/pull/2067",
-          "state": "open",
-          "updated": "2026-12-02"
-        },
-        {
-          "number": 2065,
-          "title": "fix(mistral): read the SDK's camelCase request parameters",
-          "url": "https://github.com/openlit/openlit/pull/2065",
-          "state": "open",
-          "updated": "2026-12-02"
-        },
-        {
           "number": 2069,
           "title": "fix(cohere): record the response id from responseId",
           "url": "https://github.com/openlit/openlit/pull/2069",
-          "state": "open",
-          "updated": "2026-12-01"
-        },
-        {
-          "number": 2063,
-          "title": "fix(mistral): record tool calls from non-streaming chat responses",
-          "url": "https://github.com/openlit/openlit/pull/2063",
-          "state": "open",
-          "updated": "2026-12-01"
-        },
-        {
-          "number": 2061,
-          "title": "fix(mistral): use the token usage Mistral reports on streamed chat",
-          "url": "https://github.com/openlit/openlit/pull/2061",
           "state": "open",
           "updated": "2026-12-01"
         },
@@ -128,13 +135,6 @@
           "number": 1988,
           "title": "fix(go-sdk): set error.type on the span of a failed non-streaming call",
           "url": "https://github.com/openlit/openlit/pull/1988",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 1981,
-          "title": "fix(openai-agents): keep create_agent instructions out of traces when the SDK excludes sensitive data",
-          "url": "https://github.com/openlit/openlit/pull/1981",
           "state": "open",
           "updated": "2026-11-24"
         },
@@ -213,28 +213,21 @@
     },
     {
       "repo": "pydantic/logfire",
-      "merged": 10,
-      "open": 5,
+      "merged": 12,
+      "open": 2,
       "prs": [
         {
           "number": 3003,
           "title": "feat(openai): record gen_ai.usage.reasoning.output_tokens",
           "url": "https://github.com/pydantic/logfire/pull/3003",
-          "state": "open",
+          "state": "merged",
           "updated": "2026-12-04"
         },
         {
           "number": 3002,
           "title": "feat(openai): record gen_ai.request.choice.count when n is not 1",
           "url": "https://github.com/pydantic/logfire/pull/3002",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
-          "number": 3001,
-          "title": "fix(openai-agents): record error.type on failed generation and response spans",
-          "url": "https://github.com/pydantic/logfire/pull/3001",
-          "state": "open",
+          "state": "merged",
           "updated": "2026-12-04"
         },
         {
@@ -322,7 +315,7 @@
           "updated": "2026-11-26"
         }
       ],
-      "total": 15
+      "total": 14
     },
     {
       "repo": "alibaba/open-code-review",
@@ -703,7 +696,7 @@
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-11-24"
+          "updated": "2026-12-04"
         },
         {
           "number": 7471,
@@ -785,6 +778,42 @@
         }
       ],
       "total": 5
+    },
+    {
+      "repo": "comet-ml/opik",
+      "merged": 1,
+      "open": 3,
+      "prs": [
+        {
+          "number": 10089,
+          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
+          "url": "https://github.com/comet-ml/opik/pull/10089",
+          "state": "open",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 9764,
+          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
+          "url": "https://github.com/comet-ml/opik/pull/9764",
+          "state": "open",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 9768,
+          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
+          "url": "https://github.com/comet-ml/opik/pull/9768",
+          "state": "open",
+          "updated": "2026-12-03"
+        },
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
+        }
+      ],
+      "total": 4
     },
     {
       "repo": "BerriAI/litellm",
@@ -917,45 +946,16 @@
       "total": 3
     },
     {
-      "repo": "comet-ml/opik",
+      "repo": "confident-ai/deepeval",
       "merged": 1,
       "open": 2,
-      "prs": [
-        {
-          "number": 9764,
-          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
-          "url": "https://github.com/comet-ml/opik/pull/9764",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
-          "number": 9768,
-          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
-          "url": "https://github.com/comet-ml/opik/pull/9768",
-          "state": "open",
-          "updated": "2026-12-03"
-        },
-        {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "merged",
-          "updated": "2026-12-02"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "confident-ai/deepeval",
-      "merged": 0,
-      "open": 3,
       "prs": [
         {
           "number": 3766,
           "title": "fix(models): fall back to the response text when Gemini returns no parsed schema output",
           "url": "https://github.com/confident-ai/deepeval/pull/3766",
-          "state": "open",
-          "updated": "2026-11-25"
+          "state": "merged",
+          "updated": "2026-12-04"
         },
         {
           "number": 3765,
@@ -970,6 +970,64 @@
           "url": "https://github.com/confident-ai/deepeval/pull/3764",
           "state": "open",
           "updated": "2026-11-25"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 1328,
+          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
+          "state": "open",
+          "updated": "2026-12-05"
+        },
+        {
+          "number": 1323,
+          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
+          "state": "open",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 1322,
+          "title": "fix(claim): reject NaN and infinite --min-tps",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
+          "state": "open",
+          "updated": "2026-12-04"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "Arize-ai/openinference",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 4541,
+          "title": "fix(litellm): end Anthropic messages stream spans when unread or closed early",
+          "url": "https://github.com/Arize-ai/openinference/pull/4541",
+          "state": "open",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 4540,
+          "title": "fix(vertexai): keep partial stream output when the stream raises mid-way",
+          "url": "https://github.com/Arize-ai/openinference/pull/4540",
+          "state": "open",
+          "updated": "2026-12-04"
+        },
+        {
+          "number": 4539,
+          "title": "fix(smolagents): record a failed step's exception once",
+          "url": "https://github.com/Arize-ai/openinference/pull/4539",
+          "state": "open",
+          "updated": "2026-12-04"
         }
       ],
       "total": 3
@@ -1163,6 +1221,21 @@
           "url": "https://github.com/github/advisory-database/pull/9514",
           "state": "open",
           "updated": "2026-09-14"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 4029,
+          "title": "Use GitHub API error helper for remaining REST failure paths",
+          "url": "https://github.com/github/github-mcp-server/pull/4029",
+          "state": "open",
+          "updated": "2026-12-04"
         }
       ],
       "total": 1
