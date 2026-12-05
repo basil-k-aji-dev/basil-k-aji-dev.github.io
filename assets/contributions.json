@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-05T05:38:34Z",
+  "generated": "2026-12-05T19:45:23Z",
   "excludes_own_repos": true,
   "merged": 65,
   "in_review": 84,
@@ -991,14 +991,14 @@
           "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
           "url": "https://github.com/AlexsJones/llmfit/pull/1323",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-05"
         },
         {
           "number": 1322,
           "title": "fix(claim): reject NaN and infinite --min-tps",
           "url": "https://github.com/AlexsJones/llmfit/pull/1322",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-05"
         }
       ],
       "total": 3
