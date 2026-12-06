@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-05T19:45:23Z",
+  "generated": "2026-12-06T05:19:18Z",
   "excludes_own_repos": true,
   "merged": 65,
   "in_review": 84,
@@ -1295,7 +1295,7 @@
           "title": "fix(adapter-utils): correct the PATH join and the PATHEXT lookup in the managed git launcher",
           "url": "https://github.com/paperclipai/paperclip/pull/14129",
           "state": "open",
-          "updated": "2026-11-07"
+          "updated": "2026-12-06"
         }
       ],
       "total": 1
