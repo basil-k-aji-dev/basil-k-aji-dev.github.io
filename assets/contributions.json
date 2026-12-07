@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-06T19:45:35Z",
+  "generated": "2026-12-07T05:42:55Z",
   "excludes_own_repos": true,
-  "merged": 65,
+  "merged": 64,
   "in_review": 84,
-  "repo_count": 35,
-  "all_prs_including_own": 184,
+  "repo_count": 34,
+  "all_prs_including_own": 183,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1131,21 +1131,6 @@
           "url": "https://github.com/affaan-m/ECC/pull/3416",
           "state": "merged",
           "updated": "2026-10-11"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "debpalash/VoiceStudio",
-      "merged": 1,
-      "open": 0,
-      "prs": [
-        {
-          "number": 2072,
-          "title": "fix(docker): install cuDNN 8 compat libraries in the CUDA Docker image",
-          "url": "https://github.com/debpalash/VoiceStudio/pull/2072",
-          "state": "merged",
-          "updated": "2026-09-17"
         }
       ],
       "total": 1
