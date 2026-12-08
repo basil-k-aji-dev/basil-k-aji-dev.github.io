@@ -1,17 +1,94 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-08T01:05:08Z",
+  "generated": "2026-12-08T22:56:01Z",
   "excludes_own_repos": true,
-  "merged": 64,
-  "in_review": 79,
-  "repo_count": 33,
-  "all_prs_including_own": 183,
+  "merged": 82,
+  "in_review": 83,
+  "repo_count": 37,
+  "all_prs_including_own": 205,
   "repos": [
     {
       "repo": "openlit/openlit",
-      "merged": 21,
-      "open": 7,
+      "merged": 28,
+      "open": 4,
       "prs": [
+        {
+          "number": 2071,
+          "title": "fix(openai): record reasoning tokens on chat completion spans",
+          "url": "https://github.com/openlit/openlit/pull/2071",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2069,
+          "title": "fix(cohere): record the response id from responseId",
+          "url": "https://github.com/openlit/openlit/pull/2069",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 1989,
+          "title": "fix(go-sdk): record the error on a failed stream before ending its span",
+          "url": "https://github.com/openlit/openlit/pull/1989",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 1988,
+          "title": "fix(go-sdk): set error.type on the span of a failed non-streaming call",
+          "url": "https://github.com/openlit/openlit/pull/1988",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 1987,
+          "title": "fix(go-sdk): emit cache and reasoning token counts under the keys Python and the UI read",
+          "url": "https://github.com/openlit/openlit/pull/1987",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 1814,
+          "title": "fix(cohere): report cached prompt tokens",
+          "url": "https://github.com/openlit/openlit/pull/1814",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 1813,
+          "title": "fix(mistral): report cached prompt and cache creation tokens",
+          "url": "https://github.com/openlit/openlit/pull/1813",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2179,
+          "title": "fix(bedrock): record the error when a ConverseStream fails mid-stream",
+          "url": "https://github.com/openlit/openlit/pull/2179",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2176,
+          "title": "fix(bedrock): record tool calls from ConverseStream",
+          "url": "https://github.com/openlit/openlit/pull/2176",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2174,
+          "title": "fix(anthropic): keep every tool_use block in streamed messages",
+          "url": "https://github.com/openlit/openlit/pull/2174",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2172,
+          "title": "fix(together): take the streamed response model from the chunks",
+          "url": "https://github.com/openlit/openlit/pull/2172",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
         {
           "number": 2075,
           "title": "fix(openai): keep usage and status on Responses streams that end incomplete or failed",
@@ -60,20 +137,6 @@
           "url": "https://github.com/openlit/openlit/pull/1981",
           "state": "merged",
           "updated": "2026-12-04"
-        },
-        {
-          "number": 2071,
-          "title": "fix(openai): record reasoning tokens on chat completion spans",
-          "url": "https://github.com/openlit/openlit/pull/2071",
-          "state": "open",
-          "updated": "2026-12-02"
-        },
-        {
-          "number": 2069,
-          "title": "fix(cohere): record the response id from responseId",
-          "url": "https://github.com/openlit/openlit/pull/2069",
-          "state": "open",
-          "updated": "2026-12-01"
         },
         {
           "number": 2008,
@@ -132,46 +195,11 @@
           "updated": "2026-11-28"
         },
         {
-          "number": 1988,
-          "title": "fix(go-sdk): set error.type on the span of a failed non-streaming call",
-          "url": "https://github.com/openlit/openlit/pull/1988",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 1989,
-          "title": "fix(go-sdk): record the error on a failed stream before ending its span",
-          "url": "https://github.com/openlit/openlit/pull/1989",
-          "state": "open",
-          "updated": "2026-11-22"
-        },
-        {
-          "number": 1987,
-          "title": "fix(go-sdk): emit cache and reasoning token counts under the keys Python and the UI read",
-          "url": "https://github.com/openlit/openlit/pull/1987",
-          "state": "open",
-          "updated": "2026-11-22"
-        },
-        {
           "number": 1757,
           "title": "fix(typescript): report the streamed Anthropic output token total",
           "url": "https://github.com/openlit/openlit/pull/1757",
           "state": "merged",
           "updated": "2026-11-10"
-        },
-        {
-          "number": 1814,
-          "title": "fix(cohere): report cached prompt tokens",
-          "url": "https://github.com/openlit/openlit/pull/1814",
-          "state": "open",
-          "updated": "2026-11-07"
-        },
-        {
-          "number": 1813,
-          "title": "fix(mistral): report cached prompt and cache creation tokens",
-          "url": "https://github.com/openlit/openlit/pull/1813",
-          "state": "open",
-          "updated": "2026-10-20"
         },
         {
           "number": 1617,
@@ -209,7 +237,7 @@
           "updated": "2026-10-13"
         }
       ],
-      "total": 28
+      "total": 32
     },
     {
       "repo": "pydantic/logfire",
@@ -496,15 +524,29 @@
     },
     {
       "repo": "tigerless-labs/autoharness",
-      "merged": 4,
-      "open": 5,
+      "merged": 7,
+      "open": 2,
       "prs": [
         {
           "number": 326,
           "title": "fix(validate): check the cue before double-backtick skill pointers",
           "url": "https://github.com/tigerless-labs/autoharness/pull/326",
-          "state": "open",
-          "updated": "2026-12-04"
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 324,
+          "title": "fix(config): reject a negative curator cadence instead of curating every turn",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/324",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 321,
+          "title": "fix(session-start): skip a skill with an unreadable sidecar in the archive pass",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/321",
+          "state": "merged",
+          "updated": "2026-12-08"
         },
         {
           "number": 325,
@@ -514,23 +556,9 @@
           "updated": "2026-12-04"
         },
         {
-          "number": 324,
-          "title": "fix(config): reject a negative curator cadence instead of curating every turn",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/324",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
           "number": 323,
           "title": "fix(metrics): skip unsafe names and unreadable sidecars among live skills",
           "url": "https://github.com/tigerless-labs/autoharness/pull/323",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
-          "number": 321,
-          "title": "fix(session-start): skip a skill with an unreadable sidecar in the archive pass",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/321",
           "state": "open",
           "updated": "2026-12-04"
         },
@@ -687,23 +715,80 @@
       "total": 7
     },
     {
+      "repo": "boyter/scc",
+      "merged": 0,
+      "open": 7,
+      "prs": [
+        {
+          "number": 848,
+          "title": "Make --include-ext and --exclude-ext comparison case-insensitive",
+          "url": "https://github.com/boyter/scc/pull/848",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 847,
+          "title": "Detect versioned shebang interpreters (python3.12, perl5.36, lua5.4)",
+          "url": "https://github.com/boyter/scc/pull/847",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 846,
+          "title": "fix(circom): count string literals",
+          "url": "https://github.com/boyter/scc/pull/846",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 845,
+          "title": "fix(varnish): count string literals",
+          "url": "https://github.com/boyter/scc/pull/845",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 844,
+          "title": "fix(purescript): count string literals",
+          "url": "https://github.com/boyter/scc/pull/844",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 843,
+          "title": "fix(lean): count string literals",
+          "url": "https://github.com/boyter/scc/pull/843",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 842,
+          "title": "fix(dot): count string literals so /* inside a label is not a comment",
+          "url": "https://github.com/boyter/scc/pull/842",
+          "state": "open",
+          "updated": "2026-12-08"
+        }
+      ],
+      "total": 7
+    },
+    {
       "repo": "maximhq/bifrost",
       "merged": 3,
       "open": 3,
       "prs": [
         {
           "number": 7466,
-          "title": "fix(logging): honor store_raw_request_response when updating a log entry",
+          "title": "refactor(logging): remove unused updateLogEntry, applySerializedLogUpdates and insertInitialLogEntry",
           "url": "https://github.com/maximhq/bifrost/pull/7466",
           "state": "open",
-          "updated": "2026-12-06"
+          "updated": "2026-12-08"
         },
         {
           "number": 7465,
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-12-06"
+          "updated": "2026-12-08"
         },
         {
           "number": 7471,
@@ -737,6 +822,78 @@
       "total": 6
     },
     {
+      "repo": "HKUDS/LightRAG",
+      "merged": 4,
+      "open": 0,
+      "prs": [
+        {
+          "number": 5022,
+          "title": "fix(api): return 422 for a non-string file_source(s) on /documents/text(s)",
+          "url": "https://github.com/HKUDS/LightRAG/pull/5022",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 5020,
+          "title": "fix(json): add doc id tie-breaker to doc status pagination",
+          "url": "https://github.com/HKUDS/LightRAG/pull/5020",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 5019,
+          "title": "fix(query): accept either context placeholder in a custom system_prompt",
+          "url": "https://github.com/HKUDS/LightRAG/pull/5019",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 5018,
+          "title": "fix(kg): skip doc-status rows missing a required field in Redis and Mongo get_docs_paginated",
+          "url": "https://github.com/HKUDS/LightRAG/pull/5018",
+          "state": "merged",
+          "updated": "2026-12-08"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "repo": "compiler-explorer/compiler-explorer",
+      "merged": 2,
+      "open": 2,
+      "prs": [
+        {
+          "number": 9974,
+          "title": "Keep MSVC string data that is referenced before it is defined",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9974",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9973,
+          "title": "Fix LLVM IR DISubprogram parsing when the name contains parentheses",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9973",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9978,
+          "title": "Keep semicolons inside quoted names when stripping SPIR-V comments",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9978",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9977,
+          "title": "Point SPIR-V label links at the label, not at a longer id it prefixes",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9977",
+          "state": "open",
+          "updated": "2026-12-08"
+        }
+      ],
+      "total": 4
+    },
+    {
       "repo": "comet-ml/opik",
       "merged": 1,
       "open": 3,
@@ -746,7 +903,7 @@
           "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
           "url": "https://github.com/comet-ml/opik/pull/10089",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-08"
         },
         {
           "number": 9764,
@@ -903,6 +1060,35 @@
       "total": 3
     },
     {
+      "repo": "vega/ts-json-schema-generator",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2586,
+          "title": "fix: honor additionalProperties for single-key, enum-key and never-key mapped types",
+          "url": "https://github.com/vega/ts-json-schema-generator/pull/2586",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2584,
+          "title": "fix: ignore ECMAScript #private class fields",
+          "url": "https://github.com/vega/ts-json-schema-generator/pull/2584",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 2585,
+          "title": "fix: emit number for enums with computed members",
+          "url": "https://github.com/vega/ts-json-schema-generator/pull/2585",
+          "state": "open",
+          "updated": "2026-12-08"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "confident-ai/deepeval",
       "merged": 1,
       "open": 2,
@@ -970,21 +1156,21 @@
           "title": "fix(litellm): end Anthropic messages stream spans when unread or closed early",
           "url": "https://github.com/Arize-ai/openinference/pull/4541",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-08"
         },
         {
           "number": 4540,
           "title": "fix(vertexai): keep partial stream output when the stream raises mid-way",
           "url": "https://github.com/Arize-ai/openinference/pull/4540",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-08"
         },
         {
           "number": 4539,
           "title": "fix(smolagents): record a failed step's exception once",
           "url": "https://github.com/Arize-ai/openinference/pull/4539",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-08"
         }
       ],
       "total": 3
