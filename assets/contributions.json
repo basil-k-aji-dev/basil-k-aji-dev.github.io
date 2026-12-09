@@ -1,17 +1,45 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-08T22:56:01Z",
+  "generated": "2026-12-09T09:00:31Z",
   "excludes_own_repos": true,
   "merged": 82,
-  "in_review": 83,
-  "repo_count": 37,
-  "all_prs_including_own": 205,
+  "in_review": 85,
+  "repo_count": 38,
+  "all_prs_including_own": 208,
   "repos": [
     {
       "repo": "openlit/openlit",
       "merged": 28,
       "open": 4,
       "prs": [
+        {
+          "number": 2179,
+          "title": "fix(bedrock): record the error when a ConverseStream fails mid-stream",
+          "url": "https://github.com/openlit/openlit/pull/2179",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 2176,
+          "title": "fix(bedrock): record tool calls from ConverseStream",
+          "url": "https://github.com/openlit/openlit/pull/2176",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 2174,
+          "title": "fix(anthropic): keep every tool_use block in streamed messages",
+          "url": "https://github.com/openlit/openlit/pull/2174",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 2172,
+          "title": "fix(together): take the streamed response model from the chunks",
+          "url": "https://github.com/openlit/openlit/pull/2172",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
         {
           "number": 2071,
           "title": "fix(openai): record reasoning tokens on chat completion spans",
@@ -59,34 +87,6 @@
           "title": "fix(mistral): report cached prompt and cache creation tokens",
           "url": "https://github.com/openlit/openlit/pull/1813",
           "state": "merged",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 2179,
-          "title": "fix(bedrock): record the error when a ConverseStream fails mid-stream",
-          "url": "https://github.com/openlit/openlit/pull/2179",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 2176,
-          "title": "fix(bedrock): record tool calls from ConverseStream",
-          "url": "https://github.com/openlit/openlit/pull/2176",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 2174,
-          "title": "fix(anthropic): keep every tool_use block in streamed messages",
-          "url": "https://github.com/openlit/openlit/pull/2174",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 2172,
-          "title": "fix(together): take the streamed response model from the chunks",
-          "url": "https://github.com/openlit/openlit/pull/2172",
-          "state": "open",
           "updated": "2026-12-08"
         },
         {
@@ -781,14 +781,14 @@
           "title": "refactor(logging): remove unused updateLogEntry, applySerializedLogUpdates and insertInitialLogEntry",
           "url": "https://github.com/maximhq/bifrost/pull/7466",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 7465,
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 7471,
@@ -863,6 +863,13 @@
       "open": 2,
       "prs": [
         {
+          "number": 9977,
+          "title": "Point SPIR-V label links at the label, not at a longer id it prefixes",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9977",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
+        {
           "number": 9974,
           "title": "Keep MSVC string data that is referenced before it is defined",
           "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9974",
@@ -880,13 +887,6 @@
           "number": 9978,
           "title": "Keep semicolons inside quoted names when stripping SPIR-V comments",
           "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9978",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9977,
-          "title": "Point SPIR-V label links at the label, not at a longer id it prefixes",
-          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9977",
           "state": "open",
           "updated": "2026-12-08"
         }
@@ -1156,14 +1156,14 @@
           "title": "fix(litellm): end Anthropic messages stream spans when unread or closed early",
           "url": "https://github.com/Arize-ai/openinference/pull/4541",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 4540,
           "title": "fix(vertexai): keep partial stream output when the stream raises mid-way",
           "url": "https://github.com/Arize-ai/openinference/pull/4540",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 4539,
@@ -1259,6 +1259,28 @@
           "url": "https://github.com/langchain-ai/langsmith-javascript/pull/108",
           "state": "open",
           "updated": "2026-11-24"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "trunk-rs/trunk",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1161,
+          "title": "fix: do not append a trailing dot to hashed names of extensionless assets",
+          "url": "https://github.com/trunk-rs/trunk/pull/1161",
+          "state": "open",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 1160,
+          "title": "fix: escape glob metacharacters in watch ignore paths",
+          "url": "https://github.com/trunk-rs/trunk/pull/1160",
+          "state": "open",
+          "updated": "2026-12-09"
         }
       ],
       "total": 2
