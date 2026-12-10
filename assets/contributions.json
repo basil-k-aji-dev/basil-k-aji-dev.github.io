@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-09T09:00:31Z",
+  "generated": "2026-12-10T02:07:21Z",
   "excludes_own_repos": true,
-  "merged": 82,
+  "merged": 88,
   "in_review": 85,
-  "repo_count": 38,
-  "all_prs_including_own": 208,
+  "repo_count": 41,
+  "all_prs_including_own": 214,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1060,6 +1060,35 @@
       "total": 3
     },
     {
+      "repo": "antvis/G6",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 7710,
+          "title": "fix(utils): key value palette by edge id and handle a zero value range",
+          "url": "https://github.com/antvis/G6/pull/7710",
+          "state": "merged",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 7709,
+          "title": "fix(utils): keep 2D translate when transform is a string and z is unset",
+          "url": "https://github.com/antvis/G6/pull/7709",
+          "state": "merged",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 7711,
+          "title": "fix(element): keep labelPlacement when labelTransform is null or empty",
+          "url": "https://github.com/antvis/G6/pull/7711",
+          "state": "open",
+          "updated": "2026-12-09"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "vega/ts-json-schema-generator",
       "merged": 2,
       "open": 1,
@@ -1069,14 +1098,14 @@
           "title": "fix: honor additionalProperties for single-key, enum-key and never-key mapped types",
           "url": "https://github.com/vega/ts-json-schema-generator/pull/2586",
           "state": "merged",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 2584,
           "title": "fix: ignore ECMAScript #private class fields",
           "url": "https://github.com/vega/ts-json-schema-generator/pull/2584",
           "state": "merged",
-          "updated": "2026-12-08"
+          "updated": "2026-12-09"
         },
         {
           "number": 2585,
@@ -1176,6 +1205,28 @@
       "total": 3
     },
     {
+      "repo": "github-linguist/linguist",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 8407,
+          "title": "Fix first_lines/last_lines dropping an unterminated final line",
+          "url": "https://github.com/github-linguist/linguist/pull/8407",
+          "state": "merged",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 8406,
+          "title": "Fix github-linguist crash on uncommitted single files",
+          "url": "https://github.com/github-linguist/linguist/pull/8406",
+          "state": "merged",
+          "updated": "2026-12-09"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "JustVugg/colibri",
       "merged": 2,
       "open": 0,
@@ -1215,6 +1266,28 @@
           "url": "https://github.com/starship/starship/pull/7810",
           "state": "merged",
           "updated": "2026-10-26"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "trunk-rs/trunk",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1161,
+          "title": "fix: do not append a trailing dot to hashed names of extensionless assets",
+          "url": "https://github.com/trunk-rs/trunk/pull/1161",
+          "state": "merged",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 1160,
+          "title": "fix: escape glob metacharacters in watch ignore paths",
+          "url": "https://github.com/trunk-rs/trunk/pull/1160",
+          "state": "open",
+          "updated": "2026-12-09"
         }
       ],
       "total": 2
@@ -1264,28 +1337,6 @@
       "total": 2
     },
     {
-      "repo": "trunk-rs/trunk",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1161,
-          "title": "fix: do not append a trailing dot to hashed names of extensionless assets",
-          "url": "https://github.com/trunk-rs/trunk/pull/1161",
-          "state": "open",
-          "updated": "2026-12-09"
-        },
-        {
-          "number": 1160,
-          "title": "fix: escape glob metacharacters in watch ignore paths",
-          "url": "https://github.com/trunk-rs/trunk/pull/1160",
-          "state": "open",
-          "updated": "2026-12-09"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "affaan-m/ECC",
       "merged": 1,
       "open": 0,
@@ -1296,6 +1347,21 @@
           "url": "https://github.com/affaan-m/ECC/pull/3416",
           "state": "merged",
           "updated": "2026-10-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "embeddings-benchmark/mteb",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 6168,
+          "title": "fix: stop retrying client errors in the Hakim wrapper",
+          "url": "https://github.com/embeddings-benchmark/mteb/pull/6168",
+          "state": "merged",
+          "updated": "2026-12-09"
         }
       ],
       "total": 1
