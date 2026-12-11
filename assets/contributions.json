@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-10T02:07:21Z",
+  "generated": "2026-12-11T05:07:01Z",
   "excludes_own_repos": true,
-  "merged": 88,
+  "merged": 99,
   "in_review": 85,
-  "repo_count": 41,
-  "all_prs_including_own": 214,
+  "repo_count": 50,
+  "all_prs_including_own": 227,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -245,6 +245,20 @@
       "open": 2,
       "prs": [
         {
+          "number": 2977,
+          "title": "Set gen_ai.operation.name on litellm chat spans",
+          "url": "https://github.com/pydantic/logfire/pull/2977",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 2973,
+          "title": "Set gen_ai.request parameters on OpenAI Agents generation spans",
+          "url": "https://github.com/pydantic/logfire/pull/2973",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
           "number": 3003,
           "title": "feat(openai): record gen_ai.usage.reasoning.output_tokens",
           "url": "https://github.com/pydantic/logfire/pull/3003",
@@ -277,20 +291,6 @@
           "title": "Don't label OpenAI Agents LiteLLM generation spans as OpenAI",
           "url": "https://github.com/pydantic/logfire/pull/2974",
           "state": "merged",
-          "updated": "2026-12-01"
-        },
-        {
-          "number": 2977,
-          "title": "Set gen_ai.operation.name on litellm chat spans",
-          "url": "https://github.com/pydantic/logfire/pull/2977",
-          "state": "open",
-          "updated": "2026-12-01"
-        },
-        {
-          "number": 2973,
-          "title": "Set gen_ai.request parameters on OpenAI Agents generation spans",
-          "url": "https://github.com/pydantic/logfire/pull/2973",
-          "state": "open",
           "updated": "2026-12-01"
         },
         {
@@ -594,68 +594,61 @@
       "total": 9
     },
     {
-      "repo": "traceloop/openllmetry",
-      "merged": 0,
-      "open": 8,
+      "repo": "boyter/scc",
+      "merged": 7,
+      "open": 0,
       "prs": [
         {
-          "number": 4741,
-          "title": "fix(together): record request parameters on chat and completion spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4741",
-          "state": "open",
-          "updated": "2026-12-02"
+          "number": 848,
+          "title": "Make --include-ext and --exclude-ext comparison case-insensitive",
+          "url": "https://github.com/boyter/scc/pull/848",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4749,
-          "title": "fix(ollama): record request options on the span",
-          "url": "https://github.com/traceloop/openllmetry/pull/4749",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 847,
+          "title": "Detect versioned shebang interpreters (python3.12, perl5.36, lua5.4)",
+          "url": "https://github.com/boyter/scc/pull/847",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4748,
-          "title": "fix(ollama): record the finish reason on the span",
-          "url": "https://github.com/traceloop/openllmetry/pull/4748",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 846,
+          "title": "fix(circom): count string literals",
+          "url": "https://github.com/boyter/scc/pull/846",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4745,
-          "title": "fix(vertexai): record request parameters from generation_config",
-          "url": "https://github.com/traceloop/openllmetry/pull/4745",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 845,
+          "title": "fix(varnish): count string literals",
+          "url": "https://github.com/boyter/scc/pull/845",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4744,
-          "title": "fix(vertexai): set gen_ai.response.finish_reasons on spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4744",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 844,
+          "title": "fix(purescript): count string literals",
+          "url": "https://github.com/boyter/scc/pull/844",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4743,
-          "title": "fix(writer): record gen_ai.response.finish_reasons and gen_ai.response.id on chat spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4743",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 843,
+          "title": "fix(lean): count string literals",
+          "url": "https://github.com/boyter/scc/pull/843",
+          "state": "merged",
+          "updated": "2026-12-10"
         },
         {
-          "number": 4742,
-          "title": "fix(mistralai): record gen_ai.response.finish_reasons and request parameters on chat spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4742",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 4470,
-          "title": "fix(qdrant): restore search instrumentation on qdrant-client >= 1.12",
-          "url": "https://github.com/traceloop/openllmetry/pull/4470",
-          "state": "open",
-          "updated": "2026-11-24"
+          "number": 842,
+          "title": "fix(dot): count string literals so /* inside a label is not a comment",
+          "url": "https://github.com/boyter/scc/pull/842",
+          "state": "merged",
+          "updated": "2026-12-10"
         }
       ],
-      "total": 8
+      "total": 7
     },
     {
       "repo": "microsoft/semantic-kernel",
@@ -715,58 +708,58 @@
       "total": 7
     },
     {
-      "repo": "boyter/scc",
+      "repo": "traceloop/openllmetry",
       "merged": 0,
       "open": 7,
       "prs": [
         {
-          "number": 848,
-          "title": "Make --include-ext and --exclude-ext comparison case-insensitive",
-          "url": "https://github.com/boyter/scc/pull/848",
+          "number": 4470,
+          "title": "fix(qdrant): restore search instrumentation on qdrant-client >= 1.12",
+          "url": "https://github.com/traceloop/openllmetry/pull/4470",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-12-11"
         },
         {
-          "number": 847,
-          "title": "Detect versioned shebang interpreters (python3.12, perl5.36, lua5.4)",
-          "url": "https://github.com/boyter/scc/pull/847",
+          "number": 4749,
+          "title": "fix(ollama): record request options on the span",
+          "url": "https://github.com/traceloop/openllmetry/pull/4749",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         },
         {
-          "number": 846,
-          "title": "fix(circom): count string literals",
-          "url": "https://github.com/boyter/scc/pull/846",
+          "number": 4748,
+          "title": "fix(ollama): record the finish reason on the span",
+          "url": "https://github.com/traceloop/openllmetry/pull/4748",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         },
         {
-          "number": 845,
-          "title": "fix(varnish): count string literals",
-          "url": "https://github.com/boyter/scc/pull/845",
+          "number": 4745,
+          "title": "fix(vertexai): record request parameters from generation_config",
+          "url": "https://github.com/traceloop/openllmetry/pull/4745",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         },
         {
-          "number": 844,
-          "title": "fix(purescript): count string literals",
-          "url": "https://github.com/boyter/scc/pull/844",
+          "number": 4744,
+          "title": "fix(vertexai): set gen_ai.response.finish_reasons on spans",
+          "url": "https://github.com/traceloop/openllmetry/pull/4744",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         },
         {
-          "number": 843,
-          "title": "fix(lean): count string literals",
-          "url": "https://github.com/boyter/scc/pull/843",
+          "number": 4743,
+          "title": "fix(writer): record gen_ai.response.finish_reasons and gen_ai.response.id on chat spans",
+          "url": "https://github.com/traceloop/openllmetry/pull/4743",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         },
         {
-          "number": 842,
-          "title": "fix(dot): count string literals so /* inside a label is not a comment",
-          "url": "https://github.com/boyter/scc/pull/842",
+          "number": 4742,
+          "title": "fix(mistralai): record gen_ai.response.finish_reasons and request parameters on chat spans",
+          "url": "https://github.com/traceloop/openllmetry/pull/4742",
           "state": "open",
-          "updated": "2026-12-08"
+          "updated": "2026-11-24"
         }
       ],
       "total": 7
@@ -777,16 +770,16 @@
       "open": 3,
       "prs": [
         {
-          "number": 7466,
-          "title": "refactor(logging): remove unused updateLogEntry, applySerializedLogUpdates and insertInitialLogEntry",
-          "url": "https://github.com/maximhq/bifrost/pull/7466",
-          "state": "open",
-          "updated": "2026-12-09"
-        },
-        {
           "number": 7465,
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 7466,
+          "title": "refactor(logging): remove unused updateLogEntry, applySerializedLogUpdates and insertInitialLogEntry",
+          "url": "https://github.com/maximhq/bifrost/pull/7466",
           "state": "open",
           "updated": "2026-12-09"
         },
@@ -1002,6 +995,35 @@
       "total": 4
     },
     {
+      "repo": "antvis/G6",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 7711,
+          "title": "fix(element): keep labelPlacement when labelTransform is null or empty",
+          "url": "https://github.com/antvis/G6/pull/7711",
+          "state": "merged",
+          "updated": "2026-12-10"
+        },
+        {
+          "number": 7710,
+          "title": "fix(utils): key value palette by edge id and handle a zero value range",
+          "url": "https://github.com/antvis/G6/pull/7710",
+          "state": "merged",
+          "updated": "2026-12-09"
+        },
+        {
+          "number": 7709,
+          "title": "fix(utils): keep 2D translate when transform is a string and z is unset",
+          "url": "https://github.com/antvis/G6/pull/7709",
+          "state": "merged",
+          "updated": "2026-12-09"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "jingyaogong/minimind",
       "merged": 3,
       "open": 0,
@@ -1055,35 +1077,6 @@
           "url": "https://github.com/t8y2/dbx/pull/10998",
           "state": "merged",
           "updated": "2026-10-03"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "antvis/G6",
-      "merged": 2,
-      "open": 1,
-      "prs": [
-        {
-          "number": 7710,
-          "title": "fix(utils): key value palette by edge id and handle a zero value range",
-          "url": "https://github.com/antvis/G6/pull/7710",
-          "state": "merged",
-          "updated": "2026-12-09"
-        },
-        {
-          "number": 7709,
-          "title": "fix(utils): keep 2D translate when transform is a string and z is unset",
-          "url": "https://github.com/antvis/G6/pull/7709",
-          "state": "merged",
-          "updated": "2026-12-09"
-        },
-        {
-          "number": 7711,
-          "title": "fix(element): keep labelPlacement when labelTransform is null or empty",
-          "url": "https://github.com/antvis/G6/pull/7711",
-          "state": "open",
-          "updated": "2026-12-09"
         }
       ],
       "total": 3
@@ -1181,11 +1174,18 @@
       "open": 3,
       "prs": [
         {
+          "number": 4539,
+          "title": "fix(smolagents): record a failed step's exception once",
+          "url": "https://github.com/Arize-ai/openinference/pull/4539",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
           "number": 4541,
           "title": "fix(litellm): end Anthropic messages stream spans when unread or closed early",
           "url": "https://github.com/Arize-ai/openinference/pull/4541",
           "state": "open",
-          "updated": "2026-12-09"
+          "updated": "2026-12-10"
         },
         {
           "number": 4540,
@@ -1193,13 +1193,6 @@
           "url": "https://github.com/Arize-ai/openinference/pull/4540",
           "state": "open",
           "updated": "2026-12-09"
-        },
-        {
-          "number": 4539,
-          "title": "fix(smolagents): record a failed step's exception once",
-          "url": "https://github.com/Arize-ai/openinference/pull/4539",
-          "state": "open",
-          "updated": "2026-12-08"
         }
       ],
       "total": 3
@@ -1276,18 +1269,62 @@
       "open": 1,
       "prs": [
         {
+          "number": 1160,
+          "title": "fix: escape glob metacharacters in watch ignore paths",
+          "url": "https://github.com/trunk-rs/trunk/pull/1160",
+          "state": "open",
+          "updated": "2026-12-10"
+        },
+        {
           "number": 1161,
           "title": "fix: do not append a trailing dot to hashed names of extensionless assets",
           "url": "https://github.com/trunk-rs/trunk/pull/1161",
           "state": "merged",
           "updated": "2026-12-09"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "blue-yonder/tsfresh",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1152,
+          "title": "Support f_agg=\"median\" in agg_linear_trend for numpy input",
+          "url": "https://github.com/blue-yonder/tsfresh/pull/1152",
+          "state": "open",
+          "updated": "2026-12-10"
         },
         {
-          "number": 1160,
-          "title": "fix: escape glob metacharacters in watch ignore paths",
-          "url": "https://github.com/trunk-rs/trunk/pull/1160",
+          "number": 1151,
+          "title": "Return NaN for every ar_coefficient when the AR fit fails",
+          "url": "https://github.com/blue-yonder/tsfresh/pull/1151",
           "state": "open",
-          "updated": "2026-12-09"
+          "updated": "2026-12-10"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "dexidp/dex",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 5272,
+          "title": "fix(authflow): let the device flow finish when PKCE is enforced",
+          "url": "https://github.com/dexidp/dex/pull/5272",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 5271,
+          "title": "fix(atlassiancrowd): escape the username in user and group lookups",
+          "url": "https://github.com/dexidp/dex/pull/5271",
+          "state": "open",
+          "updated": "2026-12-11"
         }
       ],
       "total": 2
@@ -1337,6 +1374,28 @@
       "total": 2
     },
     {
+      "repo": "miurahr/py7zr",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 793,
+          "title": "fix: handle archives without packed streams in test() and the t command",
+          "url": "https://github.com/miurahr/py7zr/pull/793",
+          "state": "open",
+          "updated": "2026-12-10"
+        },
+        {
+          "number": 792,
+          "title": "fix(cli): accept a volume size without a unit",
+          "url": "https://github.com/miurahr/py7zr/pull/792",
+          "state": "open",
+          "updated": "2026-12-10"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "affaan-m/ECC",
       "merged": 1,
       "open": 0,
@@ -1347,6 +1406,21 @@
           "url": "https://github.com/affaan-m/ECC/pull/3416",
           "state": "merged",
           "updated": "2026-10-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "browsh-org/browsh",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 575,
+          "title": "fix(webext): open scheme-qualified URLs such as IPv6 hosts and about:blank instead of searching",
+          "url": "https://github.com/browsh-org/browsh/pull/575",
+          "state": "merged",
+          "updated": "2026-12-10"
         }
       ],
       "total": 1
@@ -1397,6 +1471,36 @@
       "total": 1
     },
     {
+      "repo": "version-fox/vfox",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 935,
+          "title": "fix(shell): run env --cleanup with the activated vfox in bash and zsh",
+          "url": "https://github.com/version-fox/vfox/pull/935",
+          "state": "merged",
+          "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "XX-net/XX-Net",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 14196,
+          "title": "fix: accept IPv4-embedded IPv6 addresses and classify mapped private addresses",
+          "url": "https://github.com/XX-net/XX-Net/pull/14196",
+          "state": "merged",
+          "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "agno-agi/agno",
       "merged": 0,
       "open": 1,
@@ -1412,16 +1516,16 @@
       "total": 1
     },
     {
-      "repo": "charmbracelet/bubbletea",
+      "repo": "alphacep/vosk-api",
       "merged": 0,
       "open": 1,
       "prs": [
         {
-          "number": 1871,
-          "title": "fix(tutorials): tidy go.mod so the tutorials run",
-          "url": "https://github.com/charmbracelet/bubbletea/pull/1871",
+          "number": 2081,
+          "title": "Validate the transcriber output type and name the missing input path",
+          "url": "https://github.com/alphacep/vosk-api/pull/2081",
           "state": "open",
-          "updated": "2026-10-16"
+          "updated": "2026-12-11"
         }
       ],
       "total": 1
@@ -1467,6 +1571,36 @@
           "url": "https://github.com/langchain-ai/langsmith-python/pull/124",
           "state": "open",
           "updated": "2026-11-24"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "lingdojo/kana-dojo",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 35330,
+          "title": "fix(translator): trim the history search query before matching",
+          "url": "https://github.com/lingdojo/kana-dojo/pull/35330",
+          "state": "open",
+          "updated": "2026-12-10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "meteor/meteor",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 15088,
+          "title": "fix(rspack): match the packages/rspack checkout by path segment, not substring",
+          "url": "https://github.com/meteor/meteor/pull/15088",
+          "state": "open",
+          "updated": "2026-12-11"
         }
       ],
       "total": 1
@@ -1542,6 +1676,21 @@
           "url": "https://github.com/rylena/sshdesk/pull/6",
           "state": "open",
           "updated": "2026-09-13"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "usebruno/bruno",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 10198,
+          "title": "fix(bruno-js): keep typed array values and view bounds in cleanJson",
+          "url": "https://github.com/usebruno/bruno/pull/10198",
+          "state": "open",
+          "updated": "2026-12-11"
         }
       ],
       "total": 1
