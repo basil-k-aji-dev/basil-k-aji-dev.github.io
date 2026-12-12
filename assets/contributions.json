@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-11T05:07:01Z",
+  "generated": "2026-12-12T04:57:02Z",
   "excludes_own_repos": true,
-  "merged": 99,
-  "in_review": 85,
-  "repo_count": 50,
-  "all_prs_including_own": 227,
+  "merged": 101,
+  "in_review": 86,
+  "repo_count": 52,
+  "all_prs_including_own": 230,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1082,6 +1082,35 @@
       "total": 3
     },
     {
+      "repo": "AlexsJones/llmfit",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1323,
+          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
+          "state": "merged",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 1322,
+          "title": "fix(claim): reject NaN and infinite --min-tps",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
+          "state": "merged",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 1328,
+          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
+          "state": "open",
+          "updated": "2026-12-05"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "vega/ts-json-schema-generator",
       "merged": 2,
       "open": 1,
@@ -1135,35 +1164,6 @@
           "url": "https://github.com/confident-ai/deepeval/pull/3764",
           "state": "open",
           "updated": "2026-11-25"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "AlexsJones/llmfit",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 1328,
-          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
-          "state": "open",
-          "updated": "2026-12-05"
-        },
-        {
-          "number": 1323,
-          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
-          "state": "open",
-          "updated": "2026-12-05"
-        },
-        {
-          "number": 1322,
-          "title": "fix(claim): reject NaN and infinite --min-tps",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
-          "state": "open",
-          "updated": "2026-12-05"
         }
       ],
       "total": 3
@@ -1396,6 +1396,28 @@
       "total": 2
     },
     {
+      "repo": "react-native-datetimepicker/datetimepicker",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1084,
+          "title": "fix(android): validate display against the default date mode",
+          "url": "https://github.com/react-native-datetimepicker/datetimepicker/pull/1084",
+          "state": "open",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 1083,
+          "title": "fix: reject Invalid Date for value, minimumDate and maximumDate",
+          "url": "https://github.com/react-native-datetimepicker/datetimepicker/pull/1083",
+          "state": "open",
+          "updated": "2026-12-11"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "affaan-m/ECC",
       "merged": 1,
       "open": 0,
@@ -1524,6 +1546,21 @@
           "number": 2081,
           "title": "Validate the transcriber output type and name the missing input path",
           "url": "https://github.com/alphacep/vosk-api/pull/2081",
+          "state": "open",
+          "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "docsifyjs/docsify",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2881,
+          "title": "fix(front-matter): only close front matter on a delimiter line",
+          "url": "https://github.com/docsifyjs/docsify/pull/2881",
           "state": "open",
           "updated": "2026-12-11"
         }
