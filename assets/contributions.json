@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-12T04:57:02Z",
+  "generated": "2026-12-13T03:42:58Z",
   "excludes_own_repos": true,
   "merged": 101,
   "in_review": 86,
@@ -1087,6 +1087,13 @@
       "open": 1,
       "prs": [
         {
+          "number": 1328,
+          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
+          "state": "open",
+          "updated": "2026-12-12"
+        },
+        {
           "number": 1323,
           "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
           "url": "https://github.com/AlexsJones/llmfit/pull/1323",
@@ -1099,13 +1106,6 @@
           "url": "https://github.com/AlexsJones/llmfit/pull/1322",
           "state": "merged",
           "updated": "2026-12-11"
-        },
-        {
-          "number": 1328,
-          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
-          "state": "open",
-          "updated": "2026-12-05"
         }
       ],
       "total": 3
@@ -1207,7 +1207,7 @@
           "title": "Fix first_lines/last_lines dropping an unterminated final line",
           "url": "https://github.com/github-linguist/linguist/pull/8407",
           "state": "merged",
-          "updated": "2026-12-09"
+          "updated": "2026-12-13"
         },
         {
           "number": 8406,
@@ -1637,7 +1637,7 @@
           "title": "fix(rspack): match the packages/rspack checkout by path segment, not substring",
           "url": "https://github.com/meteor/meteor/pull/15088",
           "state": "open",
-          "updated": "2026-12-11"
+          "updated": "2026-12-12"
         }
       ],
       "total": 1
