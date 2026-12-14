@@ -309,7 +309,8 @@ main.wrap { padding-bottom: 3rem; }
 .hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 3rem; align-items: center; padding: 4rem 0 3rem; }
 .hero h1 { font-size: 2.9rem; line-height: 1.1; letter-spacing: -.02em; margin-bottom: .9rem; }
 .greet { white-space: nowrap; }
-.hi-dog { display: inline-block; vertical-align: middle; height: 1.6em; width: auto; margin-left: .2em; border-radius: 10px; background: #fff; border: 1px solid var(--border); }
+.hi-dog { display: inline-block; vertical-align: middle; height: 1.6em; width: auto; margin-left: .2em; }
+[data-theme="dark"] .hi-dog { filter: invert(1); }
 .wave { display: inline-block; font-size: .8em; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s 2; }
 @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } }
 @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
@@ -321,7 +322,9 @@ main.wrap { padding-bottom: 3rem; }
   border-radius: 50%; border: 4px solid var(--surface); box-shadow: var(--shadow);
 }
 
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 3.5rem; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.6rem; }
+.sep { display: flex; align-items: center; gap: .8rem; color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 1.1rem; }
+.sep::before, .sep::after { content: ""; flex: 1; border-top: 1px solid var(--border); }
 .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; box-shadow: var(--shadow); }
 .stat b { display: block; font-size: 1.9rem; line-height: 1.1; }
 .stat span { color: var(--muted); font-size: .76rem; text-transform: uppercase; letter-spacing: .05em; }
@@ -356,7 +359,7 @@ main.wrap { padding-bottom: 3rem; }
   .hero h1 { font-size: 2.1rem; }
   .hero-photo { order: -1; }
   .hero-photo img { max-width: 140px; margin: 0; }
-  .stats { grid-template-columns: repeat(2, 1fr); margin-bottom: 2.5rem; }
+  .stats { grid-template-columns: repeat(2, 1fr); margin-bottom: 1.4rem; }
   .about-grid { grid-template-columns: 1fr; gap: 1.2rem; }
   .nav-inner { padding: 0 1rem; gap: .75rem; }
   .nav-brand { margin-right: auto; }
