@@ -117,16 +117,32 @@ if (toTop) {
     el.src = src; el.onload = ok; el.onerror = fail; document.head.appendChild(el);
   });
 
+  let libPromise = null;
+  let docPromise = null;
+  function prepare() {
+    if (!libPromise) {
+      libPromise = (window.pdfjsLib ? Promise.resolve() : loadScript(PDFJS)).then(() => {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = WORKER;
+        docPromise = window.pdfjsLib.getDocument(PDF_URL).promise;
+        return docPromise;
+      });
+      libPromise.catch(() => { libPromise = null; docPromise = null; });
+    }
+    return libPromise;
+  }
+  const warm = () => { prepare().catch(() => {}); };
+  if ('requestIdleCallback' in window) requestIdleCallback(warm, { timeout: 4000 }); else setTimeout(warm, 2500);
+  openBtn.addEventListener('pointerenter', warm, { once: true });
+  openBtn.addEventListener('touchstart', warm, { once: true, passive: true });
+
   let rendered = false;
   async function render() {
     if (rendered) return;
     rendered = true;
     try {
-      if (!window.pdfjsLib) await loadScript(PDFJS);
-      window.pdfjsLib.GlobalWorkerOptions.workerSrc = WORKER;
-      const pdf = await window.pdfjsLib.getDocument(PDF_URL).promise;
+      const pdf = await prepare();
       pages.innerHTML = '';
-      const scale = Math.min(2, (window.devicePixelRatio || 1) * 1.5);
+      const scale = Math.min(2, (window.devicePixelRatio || 1) * 1.25);
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const viewport = page.getViewport({ scale });
