@@ -334,7 +334,7 @@ main.wrap { padding-bottom: 3rem; }
 .contact p { color: var(--muted); margin-bottom: 1rem; }
 
 .loading { grid-column: 1 / -1; display: flex; justify-content: center; padding: 1.2rem 0; color: var(--muted); font-size: 1.3rem; }
-.cv-dialog { border: 1px solid var(--border); border-radius: 14px; padding: 0; width: min(900px, 94vw); height: min(88vh, 900px); background: var(--surface); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.cv-dialog { margin: auto; inset: 0; max-width: 94vw; max-height: 94vh; border: 1px solid var(--border); border-radius: 14px; padding: 0; width: min(900px, 94vw); height: min(88vh, 900px); background: var(--surface); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
 .cv-dialog[open] { display: flex; flex-direction: column; }
 .cv-dialog::backdrop { background: rgba(0,0,0,.55); }
 .cv-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem 1rem; border-bottom: 1px solid var(--border); }
