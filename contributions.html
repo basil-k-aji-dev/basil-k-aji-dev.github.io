@@ -12,7 +12,7 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="icon" id="favicon" type="image/png" href="images/me.jpeg" />
-  <link rel="stylesheet" href="assets/css/style.css?v=14" />
+  <link rel="stylesheet" href="assets/css/style.css?v=17" />
   <style>
     /* Scoped to this page so the shared stylesheet stays untouched. */
 
@@ -43,7 +43,10 @@
     .oss-bar .o { background: var(--review); }
     .oss-row .cnt { font-size: .8rem; color: var(--muted); min-width: 2.5rem; text-align: right; }
 
-    .oss-row[hidden], .kudo[hidden] { display: none; }
+    .oss-row[hidden], .kudo[hidden], #oss-repos-wrap[hidden] { display: none; }
+    button.oss-toggle { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+    button.oss-toggle:hover { border-color: var(--accent); }
+    button.oss-toggle .l i { font-size: .7rem; margin-left: .25rem; }
     .oss-more { font: inherit; font-size: .85rem; cursor: pointer; margin-top: .6rem; padding: .45rem .9rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; }
     .oss-more:hover { border-color: var(--accent); }
     .oss-legend { font-size: .8rem; color: var(--muted); margin-bottom: 1.5rem; }
@@ -156,22 +159,6 @@
   <div class="page-wrapper">
     <main class="main-content">
 
-      <section id="kudos">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title"><i class="fa-solid fa-comments title-icon"></i> What people said</h2>
-          </div>
-          <div class="section-body">
-            <p class="oss-note" style="margin:0 0 1.1rem;">
-              Public comments from maintainers and fellow contributors on the pull
-              requests below. Each one links to the original.
-            </p>
-            <div class="kudos-grid" id="kudos-grid"></div>
-            <p class="oss-note" id="kudos-note"></p>
-          </div>
-        </div>
-      </section>
-
       <section id="contributions">
         <div class="section">
           <div class="section-header">
@@ -181,6 +168,16 @@
 
             <div class="oss-stats" id="oss-stats"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-brain fa-beat-fade"></i></span></div>
 
+            <div id="kudos">
+              <h2 class="section-title" style="font-size:1rem;margin:.5rem 0 .75rem;"><i class="fa-solid fa-comments title-icon"></i> What people said</h2>
+              <p class="oss-note" style="margin:0 0 1.1rem;">
+                Public comments from maintainers and fellow contributors on the pull
+                requests below. Each one links to the original.
+              </p>
+              <div class="kudos-grid" id="kudos-grid"></div>
+              <p class="oss-note" id="kudos-note"></p>
+            </div>
+
             <h2 class="section-title" style="font-size:1rem;margin:.5rem 0 .75rem;">Where I contribute most</h2>
             <div class="oss-legend">
               <i style="background:var(--text)"></i>Merged&nbsp;&nbsp;
@@ -188,9 +185,11 @@
             </div>
             <div class="oss-chart" id="oss-chart"></div>
 
-            <h2 class="section-title" style="font-size:1rem;margin:.5rem 0 .75rem;">Repositories</h2>
-            <div id="oss-repos"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-brain fa-beat-fade"></i></span></div>
-            <nav class="oss-pager" id="oss-pager" aria-label="Repository pages"></nav>
+            <div id="oss-repos-wrap" hidden>
+              <h2 class="section-title" style="font-size:1rem;margin:.5rem 0 .75rem;">Repositories</h2>
+              <div id="oss-repos"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-brain fa-beat-fade"></i></span></div>
+              <nav class="oss-pager" id="oss-pager" aria-label="Repository pages"></nav>
+            </div>
 
             <p class="oss-note" id="oss-note"></p>
 
@@ -210,7 +209,6 @@
 
   var PER_PAGE = 5;
   var repos = [];
-  var page = 1;
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -219,19 +217,19 @@
   }
 
   function stat(cls, n, label) {
+    if (cls === 'repos') {
+      return '<button type="button" class="oss-stat repos oss-toggle" id="repos-toggle" aria-expanded="false" aria-controls="oss-repos-wrap">' +
+             '<div class="n">' + n + '</div><div class="l">' + label +
+             ' <i class="fa-solid fa-chevron-down"></i></div></button>';
+    }
     return '<div class="oss-stat ' + cls + '"><div class="n">' + n +
            '</div><div class="l">' + label + '</div></div>';
   }
 
-  function pageCount() {
-    return Math.max(1, Math.ceil(repos.length / PER_PAGE));
-  }
+  var shown = PER_PAGE;
 
-  function renderPage(scroll) {
-    var pages = pageCount();
-    page = Math.min(Math.max(1, page), pages);
-    var from = (page - 1) * PER_PAGE;
-    var slice = repos.slice(from, from + PER_PAGE);
+  function renderPage() {
+    var slice = repos.slice(0, shown);
 
     reposEl.innerHTML = slice.map(function (r) {
       return '<div class="oss-repo">' +
@@ -246,59 +244,45 @@
       '</div>';
     }).join('');
 
-    renderPager(pages, from, slice.length);
-
-    if (scroll) {
-      // Keep the list header in view when stepping pages, so the content
-      // does not appear to jump to an arbitrary scroll position.
-      var top = document.getElementById('oss-repos').getBoundingClientRect().top + window.pageYOffset;
-      window.scrollTo({ top: top - 90, behavior: 'smooth' });
+    var left = repos.length - slice.length;
+    var html = '';
+    if (left > 0) {
+      html += '<button type="button" class="oss-more" data-act="more">Show more <i class="fa-solid fa-chevron-down"></i></button>';
     }
-  }
-
-  function pageNumbers(current, pages) {
-    // Always show first and last; a window of neighbours around the current
-    // page; ellipsis for the rest. Keeps the control a fixed size.
-    if (pages <= 7) {
-      return Array.apply(null, { length: pages }).map(function (_, i) { return i + 1; });
+    if (shown > PER_PAGE) {
+      html += '<button type="button" class="oss-more" data-act="less">Show less <i class="fa-solid fa-chevron-up"></i></button>';
     }
-    var out = [1];
-    var lo = Math.max(2, current - 1);
-    var hi = Math.min(pages - 1, current + 1);
-    if (lo > 2) out.push('gap');
-    for (var n = lo; n <= hi; n++) out.push(n);
-    if (hi < pages - 1) out.push('gap');
-    out.push(pages);
-    return out;
-  }
-
-  function renderPager(pages, from, shown) {
-    if (pages <= 1) { pagerEl.innerHTML = ''; return; }
-
-    var html = '<button type="button" data-step="-1"' + (page === 1 ? ' disabled' : '') +
-               ' aria-label="Previous page">\u2039 Prev</button>';
-
-    pageNumbers(page, pages).forEach(function (n) {
-      if (n === 'gap') { html += '<span class="gap">\u2026</span>'; return; }
-      html += '<button type="button" data-page="' + n + '"' +
-              (n === page ? ' aria-current="page"' : '') +
-              ' aria-label="Page ' + n + '">' + n + '</button>';
-    });
-
-    html += '<button type="button" data-step="1"' + (page === pages ? ' disabled' : '') +
-            ' aria-label="Next page">Next \u203a</button>';
-    html += '<span class="range">' + (from + 1) + '\u2013' + (from + shown) +
-            ' of ' + repos.length + ' repositories</span>';
+    if (repos.length > PER_PAGE) {
+      html += '<span class="range">' + slice.length + ' of ' + repos.length + ' repositories</span>';
+    }
     pagerEl.innerHTML = html;
   }
 
   pagerEl.addEventListener('click', function (ev) {
     var btn = ev.target.closest('button');
-    if (!btn || btn.disabled) return;
-    if (btn.dataset.page) page = parseInt(btn.dataset.page, 10);
-    else if (btn.dataset.step) page += parseInt(btn.dataset.step, 10);
-    else return;
-    renderPage(true);
+    if (!btn) return;
+    if (btn.dataset.act === 'more') shown = Math.min(repos.length, shown + PER_PAGE);
+    else if (btn.dataset.act === 'less') {
+      shown = PER_PAGE;
+      var top = reposEl.getBoundingClientRect().top + window.pageYOffset;
+      window.scrollTo({ top: top - 90, behavior: 'smooth' });
+    } else return;
+    renderPage();
+  });
+
+  statsEl.addEventListener('click', function (ev) {
+    var t = ev.target.closest('#repos-toggle');
+    if (!t) return;
+    var wrap = document.getElementById('oss-repos-wrap');
+    var open = t.getAttribute('aria-expanded') === 'true';
+    wrap.hidden = open;
+    t.setAttribute('aria-expanded', open ? 'false' : 'true');
+    var ic = t.querySelector('i');
+    if (ic) ic.className = open ? 'fa-solid fa-chevron-down' : 'fa-solid fa-chevron-up';
+    if (!open) {
+      var top = wrap.getBoundingClientRect().top + window.pageYOffset;
+      window.scrollTo({ top: top - 90, behavior: 'smooth' });
+    }
   });
 
   function render(d) {
@@ -349,7 +333,7 @@
     }
 
     repos = d.repos;
-    page = 1;
+    shown = PER_PAGE;
     renderPage();
 
     noteEl.textContent =
