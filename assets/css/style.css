@@ -308,6 +308,7 @@ main.wrap { padding-bottom: 3rem; }
 
 .hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 3rem; align-items: center; padding: 4rem 0 3rem; }
 .hero h1 { font-size: 2.9rem; line-height: 1.1; letter-spacing: -.02em; margin-bottom: .9rem; }
+.hi-dog { display: inline-block; vertical-align: middle; height: 1.6em; width: auto; margin-left: .2em; border-radius: 10px; background: #fff; border: 1px solid var(--border); }
 .wave { display: inline-block; font-size: .8em; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s 2; }
 @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } }
 @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
