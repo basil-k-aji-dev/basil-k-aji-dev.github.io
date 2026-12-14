@@ -12,7 +12,7 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="icon" id="favicon" type="image/png" href="images/me.jpeg" />
-  <link rel="stylesheet" href="assets/css/style.css?v=8" />
+  <link rel="stylesheet" href="assets/css/style.css?v=9" />
   <style>
     /* Scoped to this page so the shared stylesheet stays untouched. */
 
@@ -20,7 +20,7 @@
        sidebar, so without this override `main` renders inside the 260px
        sidebar column and the chart has no room to draw. */
     .page-wrapper { grid-template-columns: 1fr; }
-    .main-content { padding: 2rem 0; }
+    .main-content { max-width: 1040px; margin: 0 auto; padding: 2rem 20px; }
     .oss-stats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1.75rem; }
     .oss-stat {
       flex: 1 1 140px; border: 1px solid var(--border); border-radius: var(--radius);
@@ -30,7 +30,7 @@
     .oss-stat .l { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
     .oss-stat.merged .n { color: var(--text); }
     .oss-stat.review .n { color: var(--review); }
-    .oss-stat.repos  .n { color: var(--accent); }
+    .oss-stat.repos  .n, .oss-stat.prs .n { color: var(--accent); }
 
     .oss-chart { margin: 0 0 2rem; }
     .oss-row { display: grid; grid-template-columns: minmax(0,13rem) minmax(0,1fr) auto; gap: .6rem; align-items: center; margin-bottom: .4rem; }
@@ -301,6 +301,7 @@
 
   function render(d) {
     statsEl.innerHTML =
+      stat('prs', d.merged + d.in_review, 'Pull requests') +
       stat('merged', d.merged, 'Merged') +
       stat('review', d.in_review, 'In review') +
       stat('repos',  d.repo_count, 'Repositories');
