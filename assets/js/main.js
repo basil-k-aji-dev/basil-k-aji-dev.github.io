@@ -100,3 +100,20 @@ if (toTop) {
       if (reposEl) reposEl.innerHTML = '<p class="card-sub">See <a href="contributions.html">all contributions</a>.</p>';
     });
 })();
+
+// ── CV viewer ─────────────────────────────────────────────────────────────
+(function () {
+  const dlg = document.getElementById('cv-dialog');
+  const openBtn = document.getElementById('cv-open');
+  if (!dlg || !openBtn || typeof dlg.showModal !== 'function') {
+    if (openBtn) openBtn.addEventListener('click', () => window.open('assets/Basil_K_Aji_Resume.pdf', '_blank', 'noopener'));
+    return;
+  }
+  const frame = document.getElementById('cv-frame');
+  openBtn.addEventListener('click', () => {
+    if (!frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
+    dlg.showModal();
+  });
+  document.getElementById('cv-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+})();

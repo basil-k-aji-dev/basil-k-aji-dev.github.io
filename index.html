@@ -56,6 +56,7 @@
         <div class="ctas">
           <a class="btn solid" href="mailto:basilkaji5@gmail.com">Contact me</a>
           <a class="btn" href="contributions.html">Open-source work &rarr;</a>
+          <button class="btn" type="button" id="cv-open"><i class="fa-solid fa-file-lines"></i> View CV</button>
         </div>
         <div class="social-links" aria-label="Social links">
           <a href="https://github.com/basil-k-aji-dev" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
@@ -74,7 +75,7 @@
     <section id="about">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">About</h2>
+          <h2 class="section-title"><i class="fa-solid fa-user title-icon"></i> About</h2>
         </div>
         <div class="section-body about-grid">
           <div>
@@ -118,7 +119,7 @@
     <section id="work">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F517; Open-source contributions</h2>
+          <h2 class="section-title"><i class="fa-solid fa-link title-icon"></i> Open-source contributions</h2>
         </div>
         <div class="section-body">
           <div class="card-grid" id="home-repos"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-circle-notch fa-spin"></i></span></div>
@@ -131,7 +132,7 @@
     <section id="publications">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F4DC; Publications</h2>
+          <h2 class="section-title"><i class="fa-solid fa-scroll title-icon"></i> Publications</h2>
         </div>
         <div class="section-body">
           <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
@@ -145,7 +146,7 @@
     <section id="services">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F4CB; Services</h2>
+          <h2 class="section-title"><i class="fa-solid fa-clipboard-list title-icon"></i> Services</h2>
         </div>
         <div class="section-body">
           <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
@@ -159,7 +160,7 @@
     <section id="education">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F3EB; Education</h2>
+          <h2 class="section-title"><i class="fa-solid fa-graduation-cap title-icon"></i> Education</h2>
         </div>
         <div class="section-body">
           <div class="timeline">
@@ -187,7 +188,7 @@
     <section id="honours">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F3C6; Honours &amp; Awards</h2>
+          <h2 class="section-title"><i class="fa-solid fa-trophy title-icon"></i> Honours &amp; Awards</h2>
         </div>
         <div class="section-body">
           <ul class="honours-list">
@@ -203,7 +204,7 @@
     <section id="certifications">
       <div class="section">
         <div class="section-header">
-          <h2 class="section-title">&#x1F3C5; Certifications &amp; Achievements</h2>
+          <h2 class="section-title"><i class="fa-solid fa-medal title-icon"></i> Certifications &amp; Achievements</h2>
         </div>
         <div class="section-body">
           <div class="card-grid">
@@ -260,6 +261,18 @@
   <!-- ══════════════════════════════════════════════════════════
        FOOTER
   ══════════════════════════════════════════════════════════ -->
+  <dialog class="cv-dialog" id="cv-dialog" aria-label="Curriculum vitae">
+    <div class="cv-bar">
+      <strong>Curriculum vitae</strong>
+      <span class="cv-actions">
+        <a class="btn solid" href="assets/Basil_K_Aji_Resume.pdf" download="Basil_K_Aji_CV.pdf"><i class="fa-solid fa-download"></i> Download</a>
+        <button class="icon-btn" type="button" id="cv-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </span>
+    </div>
+    <iframe class="cv-frame" id="cv-frame" title="CV preview" data-src="assets/Basil_K_Aji_Resume.pdf#toolbar=0&amp;navpanes=0"></iframe>
+    <p class="cv-fallback">Can't see the preview? <a href="assets/Basil_K_Aji_Resume.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a>.</p>
+  </dialog>
+
   <button class="icon-btn to-top" id="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
   <script src="assets/js/main.js"></script>
   <script>
