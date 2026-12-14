@@ -311,7 +311,7 @@ main.wrap { padding-bottom: 3rem; }
 .hero h1 { font-size: 2.9rem; line-height: 1.1; letter-spacing: -.02em; margin-bottom: .9rem; }
 .greet { white-space: nowrap; }
 .hi-dog { display: inline-block; vertical-align: middle; height: 1.6em; width: auto; margin-left: .2em; }
-[data-theme="dark"] .hi-dog { filter: invert(1); }
+[data-theme="dark"] .hi-dog { filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff); }
 .wave { display: inline-block; font-size: .8em; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s 2; }
 @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } }
 @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
