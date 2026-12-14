@@ -101,19 +101,51 @@ if (toTop) {
     });
 })();
 
-// ── CV viewer ─────────────────────────────────────────────────────────────
+// ── CV viewer (pdf.js, so the preview works on phones too) ────────────────
 (function () {
+  const PDF_URL = 'assets/Basil_K_Aji_Resume.pdf';
+  const PDFJS = 'assets/vendor/pdfjs/pdf.min.js';
+  const WORKER = 'assets/vendor/pdfjs/pdf.worker.min.js';
   const dlg = document.getElementById('cv-dialog');
   const openBtn = document.getElementById('cv-open');
-  if (!dlg || !openBtn || typeof dlg.showModal !== 'function') {
-    if (openBtn) openBtn.addEventListener('click', () => window.open('assets/Basil_K_Aji_Resume.pdf', '_blank', 'noopener'));
-    return;
-  }
-  const frame = document.getElementById('cv-frame');
-  openBtn.addEventListener('click', () => {
-    if (!frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
-    dlg.showModal();
+  const pages = document.getElementById('cv-pages');
+  if (!dlg || !openBtn || !pages) return;
+
+  const fallback = () => { pages.innerHTML = '<p class="cv-fallback">The preview could not load. <a href="' + PDF_URL + '" target="_blank" rel="noopener">Open the PDF in a new tab</a>.</p>'; };
+  const loadScript = src => new Promise((ok, fail) => {
+    const el = document.createElement('script');
+    el.src = src; el.onload = ok; el.onerror = fail; document.head.appendChild(el);
   });
-  document.getElementById('cv-close').addEventListener('click', () => dlg.close());
+
+  let rendered = false;
+  async function render() {
+    if (rendered) return;
+    rendered = true;
+    try {
+      if (!window.pdfjsLib) await loadScript(PDFJS);
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = WORKER;
+      const pdf = await window.pdfjsLib.getDocument(PDF_URL).promise;
+      pages.innerHTML = '';
+      const scale = Math.min(2, (window.devicePixelRatio || 1) * 1.5);
+      for (let n = 1; n <= pdf.numPages; n++) {
+        const page = await pdf.getPage(n);
+        const viewport = page.getViewport({ scale });
+        const canvas = document.createElement('canvas');
+        canvas.width = viewport.width; canvas.height = viewport.height;
+        pages.appendChild(canvas);
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+      }
+    } catch (e) {
+      rendered = false;
+      fallback();
+    }
+  }
+
+  openBtn.addEventListener('click', () => {
+    if (typeof dlg.showModal === 'function') { dlg.showModal(); render(); }
+    else window.open(PDF_URL, '_blank', 'noopener');
+  });
+  const close = document.getElementById('cv-close');
+  if (close) close.addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 })();
