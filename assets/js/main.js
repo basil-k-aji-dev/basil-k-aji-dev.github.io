@@ -32,3 +32,41 @@ const observer = new IntersectionObserver(entries => {
 }, { rootMargin: '-30% 0px -60% 0px' });
 
 sections.forEach(s => observer.observe(s));
+
+// ── Theme toggle ──────────────────────────────────────────────────────────
+const themeBtn = document.getElementById('theme-toggle');
+function applyThemeIcon() {
+  if (!themeBtn) return;
+  const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+  themeBtn.innerHTML = dark ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+}
+if (themeBtn) {
+  applyThemeIcon();
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    applyThemeIcon();
+  });
+}
+
+// ── Mobile menu ───────────────────────────────────────────────────────────
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('nav-links');
+if (navToggle && navMenu) {
+  const setOpen = open => {
+    navMenu.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  };
+  navToggle.addEventListener('click', () => setOpen(!navMenu.classList.contains('open')));
+  navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+}
+
+// ── Back to top ───────────────────────────────────────────────────────────
+const toTop = document.getElementById('to-top');
+if (toTop) {
+  window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 600), { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+}

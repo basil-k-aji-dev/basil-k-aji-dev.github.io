@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>(function(){var t=localStorage.getItem("theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t);})();</script>
   <title>Basil K Aji – Homepage</title>
   <meta name="description" content="Personal homepage of Basil K Aji" />
   <!-- Google Font (optional, remove if offline) -->
@@ -27,13 +29,17 @@
   <nav class="site-nav" aria-label="Site navigation">
     <div class="nav-inner">
       <span class="nav-brand">BASIL K AJI</span>
-      <div class="nav-links">
+      <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#publications">Publications</a>
         <a href="contributions.html">Contributions</a>
         <a href="#services">Services</a>
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fa-solid fa-bars"></i></button>
       </div>
     </div>
   </nav>
@@ -176,17 +182,20 @@
 
             </div><!-- /timeline -->
 
-            <h3 style="font-size:1.25rem; font-weight:700; color:var(--text); margin:1.5rem 0 .6rem;">
-              Honours &amp; Awards
-            </h3>
-            <div class="award-item">
-              Distinction – MCA in AI, Amrita University
+            <h3 class="subhead">Honours &amp; Awards</h3>
+            <div class="card-grid">
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+              <div><div class="card-title">Distinction</div><div class="card-sub">MCA in AI, Amrita University</div></div>
             </div>
-            <div class="award-item">
-              First Class with Honours – MCA in AI, Amrita University
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+              <div><div class="card-title">First Class with Honours</div><div class="card-sub">MCA in AI, Amrita University</div></div>
             </div>
-            <div class="award-item">
-              First Class with Honours – Bachelor's Degree, Mahatma Gandhi University
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+              <div><div class="card-title">First Class with Honours</div><div class="card-sub">Bachelor's Degree, Mahatma Gandhi University</div></div>
+            </div>
             </div>
 
           </div><!-- /section-body -->
@@ -200,13 +209,36 @@
             <h2 class="section-title">&#x1F3C5; Certifications &amp; Achievements</h2>
           </div>
           <div class="section-body">
-            <div class="award-item">AWS SimuLearn: AI Practitioner</div>
-            <div class="award-item">AWS Securing Agent Identities Demonstrated</div>
-            <div class="award-item">Google Generative AI Fundamentals</div>
-            <div class="award-item">NACTET Certified in Data Science</div>
-            <div class="award-item">Oracle Agentic AI Foundations</div>
-            <div class="award-item">Oracle OCI Architect Associate</div>
-            <div class="award-item">Oracle Cloud Infrastructure AI Foundations</div>
+            <div class="card-grid">
+            <div class="card">
+              <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
+              <div><div class="card-title">AWS SimuLearn: AI Practitioner</div><div class="card-sub">AWS</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
+              <div><div class="card-title">AWS Securing Agent Identities Demonstrated</div><div class="card-sub">AWS</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-brands fa-google"></i></div>
+              <div><div class="card-title">Google Generative AI Fundamentals</div><div class="card-sub">Google</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div><div class="card-title">NACTET Certified in Data Science</div><div class="card-sub">NACTET</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+              <div><div class="card-title">Oracle Agentic AI Foundations</div><div class="card-sub">Oracle</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+              <div><div class="card-title">Oracle OCI Architect Associate</div><div class="card-sub">Oracle</div></div>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+              <div><div class="card-title">Oracle Cloud Infrastructure AI Foundations</div><div class="card-sub">Oracle</div></div>
+            </div>
+            </div>
           </div>
         </div>
       </section>
@@ -217,6 +249,7 @@
   <!-- ══════════════════════════════════════════════════════════
        FOOTER
   ══════════════════════════════════════════════════════════ -->
+  <button class="icon-btn to-top" id="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
   <script src="assets/js/main.js"></script>
   <script>
     // Round favicon
