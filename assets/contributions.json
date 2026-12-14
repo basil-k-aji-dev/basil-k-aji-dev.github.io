@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-13T03:42:58Z",
+  "generated": "2026-12-14T03:02:27Z",
   "excludes_own_repos": true,
-  "merged": 101,
-  "in_review": 86,
-  "repo_count": 52,
-  "all_prs_including_own": 230,
+  "merged": 103,
+  "in_review": 87,
+  "repo_count": 55,
+  "all_prs_including_own": 233,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -709,9 +709,16 @@
     },
     {
       "repo": "traceloop/openllmetry",
-      "merged": 0,
-      "open": 7,
+      "merged": 1,
+      "open": 6,
       "prs": [
+        {
+          "number": 4742,
+          "title": "fix(mistralai): record gen_ai.response.finish_reasons and request parameters on chat spans",
+          "url": "https://github.com/traceloop/openllmetry/pull/4742",
+          "state": "merged",
+          "updated": "2026-12-13"
+        },
         {
           "number": 4470,
           "title": "fix(qdrant): restore search instrumentation on qdrant-client >= 1.12",
@@ -751,13 +758,6 @@
           "number": 4743,
           "title": "fix(writer): record gen_ai.response.finish_reasons and gen_ai.response.id on chat spans",
           "url": "https://github.com/traceloop/openllmetry/pull/4743",
-          "state": "open",
-          "updated": "2026-11-24"
-        },
-        {
-          "number": 4742,
-          "title": "fix(mistralai): record gen_ai.response.finish_reasons and request parameters on chat spans",
-          "url": "https://github.com/traceloop/openllmetry/pull/4742",
           "state": "open",
           "updated": "2026-11-24"
         }
@@ -1091,7 +1091,7 @@
           "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
           "url": "https://github.com/AlexsJones/llmfit/pull/1328",
           "state": "open",
-          "updated": "2026-12-12"
+          "updated": "2026-12-13"
         },
         {
           "number": 1323,
@@ -1317,7 +1317,7 @@
           "title": "fix(authflow): let the device flow finish when PKCE is enforced",
           "url": "https://github.com/dexidp/dex/pull/5272",
           "state": "open",
-          "updated": "2026-12-11"
+          "updated": "2026-12-13"
         },
         {
           "number": 5271,
@@ -1478,6 +1478,21 @@
       "total": 1
     },
     {
+      "repo": "itzg/docker-minecraft-server",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 4437,
+          "title": "fix: keep the last digit of suffix-less sizes in normalizeMemSize",
+          "url": "https://github.com/itzg/docker-minecraft-server/pull/4437",
+          "state": "merged",
+          "updated": "2026-12-13"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "Tencent/BrowserSkill",
       "merged": 1,
       "open": 0,
@@ -1548,6 +1563,21 @@
           "url": "https://github.com/alphacep/vosk-api/pull/2081",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "Avenx-JS/avenx-js",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2402,
+          "title": "fix(validation): compare number and range inputs by value in data-ax-validate",
+          "url": "https://github.com/Avenx-JS/avenx-js/pull/2402",
+          "state": "open",
+          "updated": "2026-12-13"
         }
       ],
       "total": 1
@@ -1637,7 +1667,7 @@
           "title": "fix(rspack): match the packages/rspack checkout by path segment, not substring",
           "url": "https://github.com/meteor/meteor/pull/15088",
           "state": "open",
-          "updated": "2026-12-12"
+          "updated": "2026-12-13"
         }
       ],
       "total": 1
@@ -1713,6 +1743,21 @@
           "url": "https://github.com/rylena/sshdesk/pull/6",
           "state": "open",
           "updated": "2026-09-13"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "THU-MAIC/OpenMAIC",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2558,
+          "title": "fix(export): resolve relative and H/V/S/T path commands in PPTX shapes (AI-assisted)",
+          "url": "https://github.com/THU-MAIC/OpenMAIC/pull/2558",
+          "state": "open",
+          "updated": "2026-12-14"
         }
       ],
       "total": 1
