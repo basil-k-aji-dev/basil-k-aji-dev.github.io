@@ -126,12 +126,13 @@ li { margin-bottom: .3em; }
 .sidebar-meta  { font-size: .8rem; color: var(--muted); text-align: left; margin-bottom: 1rem; }
 .sidebar-meta span { display: flex; align-items: center; gap: .4rem; margin-bottom: .35rem; }
 .social-links  { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin-top: .5rem; }
-.social-links a {
+.social-links a, .social-links .soon {
   display: flex; align-items: center; justify-content: center;
   width: 32px; height: 32px; border-radius: 50%;
   background: var(--accent-lt); color: var(--accent);
   font-size: .82rem; transition: background var(--trans), color var(--trans);
 }
+.social-links .soon { opacity: .55; cursor: default; }
 .social-links a:hover { background: var(--accent); color: var(--surface); text-decoration: none; }
 
 /* ============================
@@ -385,7 +386,7 @@ main.wrap { padding-bottom: 3rem; }
   .page-wrapper { padding: 1rem .75rem 2.5rem; gap: 1rem; }
   .sidebar { padding: 1.25rem 1rem; }
   .avatar-wrap img { width: 112px; height: 112px; }
-  .social-links a { width: 40px; height: 40px; font-size: .95rem; }
+  .social-links a, .social-links .soon { width: 40px; height: 40px; font-size: .95rem; }
   .card-grid { grid-template-columns: 1fr; }
   .main-content { padding: 1rem 0; }
   .section { margin-bottom: 2rem; }
