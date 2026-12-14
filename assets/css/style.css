@@ -269,6 +269,8 @@ li { margin-bottom: .3em; }
   display: flex; align-items: center; justify-content: center;
   background: var(--accent-lt); color: var(--accent); font-size: 1rem;
 }
+.card-icon.brand { background: #fff; border: 1px solid var(--border); }
+.card-icon.brand img { width: 24px; height: 24px; object-fit: contain; }
 .card-title { font-size: .92rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
 .card-sub { font-size: .78rem; color: var(--muted); margin-top: .15rem; }
 .subhead { font-size: 1.1rem; font-weight: 700; color: var(--text); margin: 1.5rem 0 .7rem; }
