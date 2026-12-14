@@ -234,10 +234,29 @@ li { margin-bottom: .3em; }
    RESPONSIVE
    ============================ */
 @media (max-width: 768px) {
+  .nav-inner { padding: 0 1rem; gap: 1rem; }
+  .nav-links { gap: .9rem; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; }
   .page-wrapper { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.5rem 1rem 3rem; }
   .sidebar { position: static; }
-  .main-content { padding: 1.5rem; }
+  .main-content { padding: 1.5rem 0; }
   .paper-box { flex-direction: column; }
   .paper-thumb, .paper-thumb-placeholder, .paper-thumb img { width: 100%; flex: unset; }
-  .nav-links { gap: .8rem; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 14px; animation: none; background-size: 100% 100%; }
+  :root { --nav-h: 48px; }
+  .nav-brand { font-size: .88rem; }
+  .nav-links a { font-size: .8rem; }
+  .page-wrapper { padding: 1rem .75rem 2.5rem; gap: 1rem; }
+  .sidebar { padding: 1.25rem 1rem; }
+  .avatar-wrap img { width: 112px; height: 112px; }
+  .social-links a { width: 40px; height: 40px; font-size: .95rem; }
+  .main-content { padding: 1rem 0; }
+  .section { margin-bottom: 2rem; }
+  .section-title { font-size: 1.1rem; }
+  .timeline-school, .timeline-degree, .award-item { overflow-wrap: anywhere; }
+  .service-list li { flex-wrap: wrap; }
 }
