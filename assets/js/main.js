@@ -103,7 +103,7 @@ if (toTop) {
 
 // ── CV viewer (pdf.js, so the preview works on phones too) ────────────────
 (function () {
-  const PDF_URL = 'assets/Basil_K_Aji_Resume.pdf';
+  const PDF_URL = 'assets/Basil_K_Aji_Resume.pdf?v=2';
   const PDFJS = 'assets/vendor/pdfjs/pdf.min.js';
   const WORKER = 'assets/vendor/pdfjs/pdf.worker.min.js';
   const dlg = document.getElementById('cv-dialog');
