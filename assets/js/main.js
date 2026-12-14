@@ -142,9 +142,12 @@ if (toTop) {
     try {
       const pdf = await prepare();
       pages.innerHTML = '';
-      const scale = Math.min(2, (window.devicePixelRatio || 1) * 1.25);
+      const cssWidth = Math.max(300, pages.clientWidth - 24);
+      const dpr = Math.max(window.devicePixelRatio || 1, 2);
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
+        const base = page.getViewport({ scale: 1 });
+        const scale = Math.min(4, (cssWidth * dpr) / base.width);
         const viewport = page.getViewport({ scale });
         const canvas = document.createElement('canvas');
         canvas.width = viewport.width; canvas.height = viewport.height;
