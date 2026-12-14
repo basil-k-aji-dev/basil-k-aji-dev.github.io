@@ -308,6 +308,9 @@ main.wrap { padding-bottom: 3rem; }
 
 .hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 3rem; align-items: center; padding: 4rem 0 3rem; }
 .hero h1 { font-size: 2.9rem; line-height: 1.1; letter-spacing: -.02em; margin-bottom: .9rem; }
+.wave { display: inline-block; font-size: .8em; transform-origin: 70% 80%; animation: wave 2.4s ease-in-out 1s 2; }
+@keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } }
+@media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
 .hero .lead { color: var(--muted); font-size: 1.08rem; max-width: 34rem; margin-bottom: 1.4rem; }
 .ctas { display: flex; gap: .7rem; flex-wrap: wrap; margin-bottom: 1.3rem; }
 .hero .social-links { justify-content: flex-start; margin-top: 0; }
