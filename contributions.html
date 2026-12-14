@@ -12,7 +12,7 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="icon" id="favicon" type="image/png" href="images/me.jpeg" />
-  <link rel="stylesheet" href="assets/css/style.css?v=9" />
+  <link rel="stylesheet" href="assets/css/style.css?v=14" />
   <style>
     /* Scoped to this page so the shared stylesheet stays untouched. */
 
@@ -43,6 +43,9 @@
     .oss-bar .o { background: var(--review); }
     .oss-row .cnt { font-size: .8rem; color: var(--muted); min-width: 2.5rem; text-align: right; }
 
+    .oss-row[hidden], .kudo[hidden] { display: none; }
+    .oss-more { font: inherit; font-size: .85rem; cursor: pointer; margin-top: .6rem; padding: .45rem .9rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; }
+    .oss-more:hover { border-color: var(--accent); }
     .oss-legend { font-size: .8rem; color: var(--muted); margin-bottom: 1.5rem; }
     .oss-legend i { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .3rem; vertical-align: middle; }
 
@@ -80,7 +83,7 @@
        what pushed the page wider than the viewport. */
     @media (max-width: 680px) {
       .oss-stats { gap: .6rem; }
-      .oss-stat { flex: 1 1 100%; }
+      .oss-stat { flex: 1 1 calc(50% - .3rem); min-width: 0; }
       .oss-row { grid-template-columns: minmax(0,7.5rem) minmax(0,1fr) auto; gap: .45rem; }
       .oss-row .name { font-size: .8rem; }
       .oss-repo { padding: .75rem .8rem; }
@@ -153,6 +156,22 @@
   <div class="page-wrapper">
     <main class="main-content">
 
+      <section id="kudos">
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title"><i class="fa-solid fa-comments title-icon"></i> What people said</h2>
+          </div>
+          <div class="section-body">
+            <p class="oss-note" style="margin:0 0 1.1rem;">
+              Public comments from maintainers and fellow contributors on the pull
+              requests below. Each one links to the original.
+            </p>
+            <div class="kudos-grid" id="kudos-grid"></div>
+            <p class="oss-note" id="kudos-note"></p>
+          </div>
+        </div>
+      </section>
+
       <section id="contributions">
         <div class="section">
           <div class="section-header">
@@ -178,23 +197,6 @@
           </div>
         </div>
       </section>
-
-      <section id="kudos">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F4AC; What people said</h2>
-          </div>
-          <div class="section-body">
-            <p class="oss-note" style="margin:0 0 1.1rem;">
-              Public comments from maintainers and fellow contributors on the pull
-              requests above. Each one links to the original.
-            </p>
-            <div class="kudos-grid" id="kudos-grid"></div>
-            <p class="oss-note" id="kudos-note"></p>
-          </div>
-        </div>
-      </section>
-
     </main>
   </div>
 
@@ -309,7 +311,8 @@
     var peak = 0;
     d.repos.forEach(function (r) { peak = Math.max(peak, r.merged + r.open); });
 
-    chartEl.innerHTML = d.repos.map(function (r) {
+    var TOP = 10;
+    var rowsHtml = d.repos.map(function (r, i) {
       var total = r.merged + r.open;
       var pct = peak ? (total / peak) * 100 : 0;
       // Widths are shares of this row's own bar; the bar's width is the
@@ -326,7 +329,24 @@
         '</div>' +
         '<div class="cnt">' + total + '</div>' +
       '</div>';
-    }).join('');
+    });
+    chartEl.innerHTML = rowsHtml.join('');
+    var rows = chartEl.querySelectorAll('.oss-row');
+    if (rows.length > TOP) {
+      for (var k = TOP; k < rows.length; k++) rows[k].hidden = true;
+      var more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'oss-more';
+      more.setAttribute('aria-expanded', 'false');
+      more.innerHTML = 'Show all ' + rows.length + ' <i class="fa-solid fa-chevron-down"></i>';
+      more.addEventListener('click', function () {
+        var open = more.getAttribute('aria-expanded') === 'true';
+        for (var j = TOP; j < rows.length; j++) rows[j].hidden = open;
+        more.setAttribute('aria-expanded', open ? 'false' : 'true');
+        more.innerHTML = open ? 'Show all ' + rows.length + ' <i class="fa-solid fa-chevron-down"></i>' : 'Show top ' + TOP + ' <i class="fa-solid fa-chevron-up"></i>';
+      });
+      chartEl.appendChild(more);
+    }
 
     repos = d.repos;
     page = 1;
@@ -397,6 +417,26 @@
         return;
       }
       gridEl.innerHTML = list.map(card).join('');
+      var SHOW = 4;
+      var cards = gridEl.querySelectorAll('.kudo');
+      if (cards.length > SHOW) {
+        for (var i = SHOW; i < cards.length; i++) cards[i].hidden = true;
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'oss-more';
+        btn.setAttribute('aria-expanded', 'false');
+        var label = function (open) {
+          return open ? 'Show fewer <i class="fa-solid fa-chevron-up"></i>' : 'Show all ' + cards.length + ' <i class="fa-solid fa-chevron-down"></i>';
+        };
+        btn.innerHTML = label(false);
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          for (var j = SHOW; j < cards.length; j++) cards[j].hidden = open;
+          btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+          btn.innerHTML = label(!open);
+        });
+        gridEl.insertAdjacentElement('afterend', btn);
+      }
       noteEl.textContent =
         'Quoted verbatim from public pull request threads; an ellipsis marks ' +
         'omitted text. Curated by hand rather than generated, so nothing is ' +
