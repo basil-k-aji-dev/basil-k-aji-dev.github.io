@@ -70,3 +70,33 @@ if (toTop) {
   window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 600), { passive: true });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
+
+// ── Home: numbers and top repositories from assets/contributions.json ─────
+(function () {
+  const statsEl = document.getElementById('home-stats');
+  const reposEl = document.getElementById('home-repos');
+  if (!statsEl && !reposEl) return;
+  const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  fetch('assets/contributions.json')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => {
+      if (statsEl) {
+        const stat = (n, l) => '<div class="stat"><b>' + esc(n) + '</b><span>' + l + '</span></div>';
+        statsEl.innerHTML = stat(d.merged + d.in_review, 'Pull requests') + stat(d.merged, 'Merged') +
+                            stat(d.in_review, 'In review') + stat(d.repo_count, 'Repositories');
+      }
+      if (reposEl) {
+        const top = (d.repos || []).slice().sort((a, b) => (b.merged + b.open) - (a.merged + a.open)).slice(0, 6);
+        reposEl.innerHTML = top.map(r =>
+          '<a class="card" href="https://github.com/' + esc(r.repo) + '" target="_blank" rel="noopener">' +
+          '<div class="card-icon"><i class="fa-solid fa-code-pull-request"></i></div>' +
+          '<div><div class="card-title">' + esc(r.repo) + '</div>' +
+          '<div class="card-sub">' + esc(r.merged) + ' merged &middot; ' + esc(r.open) + ' in review</div></div></a>'
+        ).join('');
+      }
+    })
+    .catch(() => {
+      if (statsEl) statsEl.remove();
+      if (reposEl) reposEl.innerHTML = '<p class="card-sub">See <a href="contributions.html">all contributions</a>.</p>';
+    });
+})();

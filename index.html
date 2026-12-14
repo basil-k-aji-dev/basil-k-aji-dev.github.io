@@ -31,11 +31,10 @@
       <span class="nav-brand">BASIL K AJI</span>
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
-        <a href="#publications">Publications</a>
         <a href="contributions.html">Contributions</a>
-        <a href="#services">Services</a>
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
       </div>
       <div class="nav-actions">
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme"><i class="fa-solid fa-moon"></i></button>
@@ -47,55 +46,38 @@
   <!-- ══════════════════════════════════════════════════════════
        PAGE WRAPPER  (sidebar + main)
   ══════════════════════════════════════════════════════════ -->
-  <div class="page-wrapper">
+  <main class="wrap">
 
-    <!-- ── SIDEBAR ─────────────────────────────────────────── -->
-    <aside class="sidebar" aria-label="Author profile">
-
-      <div class="avatar-wrap">
-        <!-- Replace src with your actual photo path -->
-        <img src="images/me.jpeg"
-             alt="Profile photo of Basil K Aji" />
+    <!-- ── HERO ── -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Hi, I'm Basil.<br />I build vision &amp; AI systems.</h1>
+        <p class="lead">AI Engineer from Kerala, India. MBA in Generative AI at IIT, MCA in AI from Amrita University. Interested in computer vision and amodal perception.</p>
+        <div class="ctas">
+          <a class="btn solid" href="mailto:basilkaji5@gmail.com">Contact me</a>
+          <a class="btn" href="contributions.html">Open-source work &rarr;</a>
+        </div>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://github.com/basil-k-aji-dev" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:basilkaji5@gmail.com" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
       </div>
-
-      <div class="sidebar-name">Basil K Aji</div>
-      <div class="sidebar-title">AI Engineer</div>
-      <div class="sidebar-org">MBA in Generative AI, IIT &middot; MCA in AI, Amrita University</div>
-
-      <div class="sidebar-bio">
-        Passionate about Computer Vision. Always keen to connect with fellow CV enthusiasts!
+      <div class="hero-photo">
+        <img src="images/me.jpeg" alt="Profile photo of Basil K Aji" />
       </div>
+    </section>
 
-      <div class="sidebar-meta">
-        <span><i class="fa-solid fa-location-dot"></i> Kerala, India</span>
-        <span><i class="fa-solid fa-cake-candles"></i> 21 October 2002</span>
-        <span><i class="fa-solid fa-envelope"></i>
-          <a href="mailto:basilkaji5@gmail.com">basilkaji5@gmail.com</a>
-        </span>
-      </div>
+    <!-- ── NUMBERS (filled from assets/contributions.json) ── -->
+    <div class="stats" id="home-stats" aria-label="Open-source numbers"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-circle-notch fa-spin"></i></span></div>
 
-      <div class="social-links" aria-label="Social links">
-        <a href="#" title="GitHub"         aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="#" title="LinkedIn"       aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="#" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-        <a href="#" title="ORCID"          aria-label="ORCID"><i class="ai ai-orcid"></i></a>
-        <a href="#" title="ResearchGate"   aria-label="ResearchGate"><i class="ai ai-researchgate"></i></a>
-        <a href="#" title="Twitter / X"    aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-        <a href="#" title="CV / Resume"    aria-label="CV"><i class="ai ai-cv"></i></a>
-      </div>
-
-    </aside><!-- /sidebar -->
-
-    <!-- ── MAIN CONTENT ────────────────────────────────────── -->
-    <main class="main-content">
-
-      <!-- ── ABOUT ── -->
-      <section id="about">
-        <div class="section">
-          <div class="section-header">
-            <h1 class="section-title">About Me</h1>
-          </div>
-          <div class="section-body">
+    <!-- ── ABOUT ── -->
+    <section id="about">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">About</h2>
+        </div>
+        <div class="section-body about-grid">
+          <div>
             <p>
               Hi! I am <strong>Basil K Aji</strong>, an <strong>AI Engineer</strong> based in
               Kerala, India. I am currently pursuing an <strong>MBA in Generative AI</strong>
@@ -105,143 +87,173 @@
             </p>
             <br />
             <p>
-              I have a <strong>huge interest in Amodal Research</strong> — the fascinating challenge
+              I have a <strong>huge interest in Amodal Research</strong> &mdash; the fascinating challenge
               of enabling machines to perceive and reason about parts of objects that are hidden or
-              occluded from view. I love diving deep into how vision systems can go beyond what is
-              directly visible to build complete, holistic scene understanding, and I am actively
-              working on projects at the intersection of amodal perception and deep learning.
+              occluded from view. I am actively working on projects at the intersection of amodal
+              perception and deep learning.
             </p>
             <br />
             <p>
-              Are you also passionate about <strong>Computer Vision</strong>? Working on CV research,
-              building CV systems, or just curious about the field?
-              <strong>I would love to connect!</strong> Feel free to ping me — whether you want to
-              collaborate, discuss ideas, or just geek out about vision models.
-              Drop me an email or reach out on any of the social links below. 👋
+              Passionate about <strong>Computer Vision</strong>? <strong>I would love to connect!</strong>
+              Drop me an email, whether you want to collaborate or just talk about vision models.
             </p>
           </div>
-        </div>
-      </section>
-
-      <!-- ── PUBLICATIONS ── -->
-      <section id="publications">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F4DC; Publications</h2>
-          </div>
-          <div class="section-body">
-            <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
-              No publications yet — actively working on Computer Vision research. Watch this space!
-            </p>
-          </div><!-- /section-body -->
-        </div>
-      </section>
-
-      <!-- ── SERVICES ── -->
-      <section id="services">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F4CB; Services</h2>
-          </div>
-          <div class="section-body">
-            <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
-              Coming soon — services and community contributions will be listed here.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── EDUCATION ── -->
-      <section id="education">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F3EB; Education</h2>
-          </div>
-          <div class="section-body">
-            <div class="timeline">
-
-              <div class="timeline-item">
-                <div class="timeline-year">2026 – Present</div>
-                <div class="timeline-degree">MBA in Generative AI</div>
-                <div class="timeline-school">Indian Institute of Technology (IIT), India</div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-year">2024 – 2026</div>
-                <div class="timeline-degree">Masters in Artificial Intelligence</div>
-                <div class="timeline-school">Amrita University, India</div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-year">2020 – 2023</div>
-                <div class="timeline-degree">Bachelor's Degree</div>
-                <div class="timeline-school">Mahatma Gandhi University (MG University), Kerala, India</div>
-              </div>
-
-            </div><!-- /timeline -->
-          </div><!-- /section-body -->
-        </div>
-      </section>
-
-      <!-- ── HONOURS & AWARDS ── -->
-      <section id="honours">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F3C6; Honours &amp; Awards</h2>
-          </div>
-          <div class="section-body">
-            <ul class="honours-list">
-              <li>Distinction – MCA in AI, Amrita University</li>
-              <li>First Class with Honours – MCA in AI, Amrita University</li>
-              <li>First Class with Honours – Bachelor's Degree, Mahatma Gandhi University</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── CERTIFICATIONS & ACHIEVEMENTS ── -->
-      <section id="certifications">
-        <div class="section">
-          <div class="section-header">
-            <h2 class="section-title">&#x1F3C5; Certifications &amp; Achievements</h2>
-          </div>
-          <div class="section-body">
-            <div class="card-grid">
-            <div class="card">
-              <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
-              <div><div class="card-title">AWS SimuLearn: AI Practitioner</div><div class="card-sub">AWS</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
-              <div><div class="card-title">AWS Securing Agent Identities Demonstrated</div><div class="card-sub">AWS</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-brands fa-google"></i></div>
-              <div><div class="card-title">Google Generative AI Fundamentals</div><div class="card-sub">Google</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
-              <div><div class="card-title">NACTET Certified in Data Science</div><div class="card-sub">NACTET</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
-              <div><div class="card-title">Oracle Agentic AI Foundations</div><div class="card-sub">Oracle</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
-              <div><div class="card-title">Oracle OCI Architect Associate</div><div class="card-sub">Oracle</div></div>
-            </div>
-            <div class="card">
-              <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
-              <div><div class="card-title">Oracle Cloud Infrastructure AI Foundations</div><div class="card-sub">Oracle</div></div>
-            </div>
+          <div>
+            <h3 class="subhead">Interests</h3>
+            <div class="chips">
+              <span class="chip">Computer Vision</span>
+              <span class="chip">Amodal perception</span>
+              <span class="chip">Deep learning</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">Open source</span>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-    </main><!-- /main-content -->
-  </div><!-- /page-wrapper -->
+    <!-- ── OPEN-SOURCE (top repositories, from assets/contributions.json) ── -->
+    <section id="work">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F517; Open-source contributions</h2>
+        </div>
+        <div class="section-body">
+          <div class="card-grid" id="home-repos"><span class="loading" role="status" aria-label="Loading"><i class="fa-solid fa-circle-notch fa-spin"></i></span></div>
+          <p><a class="btn" href="contributions.html">See all contributions &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PUBLICATIONS ── -->
+    <section id="publications">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F4DC; Publications</h2>
+        </div>
+        <div class="section-body">
+          <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
+            No publications yet &mdash; actively working on Computer Vision research. Watch this space!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section id="services">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F4CB; Services</h2>
+        </div>
+        <div class="section-body">
+          <p style="color:var(--muted); font-style:italic; font-size:.9rem;">
+            Coming soon &mdash; services and community contributions will be listed here.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section id="education">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F3EB; Education</h2>
+        </div>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2026 &ndash; Present</div>
+              <div class="timeline-degree">MBA in Generative AI</div>
+              <div class="timeline-school">Indian Institute of Technology (IIT), India</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2024 &ndash; 2026</div>
+              <div class="timeline-degree">Masters in Artificial Intelligence</div>
+              <div class="timeline-school">Amrita University, India</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2020 &ndash; 2023</div>
+              <div class="timeline-degree">Bachelor's Degree</div>
+              <div class="timeline-school">Mahatma Gandhi University (MG University), Kerala, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HONOURS & AWARDS ── -->
+    <section id="honours">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F3C6; Honours &amp; Awards</h2>
+        </div>
+        <div class="section-body">
+          <ul class="honours-list">
+            <li>Distinction – MCA in AI, Amrita University</li>
+            <li>First Class with Honours – MCA in AI, Amrita University</li>
+            <li>First Class with Honours – Bachelor's Degree, Mahatma Gandhi University</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CERTIFICATIONS & ACHIEVEMENTS ── -->
+    <section id="certifications">
+      <div class="section">
+        <div class="section-header">
+          <h2 class="section-title">&#x1F3C5; Certifications &amp; Achievements</h2>
+        </div>
+        <div class="section-body">
+          <div class="card-grid">
+          <div class="card">
+            <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
+            <div><div class="card-title">AWS SimuLearn: AI Practitioner</div><div class="card-sub">AWS</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-brands fa-aws"></i></div>
+            <div><div class="card-title">AWS Securing Agent Identities Demonstrated</div><div class="card-sub">AWS</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-brands fa-google"></i></div>
+            <div><div class="card-title">Google Generative AI Fundamentals</div><div class="card-sub">Google</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div><div class="card-title">NACTET Certified in Data Science</div><div class="card-sub">NACTET</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <div><div class="card-title">Oracle Agentic AI Foundations</div><div class="card-sub">Oracle</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <div><div class="card-title">Oracle OCI Architect Associate</div><div class="card-sub">Oracle</div></div>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <div><div class="card-title">Oracle Cloud Infrastructure AI Foundations</div><div class="card-sub">Oracle</div></div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="contact">
+      <h3>Let's talk computer vision</h3>
+      <p>Collaboration, ideas, or just geeking out about vision models.</p>
+      <a class="btn solid" href="mailto:basilkaji5@gmail.com">Email me</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; Basil K Aji</span>
+      <span><a href="https://github.com/basil-k-aji-dev">GitHub</a> &middot; <a href="mailto:basilkaji5@gmail.com">Email</a></span>
+    </div>
+  </footer>
 
   <!-- ══════════════════════════════════════════════════════════
        FOOTER
