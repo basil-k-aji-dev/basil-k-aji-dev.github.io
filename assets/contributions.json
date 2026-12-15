@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-14T03:02:27Z",
+  "generated": "2026-12-15T09:19:06Z",
   "excludes_own_repos": true,
-  "merged": 103,
+  "merged": 107,
   "in_review": 87,
-  "repo_count": 55,
-  "all_prs_including_own": 233,
+  "repo_count": 59,
+  "all_prs_including_own": 237,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -892,6 +892,13 @@
       "open": 3,
       "prs": [
         {
+          "number": 9768,
+          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
+          "url": "https://github.com/comet-ml/opik/pull/9768",
+          "state": "open",
+          "updated": "2026-12-14"
+        },
+        {
           "number": 10089,
           "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
           "url": "https://github.com/comet-ml/opik/pull/10089",
@@ -904,13 +911,6 @@
           "url": "https://github.com/comet-ml/opik/pull/9764",
           "state": "open",
           "updated": "2026-12-04"
-        },
-        {
-          "number": 9768,
-          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
-          "url": "https://github.com/comet-ml/opik/pull/9768",
-          "state": "open",
-          "updated": "2026-12-03"
         },
         {
           "number": 9767,
@@ -968,31 +968,60 @@
           "title": "fix(llm): report cached and reasoning tokens on the LiteLLM path",
           "url": "https://github.com/crewAIInc/crewAI/pull/9797",
           "state": "open",
-          "updated": "2026-11-25"
+          "updated": "2026-12-14"
         },
         {
           "number": 9796,
           "title": "fix(azure): forward seed to Azure chat completions",
           "url": "https://github.com/crewAIInc/crewAI/pull/9796",
           "state": "open",
-          "updated": "2026-11-25"
+          "updated": "2026-12-14"
         },
         {
           "number": 9795,
           "title": "fix(openai): return streamed text when sync stream has no parsed result",
           "url": "https://github.com/crewAIInc/crewAI/pull/9795",
           "state": "open",
-          "updated": "2026-11-25"
+          "updated": "2026-12-14"
         },
         {
           "number": 9794,
           "title": "fix(openai): send response_format for async streaming response_model",
           "url": "https://github.com/crewAIInc/crewAI/pull/9794",
           "state": "open",
-          "updated": "2026-11-25"
+          "updated": "2026-12-14"
         }
       ],
       "total": 4
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1328,
+          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
+          "state": "merged",
+          "updated": "2026-12-15"
+        },
+        {
+          "number": 1323,
+          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
+          "state": "merged",
+          "updated": "2026-12-11"
+        },
+        {
+          "number": 1322,
+          "title": "fix(claim): reject NaN and infinite --min-tps",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
+          "state": "merged",
+          "updated": "2026-12-11"
+        }
+      ],
+      "total": 3
     },
     {
       "repo": "antvis/G6",
@@ -1077,35 +1106,6 @@
           "url": "https://github.com/t8y2/dbx/pull/10998",
           "state": "merged",
           "updated": "2026-10-03"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "AlexsJones/llmfit",
-      "merged": 2,
-      "open": 1,
-      "prs": [
-        {
-          "number": 1328,
-          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
-          "state": "open",
-          "updated": "2026-12-13"
-        },
-        {
-          "number": 1323,
-          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
-          "state": "merged",
-          "updated": "2026-12-11"
-        },
-        {
-          "number": 1322,
-          "title": "fix(claim): reject NaN and infinite --min-tps",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
-          "state": "merged",
-          "updated": "2026-12-11"
         }
       ],
       "total": 3
@@ -1433,6 +1433,21 @@
       "total": 1
     },
     {
+      "repo": "Avenx-JS/avenx-js",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2402,
+          "title": "fix(validation): compare number and range inputs by value in data-ax-validate",
+          "url": "https://github.com/Avenx-JS/avenx-js/pull/2402",
+          "state": "merged",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "browsh-org/browsh",
       "merged": 1,
       "open": 0,
@@ -1458,6 +1473,21 @@
           "url": "https://github.com/embeddings-benchmark/mteb/pull/6168",
           "state": "merged",
           "updated": "2026-12-09"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "freelensapp/freelens",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 3346,
+          "title": "Read decimal SI and milli suffixes and exponents in unitsToBytes",
+          "url": "https://github.com/freelensapp/freelens/pull/3346",
+          "state": "merged",
+          "updated": "2026-12-14"
         }
       ],
       "total": 1
@@ -1508,6 +1538,21 @@
       "total": 1
     },
     {
+      "repo": "THU-MAIC/OpenMAIC",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2558,
+          "title": "fix(export): resolve relative and H/V/S/T path commands in PPTX shapes (AI-assisted)",
+          "url": "https://github.com/THU-MAIC/OpenMAIC/pull/2558",
+          "state": "merged",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "version-fox/vfox",
       "merged": 1,
       "open": 0,
@@ -1538,6 +1583,21 @@
       "total": 1
     },
     {
+      "repo": "advplyr/audiobookshelf",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 5850,
+          "title": "fix: validate library autoScanCronExpression and tolerate invalid saved values",
+          "url": "https://github.com/advplyr/audiobookshelf/pull/5850",
+          "state": "open",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "agno-agi/agno",
       "merged": 0,
       "open": 1,
@@ -1563,21 +1623,6 @@
           "url": "https://github.com/alphacep/vosk-api/pull/2081",
           "state": "open",
           "updated": "2026-12-11"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "Avenx-JS/avenx-js",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2402,
-          "title": "fix(validation): compare number and range inputs by value in data-ax-validate",
-          "url": "https://github.com/Avenx-JS/avenx-js/pull/2402",
-          "state": "open",
-          "updated": "2026-12-13"
         }
       ],
       "total": 1
@@ -1718,6 +1763,36 @@
       "total": 1
     },
     {
+      "repo": "PDFMathTranslate/PDFMathTranslate",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1223,
+          "title": "fix(tencent): pass ignore_cache to BaseTranslator",
+          "url": "https://github.com/PDFMathTranslate/PDFMathTranslate/pull/1223",
+          "state": "open",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "prettier/prettier",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 20765,
+          "title": "fix(yaml): keep explicit key for flow collection keys after a comment",
+          "url": "https://github.com/prettier/prettier/pull/20765",
+          "state": "open",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "run-llama/llama_index",
       "merged": 0,
       "open": 1,
@@ -1743,21 +1818,6 @@
           "url": "https://github.com/rylena/sshdesk/pull/6",
           "state": "open",
           "updated": "2026-09-13"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "THU-MAIC/OpenMAIC",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2558,
-          "title": "fix(export): resolve relative and H/V/S/T path commands in PPTX shapes (AI-assisted)",
-          "url": "https://github.com/THU-MAIC/OpenMAIC/pull/2558",
-          "state": "open",
-          "updated": "2026-12-14"
         }
       ],
       "total": 1
