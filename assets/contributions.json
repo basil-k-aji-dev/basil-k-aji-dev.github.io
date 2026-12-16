@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-16T05:28:47Z",
+  "generated": "2026-12-16T20:40:43Z",
   "excludes_own_repos": true,
-  "merged": 108,
-  "in_review": 86,
+  "merged": 112,
+  "in_review": 82,
   "repo_count": 59,
   "all_prs_including_own": 237,
   "repos": [
@@ -241,22 +241,22 @@
     },
     {
       "repo": "pydantic/logfire",
-      "merged": 12,
-      "open": 2,
+      "merged": 14,
+      "open": 0,
       "prs": [
         {
           "number": 2977,
           "title": "Set gen_ai.operation.name on litellm chat spans",
           "url": "https://github.com/pydantic/logfire/pull/2977",
-          "state": "open",
-          "updated": "2026-12-11"
+          "state": "merged",
+          "updated": "2026-12-16"
         },
         {
           "number": 2973,
           "title": "Set gen_ai.request parameters on OpenAI Agents generation spans",
           "url": "https://github.com/pydantic/logfire/pull/2973",
-          "state": "open",
-          "updated": "2026-12-11"
+          "state": "merged",
+          "updated": "2026-12-16"
         },
         {
           "number": 3003,
@@ -524,9 +524,23 @@
     },
     {
       "repo": "tigerless-labs/autoharness",
-      "merged": 7,
-      "open": 2,
+      "merged": 8,
+      "open": 1,
       "prs": [
+        {
+          "number": 325,
+          "title": "fix(git-exclude): keep a landed create accounted when info/exclude cannot be read or written",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/325",
+          "state": "merged",
+          "updated": "2026-12-16"
+        },
+        {
+          "number": 323,
+          "title": "fix(metrics): skip unsafe names and unreadable sidecars among live skills",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/323",
+          "state": "open",
+          "updated": "2026-12-16"
+        },
         {
           "number": 326,
           "title": "fix(validate): check the cue before double-backtick skill pointers",
@@ -547,20 +561,6 @@
           "url": "https://github.com/tigerless-labs/autoharness/pull/321",
           "state": "merged",
           "updated": "2026-12-08"
-        },
-        {
-          "number": 325,
-          "title": "fix(git-exclude): keep a landed create accounted when info/exclude cannot be read or written",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/325",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
-          "number": 323,
-          "title": "fix(metrics): skip unsafe names and unreadable sidecars among live skills",
-          "url": "https://github.com/tigerless-labs/autoharness/pull/323",
-          "state": "open",
-          "updated": "2026-12-04"
         },
         {
           "number": 308,
@@ -851,6 +851,42 @@
       "total": 4
     },
     {
+      "repo": "comet-ml/opik",
+      "merged": 2,
+      "open": 2,
+      "prs": [
+        {
+          "number": 9764,
+          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
+          "url": "https://github.com/comet-ml/opik/pull/9764",
+          "state": "merged",
+          "updated": "2026-12-16"
+        },
+        {
+          "number": 9768,
+          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
+          "url": "https://github.com/comet-ml/opik/pull/9768",
+          "state": "open",
+          "updated": "2026-12-14"
+        },
+        {
+          "number": 10089,
+          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
+          "url": "https://github.com/comet-ml/opik/pull/10089",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
+        }
+      ],
+      "total": 4
+    },
+    {
       "repo": "compiler-explorer/compiler-explorer",
       "merged": 2,
       "open": 2,
@@ -882,42 +918,6 @@
           "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9978",
           "state": "open",
           "updated": "2026-12-08"
-        }
-      ],
-      "total": 4
-    },
-    {
-      "repo": "comet-ml/opik",
-      "merged": 1,
-      "open": 3,
-      "prs": [
-        {
-          "number": 9768,
-          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
-          "url": "https://github.com/comet-ml/opik/pull/9768",
-          "state": "open",
-          "updated": "2026-12-14"
-        },
-        {
-          "number": 10089,
-          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
-          "url": "https://github.com/comet-ml/opik/pull/10089",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9764,
-          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
-          "url": "https://github.com/comet-ml/opik/pull/9764",
-          "state": "open",
-          "updated": "2026-12-04"
-        },
-        {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "merged",
-          "updated": "2026-12-02"
         }
       ],
       "total": 4
@@ -1273,7 +1273,7 @@
           "title": "fix: escape glob metacharacters in watch ignore paths",
           "url": "https://github.com/trunk-rs/trunk/pull/1160",
           "state": "open",
-          "updated": "2026-12-10"
+          "updated": "2026-12-16"
         },
         {
           "number": 1161,
