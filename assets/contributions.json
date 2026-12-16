@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-15T09:19:06Z",
+  "generated": "2026-12-16T05:28:47Z",
   "excludes_own_repos": true,
-  "merged": 107,
-  "in_review": 87,
+  "merged": 108,
+  "in_review": 86,
   "repo_count": 59,
   "all_prs_including_own": 237,
   "repos": [
@@ -1433,6 +1433,21 @@
       "total": 1
     },
     {
+      "repo": "alphacep/vosk-api",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2081,
+          "title": "Validate the transcriber output type and name the missing input path",
+          "url": "https://github.com/alphacep/vosk-api/pull/2081",
+          "state": "merged",
+          "updated": "2026-12-15"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "Avenx-JS/avenx-js",
       "merged": 1,
       "open": 0,
@@ -1608,21 +1623,6 @@
           "url": "https://github.com/agno-agi/agno/pull/10652",
           "state": "open",
           "updated": "2026-11-24"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "alphacep/vosk-api",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2081,
-          "title": "Validate the transcriber output type and name the missing input path",
-          "url": "https://github.com/alphacep/vosk-api/pull/2081",
-          "state": "open",
-          "updated": "2026-12-11"
         }
       ],
       "total": 1
