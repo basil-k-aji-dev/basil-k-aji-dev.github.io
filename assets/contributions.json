@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-17T17:31:07Z",
+  "generated": "2026-12-18T03:36:13Z",
   "excludes_own_repos": true,
-  "merged": 112,
-  "in_review": 82,
+  "merged": 114,
+  "in_review": 80,
   "repo_count": 59,
   "all_prs_including_own": 237,
   "repos": [
@@ -815,6 +815,42 @@
       "total": 6
     },
     {
+      "repo": "compiler-explorer/compiler-explorer",
+      "merged": 4,
+      "open": 0,
+      "prs": [
+        {
+          "number": 9978,
+          "title": "Keep semicolons inside quoted names when stripping SPIR-V comments",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9978",
+          "state": "merged",
+          "updated": "2026-12-18"
+        },
+        {
+          "number": 9977,
+          "title": "Point SPIR-V label links at the label, not at a longer id it prefixes",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9977",
+          "state": "merged",
+          "updated": "2026-12-18"
+        },
+        {
+          "number": 9974,
+          "title": "Keep MSVC string data that is referenced before it is defined",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9974",
+          "state": "merged",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9973,
+          "title": "Fix LLVM IR DISubprogram parsing when the name contains parentheses",
+          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9973",
+          "state": "merged",
+          "updated": "2026-12-08"
+        }
+      ],
+      "total": 4
+    },
+    {
       "repo": "HKUDS/LightRAG",
       "merged": 4,
       "open": 0,
@@ -882,42 +918,6 @@
           "url": "https://github.com/comet-ml/opik/pull/9767",
           "state": "merged",
           "updated": "2026-12-02"
-        }
-      ],
-      "total": 4
-    },
-    {
-      "repo": "compiler-explorer/compiler-explorer",
-      "merged": 2,
-      "open": 2,
-      "prs": [
-        {
-          "number": 9977,
-          "title": "Point SPIR-V label links at the label, not at a longer id it prefixes",
-          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9977",
-          "state": "open",
-          "updated": "2026-12-09"
-        },
-        {
-          "number": 9974,
-          "title": "Keep MSVC string data that is referenced before it is defined",
-          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9974",
-          "state": "merged",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9973,
-          "title": "Fix LLVM IR DISubprogram parsing when the name contains parentheses",
-          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9973",
-          "state": "merged",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9978,
-          "title": "Keep semicolons inside quoted names when stripping SPIR-V comments",
-          "url": "https://github.com/compiler-explorer/compiler-explorer/pull/9978",
-          "state": "open",
-          "updated": "2026-12-08"
         }
       ],
       "total": 4
