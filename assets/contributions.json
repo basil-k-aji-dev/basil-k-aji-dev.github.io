@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-18T03:36:13Z",
+  "generated": "2026-12-18T17:15:20Z",
   "excludes_own_repos": true,
   "merged": 114,
   "in_review": 80,
@@ -1000,18 +1000,18 @@
       "open": 0,
       "prs": [
         {
+          "number": 1323,
+          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
+          "state": "merged",
+          "updated": "2026-12-18"
+        },
+        {
           "number": 1328,
           "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
           "url": "https://github.com/AlexsJones/llmfit/pull/1328",
           "state": "merged",
           "updated": "2026-12-15"
-        },
-        {
-          "number": 1323,
-          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
-          "state": "merged",
-          "updated": "2026-12-11"
         },
         {
           "number": 1322,
