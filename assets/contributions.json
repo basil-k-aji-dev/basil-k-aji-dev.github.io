@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-19T03:30:26Z",
+  "generated": "2026-12-19T16:24:00Z",
   "excludes_own_repos": true,
-  "merged": 114,
-  "in_review": 80,
-  "repo_count": 59,
-  "all_prs_including_own": 237,
+  "merged": 116,
+  "in_review": 87,
+  "repo_count": 67,
+  "all_prs_including_own": 240,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -774,7 +774,7 @@
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-12-11"
+          "updated": "2026-12-19"
         },
         {
           "number": 7466,
@@ -882,42 +882,6 @@
           "url": "https://github.com/HKUDS/LightRAG/pull/5018",
           "state": "merged",
           "updated": "2026-12-08"
-        }
-      ],
-      "total": 4
-    },
-    {
-      "repo": "comet-ml/opik",
-      "merged": 2,
-      "open": 2,
-      "prs": [
-        {
-          "number": 9764,
-          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
-          "url": "https://github.com/comet-ml/opik/pull/9764",
-          "state": "merged",
-          "updated": "2026-12-16"
-        },
-        {
-          "number": 9768,
-          "title": "[issue-9761] [SDK] fix: do not end a user-provided parent when an OpenAI or Gemini call fails",
-          "url": "https://github.com/comet-ml/opik/pull/9768",
-          "state": "open",
-          "updated": "2026-12-14"
-        },
-        {
-          "number": 10089,
-          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
-          "url": "https://github.com/comet-ml/opik/pull/10089",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "merged",
-          "updated": "2026-12-02"
         }
       ],
       "total": 4
@@ -1111,6 +1075,35 @@
       "total": 3
     },
     {
+      "repo": "comet-ml/opik",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 9764,
+          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
+          "url": "https://github.com/comet-ml/opik/pull/9764",
+          "state": "merged",
+          "updated": "2026-12-16"
+        },
+        {
+          "number": 10089,
+          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
+          "url": "https://github.com/comet-ml/opik/pull/10089",
+          "state": "open",
+          "updated": "2026-12-08"
+        },
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "vega/ts-json-schema-generator",
       "merged": 2,
       "open": 1,
@@ -1120,14 +1113,14 @@
           "title": "fix: honor additionalProperties for single-key, enum-key and never-key mapped types",
           "url": "https://github.com/vega/ts-json-schema-generator/pull/2586",
           "state": "merged",
-          "updated": "2026-12-09"
+          "updated": "2026-12-19"
         },
         {
           "number": 2584,
           "title": "fix: ignore ECMAScript #private class fields",
           "url": "https://github.com/vega/ts-json-schema-generator/pull/2584",
           "state": "merged",
-          "updated": "2026-12-09"
+          "updated": "2026-12-19"
         },
         {
           "number": 2585,
@@ -1273,7 +1266,7 @@
           "title": "fix: escape glob metacharacters in watch ignore paths",
           "url": "https://github.com/trunk-rs/trunk/pull/1160",
           "state": "open",
-          "updated": "2026-12-16"
+          "updated": "2026-12-19"
         },
         {
           "number": 1161,
@@ -1325,6 +1318,28 @@
           "url": "https://github.com/dexidp/dex/pull/5271",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "fyne-io/fyne",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 6747,
+          "title": "Keep percent-encoded credentials intact in GenericParent and GenericChild",
+          "url": "https://github.com/fyne-io/fyne/pull/6747",
+          "state": "open",
+          "updated": "2026-12-19"
+        },
+        {
+          "number": 6746,
+          "title": "Fix stripFormatPrecision for formats with a non-float verb",
+          "url": "https://github.com/fyne-io/fyne/pull/6746",
+          "state": "open",
+          "updated": "2026-12-19"
         }
       ],
       "total": 2
@@ -1413,6 +1428,28 @@
           "url": "https://github.com/react-native-datetimepicker/datetimepicker/pull/1083",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "uber-go/nilaway",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 591,
+          "title": "fix(config): ignore empty and whitespace-padded entries in list flags",
+          "url": "https://github.com/uber-go/nilaway/pull/591",
+          "state": "open",
+          "updated": "2026-12-19"
+        },
+        {
+          "number": 590,
+          "title": "fix(nolint): trim linter names and reject non-directive comments",
+          "url": "https://github.com/uber-go/nilaway/pull/590",
+          "state": "open",
+          "updated": "2026-12-19"
         }
       ],
       "total": 2
@@ -1523,6 +1560,21 @@
       "total": 1
     },
     {
+      "repo": "go-gremlins/gremlins",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 593,
+          "title": "fix(unleash): reject a negative --workers or --test-cpu",
+          "url": "https://github.com/go-gremlins/gremlins/pull/593",
+          "state": "merged",
+          "updated": "2026-12-19"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "itzg/docker-minecraft-server",
       "merged": 1,
       "open": 0,
@@ -1533,6 +1585,21 @@
           "url": "https://github.com/itzg/docker-minecraft-server/pull/4437",
           "state": "merged",
           "updated": "2026-12-13"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "mxsm/rocketmq-rust",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 15167,
+          "title": "[ISSUE #15169]\ud83d\udc1bReturn an error from BloomFilter::is_hit_bytes for out-of-range bit positions",
+          "url": "https://github.com/mxsm/rocketmq-rust/pull/15167",
+          "state": "merged",
+          "updated": "2026-12-19"
         }
       ],
       "total": 1
@@ -1748,6 +1815,21 @@
       "total": 1
     },
     {
+      "repo": "padok-team/burrito",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1246,
+          "title": "fix(api): keep merged runner override lists in a deterministic order",
+          "url": "https://github.com/padok-team/burrito/pull/1246",
+          "state": "open",
+          "updated": "2026-12-19"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "paperclipai/paperclip",
       "merged": 0,
       "open": 1,
@@ -1793,6 +1875,36 @@
       "total": 1
     },
     {
+      "repo": "python-telegram-bot/python-telegram-bot",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 5457,
+          "title": "Omit the thread query from Message.link when the thread id is missing",
+          "url": "https://github.com/python-telegram-bot/python-telegram-bot/pull/5457",
+          "state": "open",
+          "updated": "2026-12-19"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "reflex-dev/reflex",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 8399,
+          "title": "Skip virtual environments when renaming an app",
+          "url": "https://github.com/reflex-dev/reflex/pull/8399",
+          "state": "open",
+          "updated": "2026-12-19"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "run-llama/llama_index",
       "merged": 0,
       "open": 1,
@@ -1818,6 +1930,21 @@
           "url": "https://github.com/rylena/sshdesk/pull/6",
           "state": "open",
           "updated": "2026-09-13"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "TanStack/table",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 6705,
+          "title": "fix(table-core): skip NaN in median aggregation",
+          "url": "https://github.com/TanStack/table/pull/6705",
+          "state": "open",
+          "updated": "2026-12-19"
         }
       ],
       "total": 1
