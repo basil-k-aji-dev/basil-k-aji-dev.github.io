@@ -1,10 +1,10 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-20T03:12:34Z",
+  "generated": "2026-12-20T16:38:57Z",
   "excludes_own_repos": true,
   "merged": 117,
-  "in_review": 86,
-  "repo_count": 67,
+  "in_review": 85,
+  "repo_count": 66,
   "all_prs_including_own": 240,
   "repos": [
     {
@@ -1825,21 +1825,6 @@
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
           "updated": "2026-12-20"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "paperclipai/paperclip",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 14129,
-          "title": "fix(adapter-utils): correct the PATH join and the PATHEXT lookup in the managed git launcher",
-          "url": "https://github.com/paperclipai/paperclip/pull/14129",
-          "state": "open",
-          "updated": "2026-12-06"
         }
       ],
       "total": 1
