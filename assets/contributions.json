@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-19T16:24:00Z",
+  "generated": "2026-12-20T03:12:34Z",
   "excludes_own_repos": true,
-  "merged": 116,
-  "in_review": 87,
+  "merged": 117,
+  "in_review": 86,
   "repo_count": 67,
   "all_prs_including_own": 240,
   "repos": [
@@ -1257,6 +1257,28 @@
       "total": 2
     },
     {
+      "repo": "blue-yonder/tsfresh",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1151,
+          "title": "Return NaN for every ar_coefficient when the AR fit fails",
+          "url": "https://github.com/blue-yonder/tsfresh/pull/1151",
+          "state": "merged",
+          "updated": "2026-12-19"
+        },
+        {
+          "number": 1152,
+          "title": "Support f_agg=\"median\" in agg_linear_trend for numpy input",
+          "url": "https://github.com/blue-yonder/tsfresh/pull/1152",
+          "state": "open",
+          "updated": "2026-12-19"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "trunk-rs/trunk",
       "merged": 1,
       "open": 1,
@@ -1274,28 +1296,6 @@
           "url": "https://github.com/trunk-rs/trunk/pull/1161",
           "state": "merged",
           "updated": "2026-12-09"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "blue-yonder/tsfresh",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1152,
-          "title": "Support f_agg=\"median\" in agg_linear_trend for numpy input",
-          "url": "https://github.com/blue-yonder/tsfresh/pull/1152",
-          "state": "open",
-          "updated": "2026-12-10"
-        },
-        {
-          "number": 1151,
-          "title": "Return NaN for every ar_coefficient when the AR fit fails",
-          "url": "https://github.com/blue-yonder/tsfresh/pull/1151",
-          "state": "open",
-          "updated": "2026-12-10"
         }
       ],
       "total": 2
@@ -1824,7 +1824,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-20"
         }
       ],
       "total": 1
