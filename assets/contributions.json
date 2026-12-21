@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-21T03:35:12Z",
+  "generated": "2026-12-21T20:41:01Z",
   "excludes_own_repos": true,
-  "merged": 117,
-  "in_review": 85,
-  "repo_count": 66,
-  "all_prs_including_own": 240,
+  "merged": 124,
+  "in_review": 94,
+  "repo_count": 77,
+  "all_prs_including_own": 256,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -347,9 +347,16 @@
     },
     {
       "repo": "alibaba/open-code-review",
-      "merged": 8,
-      "open": 5,
+      "merged": 9,
+      "open": 4,
       "prs": [
+        {
+          "number": 1541,
+          "title": "docs(review): correct the default exclude list and test it against the json",
+          "url": "https://github.com/alibaba/open-code-review/pull/1541",
+          "state": "merged",
+          "updated": "2026-12-21"
+        },
         {
           "number": 2148,
           "title": "fix(config): mask MCP env and header values echoed by ocr config set",
@@ -377,13 +384,6 @@
           "url": "https://github.com/alibaba/open-code-review/pull/1873",
           "state": "open",
           "updated": "2026-11-23"
-        },
-        {
-          "number": 1541,
-          "title": "docs(review): correct the default exclude list and test it against the json",
-          "url": "https://github.com/alibaba/open-code-review/pull/1541",
-          "state": "open",
-          "updated": "2026-11-10"
         },
         {
           "number": 1598,
@@ -774,7 +774,7 @@
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         },
         {
           "number": 7466,
@@ -1017,6 +1017,35 @@
       "total": 3
     },
     {
+      "repo": "comet-ml/opik",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 10089,
+          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
+          "url": "https://github.com/comet-ml/opik/pull/10089",
+          "state": "merged",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 9764,
+          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
+          "url": "https://github.com/comet-ml/opik/pull/9764",
+          "state": "merged",
+          "updated": "2026-12-16"
+        },
+        {
+          "number": 9767,
+          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
+          "url": "https://github.com/comet-ml/opik/pull/9767",
+          "state": "merged",
+          "updated": "2026-12-02"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "jingyaogong/minimind",
       "merged": 3,
       "open": 0,
@@ -1046,6 +1075,35 @@
       "total": 3
     },
     {
+      "repo": "jooby-project/jooby",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 4078,
+          "title": "fix(value): report invalid date input as a type mismatch and accept ISO periods",
+          "url": "https://github.com/jooby-project/jooby/pull/4078",
+          "state": "merged",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 4077,
+          "title": "fix(cookie): skip a malformed pair instead of throwing in Cookie.decode",
+          "url": "https://github.com/jooby-project/jooby/pull/4077",
+          "state": "merged",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 4076,
+          "title": "fix(router): keep regex path parameter names and reverse routing intact",
+          "url": "https://github.com/jooby-project/jooby/pull/4076",
+          "state": "merged",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "t8y2/dbx",
       "merged": 3,
       "open": 0,
@@ -1070,35 +1128,6 @@
           "url": "https://github.com/t8y2/dbx/pull/10998",
           "state": "merged",
           "updated": "2026-10-03"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "comet-ml/opik",
-      "merged": 2,
-      "open": 1,
-      "prs": [
-        {
-          "number": 9764,
-          "title": "[issue-9760] [SDK] fix: set the requested model when an Anthropic span starts",
-          "url": "https://github.com/comet-ml/opik/pull/9764",
-          "state": "merged",
-          "updated": "2026-12-16"
-        },
-        {
-          "number": 10089,
-          "title": "[issue-10086] [SDK] fix: type OpikCallbackHandler tags option as string[]",
-          "url": "https://github.com/comet-ml/opik/pull/10089",
-          "state": "open",
-          "updated": "2026-12-08"
-        },
-        {
-          "number": 9767,
-          "title": "[issue-9759] [SDK] fix: log trackOpenAI calls as llm spans",
-          "url": "https://github.com/comet-ml/opik/pull/9767",
-          "state": "merged",
-          "updated": "2026-12-02"
         }
       ],
       "total": 3
@@ -1167,25 +1196,25 @@
       "open": 3,
       "prs": [
         {
-          "number": 4539,
-          "title": "fix(smolagents): record a failed step's exception once",
-          "url": "https://github.com/Arize-ai/openinference/pull/4539",
-          "state": "open",
-          "updated": "2026-12-11"
-        },
-        {
           "number": 4541,
           "title": "fix(litellm): end Anthropic messages stream spans when unread or closed early",
           "url": "https://github.com/Arize-ai/openinference/pull/4541",
           "state": "open",
-          "updated": "2026-12-10"
+          "updated": "2026-12-21"
         },
         {
           "number": 4540,
           "title": "fix(vertexai): keep partial stream output when the stream raises mid-way",
           "url": "https://github.com/Arize-ai/openinference/pull/4540",
           "state": "open",
-          "updated": "2026-12-09"
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 4539,
+          "title": "fix(smolagents): record a failed step's exception once",
+          "url": "https://github.com/Arize-ai/openinference/pull/4539",
+          "state": "open",
+          "updated": "2026-12-11"
         }
       ],
       "total": 3
@@ -1262,18 +1291,40 @@
       "open": 1,
       "prs": [
         {
+          "number": 1152,
+          "title": "Support f_agg=\"median\" in agg_linear_trend for numpy input",
+          "url": "https://github.com/blue-yonder/tsfresh/pull/1152",
+          "state": "open",
+          "updated": "2026-12-21"
+        },
+        {
           "number": 1151,
           "title": "Return NaN for every ar_coefficient when the AR fit fails",
           "url": "https://github.com/blue-yonder/tsfresh/pull/1151",
           "state": "merged",
           "updated": "2026-12-19"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "dexidp/dex",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 5272,
+          "title": "fix(authflow): let the device flow finish when PKCE is enforced",
+          "url": "https://github.com/dexidp/dex/pull/5272",
+          "state": "merged",
+          "updated": "2026-12-21"
         },
         {
-          "number": 1152,
-          "title": "Support f_agg=\"median\" in agg_linear_trend for numpy input",
-          "url": "https://github.com/blue-yonder/tsfresh/pull/1152",
+          "number": 5271,
+          "title": "fix(atlassiancrowd): escape the username in user and group lookups",
+          "url": "https://github.com/dexidp/dex/pull/5271",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-11"
         }
       ],
       "total": 2
@@ -1288,7 +1339,7 @@
           "title": "fix: escape glob metacharacters in watch ignore paths",
           "url": "https://github.com/trunk-rs/trunk/pull/1160",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         },
         {
           "number": 1161,
@@ -1296,28 +1347,6 @@
           "url": "https://github.com/trunk-rs/trunk/pull/1161",
           "state": "merged",
           "updated": "2026-12-09"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "dexidp/dex",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 5272,
-          "title": "fix(authflow): let the device flow finish when PKCE is enforced",
-          "url": "https://github.com/dexidp/dex/pull/5272",
-          "state": "open",
-          "updated": "2026-12-13"
-        },
-        {
-          "number": 5271,
-          "title": "fix(atlassiancrowd): escape the username in user and group lookups",
-          "url": "https://github.com/dexidp/dex/pull/5271",
-          "state": "open",
-          "updated": "2026-12-11"
         }
       ],
       "total": 2
@@ -1340,6 +1369,50 @@
           "url": "https://github.com/fyne-io/fyne/pull/6746",
           "state": "open",
           "updated": "2026-12-19"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "gaogaotiantian/viztracer",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 777,
+          "title": "Make --quiet apply to --combine and --align_combine",
+          "url": "https://github.com/gaogaotiantian/viztracer/pull/777",
+          "state": "open",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 776,
+          "title": "Fix --align_combine crashing on traces without metadata or timestamps",
+          "url": "https://github.com/gaogaotiantian/viztracer/pull/776",
+          "state": "open",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "gastownhall/beads",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 8897,
+          "title": "fix(validation): reject trailing characters in ParsePriority",
+          "url": "https://github.com/gastownhall/beads/pull/8897",
+          "state": "open",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 8896,
+          "title": "fix(timeparsing): reject compact durations that overflow time.Duration",
+          "url": "https://github.com/gastownhall/beads/pull/8896",
+          "state": "open",
+          "updated": "2026-12-21"
         }
       ],
       "total": 2
@@ -1384,6 +1457,28 @@
           "url": "https://github.com/langchain-ai/langsmith-javascript/pull/108",
           "state": "open",
           "updated": "2026-11-24"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "lucidrains/vector-quantize-pytorch",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 292,
+          "title": "make ResidualVQ and GroupedResidualVQ honor freeze_codebook given at init",
+          "url": "https://github.com/lucidrains/vector-quantize-pytorch/pull/292",
+          "state": "open",
+          "updated": "2026-12-21"
+        },
+        {
+          "number": 291,
+          "title": "fix ResidualVQ and GroupedResidualVQ forward with accept_image_fmap",
+          "url": "https://github.com/lucidrains/vector-quantize-pytorch/pull/291",
+          "state": "open",
+          "updated": "2026-12-21"
         }
       ],
       "total": 2
@@ -1575,6 +1670,21 @@
       "total": 1
     },
     {
+      "repo": "homebridge-plugins/homebridge-camera-ffmpeg",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1578,
+          "title": "fix: leave empty entries out of a live view's videoFilter",
+          "url": "https://github.com/homebridge-plugins/homebridge-camera-ffmpeg/pull/1578",
+          "state": "merged",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "itzg/docker-minecraft-server",
       "merged": 1,
       "open": 0,
@@ -1695,6 +1805,51 @@
       "total": 1
     },
     {
+      "repo": "bramp/ffmpeg-cli-wrapper",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 467,
+          "title": "fix: parse timecodes and bitrates without floating point rounding",
+          "url": "https://github.com/bramp/ffmpeg-cli-wrapper/pull/467",
+          "state": "open",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "bruin-data/ingestr",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1536,
+          "title": "fix(mysql,starrocks): keep the brackets around an IPv6 host in the DSN",
+          "url": "https://github.com/bruin-data/ingestr/pull/1536",
+          "state": "open",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "chroma-core/chroma",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 8114,
+          "title": "[BUG](distance): Reject mismatched vector lengths",
+          "url": "https://github.com/chroma-core/chroma/pull/8114",
+          "state": "open",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "docsifyjs/docsify",
       "merged": 0,
       "open": 1,
@@ -1705,6 +1860,36 @@
           "url": "https://github.com/docsifyjs/docsify/pull/2881",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "ghostfolio/ghostfolio",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 8665,
+          "title": "Bugfix/extract number from string in scientific notation and with unicode minus",
+          "url": "https://github.com/ghostfolio/ghostfolio/pull/8665",
+          "state": "open",
+          "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "GitGuardian/ggshield",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1831,
+          "title": "fix(hmsl): accept a decrypt mapping file without names",
+          "url": "https://github.com/GitGuardian/ggshield/pull/1831",
+          "state": "open",
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
@@ -1734,7 +1919,7 @@
           "title": "Use GitHub API error helper for remaining REST failure paths",
           "url": "https://github.com/github/github-mcp-server/pull/4029",
           "state": "open",
-          "updated": "2026-12-04"
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
@@ -1884,7 +2069,7 @@
           "title": "Skip virtual environments when renaming an app",
           "url": "https://github.com/reflex-dev/reflex/pull/8399",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
@@ -1929,7 +2114,7 @@
           "title": "fix(table-core): skip NaN in median aggregation",
           "url": "https://github.com/TanStack/table/pull/6705",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
@@ -1945,6 +2130,21 @@
           "url": "https://github.com/usebruno/bruno/pull/10198",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "wezterm/wezterm",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 8512,
+          "title": "dynamic: return an error for an invalid Duration instead of panicking",
+          "url": "https://github.com/wezterm/wezterm/pull/8512",
+          "state": "open",
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
