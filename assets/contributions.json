@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-20T16:38:57Z",
+  "generated": "2026-12-21T03:35:12Z",
   "excludes_own_repos": true,
   "merged": 117,
   "in_review": 85,
@@ -1442,14 +1442,14 @@
           "title": "fix(config): ignore empty and whitespace-padded entries in list flags",
           "url": "https://github.com/uber-go/nilaway/pull/591",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         },
         {
           "number": 590,
           "title": "fix(nolint): trim linter names and reject non-directive comments",
           "url": "https://github.com/uber-go/nilaway/pull/590",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-21"
         }
       ],
       "total": 2
@@ -1824,7 +1824,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-20"
+          "updated": "2026-12-21"
         }
       ],
       "total": 1
