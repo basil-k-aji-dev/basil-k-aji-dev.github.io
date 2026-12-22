@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-22T05:08:19Z",
+  "generated": "2026-12-22T18:38:01Z",
   "excludes_own_repos": true,
-  "merged": 130,
-  "in_review": 130,
-  "repo_count": 107,
-  "all_prs_including_own": 301,
+  "merged": 156,
+  "in_review": 171,
+  "repo_count": 140,
+  "all_prs_including_own": 375,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -887,6 +887,42 @@
       "total": 4
     },
     {
+      "repo": "lostisland/faraday",
+      "merged": 4,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1817,
+          "title": "Do not mutate stored values when Headers#parse joins repeated headers",
+          "url": "https://github.com/lostisland/faraday/pull/1817",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1816,
+          "title": "Normalize header names in Headers.[]",
+          "url": "https://github.com/lostisland/faraday/pull/1816",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1815,
+          "title": "Call the block in Headers#delete when the header is not set",
+          "url": "https://github.com/lostisland/faraday/pull/1815",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1814,
+          "title": "Skip empty hash values in NestedParamsEncoder",
+          "url": "https://github.com/lostisland/faraday/pull/1814",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 4
+    },
+    {
       "repo": "BerriAI/litellm",
       "merged": 0,
       "open": 4,
@@ -959,46 +995,17 @@
       "total": 4
     },
     {
-      "repo": "lostisland/faraday",
-      "merged": 0,
-      "open": 4,
-      "prs": [
-        {
-          "number": 1817,
-          "title": "Do not mutate stored values when Headers#parse joins repeated headers",
-          "url": "https://github.com/lostisland/faraday/pull/1817",
-          "state": "open",
-          "updated": "2026-12-21"
-        },
-        {
-          "number": 1816,
-          "title": "Normalize header names in Headers.[]",
-          "url": "https://github.com/lostisland/faraday/pull/1816",
-          "state": "open",
-          "updated": "2026-12-21"
-        },
-        {
-          "number": 1815,
-          "title": "Call the block in Headers#delete when the header is not set",
-          "url": "https://github.com/lostisland/faraday/pull/1815",
-          "state": "open",
-          "updated": "2026-12-21"
-        },
-        {
-          "number": 1814,
-          "title": "Skip empty hash values in NestedParamsEncoder",
-          "url": "https://github.com/lostisland/faraday/pull/1814",
-          "state": "open",
-          "updated": "2026-12-21"
-        }
-      ],
-      "total": 4
-    },
-    {
       "repo": "AlexsJones/llmfit",
       "merged": 3,
       "open": 0,
       "prs": [
+        {
+          "number": 1322,
+          "title": "fix(claim): reject NaN and infinite --min-tps",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
         {
           "number": 1323,
           "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
@@ -1012,13 +1019,6 @@
           "url": "https://github.com/AlexsJones/llmfit/pull/1328",
           "state": "merged",
           "updated": "2026-12-15"
-        },
-        {
-          "number": 1322,
-          "title": "fix(claim): reject NaN and infinite --min-tps",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1322",
-          "state": "merged",
-          "updated": "2026-12-11"
         }
       ],
       "total": 3
@@ -1227,6 +1227,35 @@
       "total": 3
     },
     {
+      "repo": "1Password/typeshare",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 306,
+          "title": "fix: name renamed enums after the serde rename in Go",
+          "url": "https://github.com/1Password/typeshare/pull/306",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 305,
+          "title": "fix: use the renamed enum name for variants in Kotlin and Scala",
+          "url": "https://github.com/1Password/typeshare/pull/305",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 304,
+          "title": "fix: keep the minus sign on negative integer constants",
+          "url": "https://github.com/1Password/typeshare/pull/304",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "AfterShip/email-verifier",
       "merged": 0,
       "open": 3,
@@ -1249,6 +1278,35 @@
           "number": 250,
           "title": "Fix SuggestDomain corrupting a domain that contains the typo",
           "url": "https://github.com/AfterShip/email-verifier/pull/250",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "air-verse/air",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 988,
+          "title": "fix: follow symlinked directories at startup when follow_symlink is set",
+          "url": "https://github.com/air-verse/air/pull/988",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 987,
+          "title": "fix: keep zero and false values set in the config file",
+          "url": "https://github.com/air-verse/air/pull/987",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 986,
+          "title": "fix: stop watch goroutines when the watcher channels close",
+          "url": "https://github.com/air-verse/air/pull/986",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -1285,6 +1343,195 @@
       "total": 3
     },
     {
+      "repo": "lucidrains/x-transformers",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 449,
+          "title": "Strip the memory token slots from the mask before attention pooling",
+          "url": "https://github.com/lucidrains/x-transformers/pull/449",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 448,
+          "title": "Let ScaledSinusoidalEmbedding take batched positions",
+          "url": "https://github.com/lucidrains/x-transformers/pull/448",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 447,
+          "title": "Pass attn_kwargs to the cross attender in AttentionPool",
+          "url": "https://github.com/lucidrains/x-transformers/pull/447",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "Permify/permify",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 3319,
+          "title": "fix(schema): reject non-2xx responses when loading a schema URL",
+          "url": "https://github.com/Permify/permify/pull/3319",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 3318,
+          "title": "fix(dsl): count CRLF as one line in the lexer",
+          "url": "https://github.com/Permify/permify/pull/3318",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 3317,
+          "title": "fix(attribute): keep colons in string attribute values",
+          "url": "https://github.com/Permify/permify/pull/3317",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "PlakarKorp/plakar",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 2764,
+          "title": "utils: report empty passphrase_cmd output",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2764",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2763,
+          "title": "utils: stop wrapping a nil error in ValidateEmail",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2763",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2762,
+          "title": "policy: report an unknown key in unset",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2762",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "rack/rack",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 2615,
+          "title": "Support a mapping argument and the enumerator form in Rack::Headers transform_keys",
+          "url": "https://github.com/rack/rack/pull/2615",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2614,
+          "title": "Let Rack::Headers merge, update and merge! take several hashes",
+          "url": "https://github.com/rack/rack/pull/2614",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2613,
+          "title": "Return Rack::Headers from filter and except",
+          "url": "https://github.com/rack/rack/pull/2613",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "voila-dashboards/voila",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 1577,
+          "title": "Answer 404 for malformed template static paths",
+          "url": "https://github.com/voila-dashboards/voila/pull/1577",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1576,
+          "title": "Delete the closing socket's own entry in RequestInfoSocketHandler.on_close",
+          "url": "https://github.com/voila-dashboards/voila/pull/1576",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1575,
+          "title": "Use the page_config_hook result on the tree page",
+          "url": "https://github.com/voila-dashboards/voila/pull/1575",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "easegress-io/easegress",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1534,
+          "title": "Stop mergeObject from modifying the objects it merges",
+          "url": "https://github.com/easegress-io/easegress/pull/1534",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1533,
+          "title": "Accept float arguments in the builder addf, subf, mulf and divf template functions",
+          "url": "https://github.com/easegress-io/easegress/pull/1533",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "fyne-io/fyne",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 6747,
+          "title": "Keep percent-encoded credentials intact in GenericParent and GenericChild",
+          "url": "https://github.com/fyne-io/fyne/pull/6747",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 6746,
+          "title": "Fix stripFormatPrecision for formats with a non-float verb",
+          "url": "https://github.com/fyne-io/fyne/pull/6746",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "github-linguist/linguist",
       "merged": 2,
       "open": 0,
@@ -1302,6 +1549,28 @@
           "url": "https://github.com/github-linguist/linguist/pull/8406",
           "state": "merged",
           "updated": "2026-12-09"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "hub4j/github-api",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2369,
+          "title": "Throw IOException, not NullPointerException, for a redirect without a Location header",
+          "url": "https://github.com/hub4j/github-api/pull/2369",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2368,
+          "title": "Fix GHIssue.getRepository for repositories whose name or owner starts with issues or pulls",
+          "url": "https://github.com/hub4j/github-api/pull/2368",
+          "state": "merged",
+          "updated": "2026-12-22"
         }
       ],
       "total": 2
@@ -1366,6 +1635,72 @@
           "number": 1348,
           "title": "Cancel immediately on cancel_now! during the grace period",
           "url": "https://github.com/pay-rails/pay/pull/1348",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "projectdiscovery/dnsx",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1157,
+          "title": "fix: drop the trailing space from -resp text output lines",
+          "url": "https://github.com/projectdiscovery/dnsx/pull/1157",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1156,
+          "title": "fix: build the wordlist product from the host of a URL domain",
+          "url": "https://github.com/projectdiscovery/dnsx/pull/1156",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "projectdiscovery/proxify",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 920,
+          "title": "fix: only swap a trailing .jsonl extension for yaml output",
+          "url": "https://github.com/projectdiscovery/proxify/pull/920",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 919,
+          "title": "fix: default the port and reject an empty host for HTTP upstream proxies",
+          "url": "https://github.com/projectdiscovery/proxify/pull/919",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "RoaringBitmap/roaring",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 638,
+          "title": "fix: do not rewrite the caller's slice in ParOr",
+          "url": "https://github.com/RoaringBitmap/roaring/pull/638",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 637,
+          "title": "fix: return an empty roaring64 bitmap for an empty roaring bitmap",
+          "url": "https://github.com/RoaringBitmap/roaring/pull/637",
           "state": "merged",
           "updated": "2026-12-22"
         }
@@ -1439,6 +1774,50 @@
       "total": 2
     },
     {
+      "repo": "rhaiscript/rhai",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1266,
+          "title": "Report errors from object-map map as in call to function 'map'",
+          "url": "https://github.com/rhaiscript/rhai/pull/1266",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1267,
+          "title": "Iterate Scope::iter_raw in order again",
+          "url": "https://github.com/rhaiscript/rhai/pull/1267",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "ruby-shoryuken/shoryuken",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1277,
+          "title": "Build the queue URL host from the SDK endpoint provider for aws-cn queue ARNs",
+          "url": "https://github.com/ruby-shoryuken/shoryuken/pull/1277",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1278,
+          "title": "Do not modify the queue array passed to shoryuken_options",
+          "url": "https://github.com/ruby-shoryuken/shoryuken/pull/1278",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "trunk-rs/trunk",
       "merged": 1,
       "open": 1,
@@ -1505,6 +1884,72 @@
       "total": 2
     },
     {
+      "repo": "ahupp/python-magic",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 380,
+          "title": "Fix AttributeError in MagicDetect.__del__ after a failed load",
+          "url": "https://github.com/ahupp/python-magic/pull/380",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 379,
+          "title": "Accept bytearray and memoryview in from_buffer",
+          "url": "https://github.com/ahupp/python-magic/pull/379",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "aiogram/aiogram",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 2221,
+          "title": "Fix list formatting helpers raising IndexError for no items",
+          "url": "https://github.com/aiogram/aiogram/pull/2221",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2220,
+          "title": "Fix slicing Text exactly at a HashTag or CashTag edge",
+          "url": "https://github.com/aiogram/aiogram/pull/2220",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "bililive-go/bililive-go",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1294,
+          "title": "fix(danmaku): \u6597\u9c7c STT \u53cd\u8f6c\u4e49\u4e0d\u518d\u628a @S \u8bef\u8f6c\u6210 /",
+          "url": "https://github.com/bililive-go/bililive-go/pull/1294",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1293,
+          "title": "fix(utils): ParseUnicode \u5728\u672b\u5c3e\u53cd\u659c\u6760\u6216\u4e0d\u5b8c\u6574\u7684 \\uXX \u65f6\u4e0d\u518d panic",
+          "url": "https://github.com/bililive-go/bililive-go/pull/1293",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "caronc/apprise",
       "merged": 0,
       "open": 2,
@@ -1549,23 +1994,111 @@
       "total": 2
     },
     {
-      "repo": "fyne-io/fyne",
+      "repo": "danger/danger",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 6747,
-          "title": "Keep percent-encoded credentials intact in GenericParent and GenericChild",
-          "url": "https://github.com/fyne-io/fyne/pull/6747",
+          "number": 1603,
+          "title": "Strip only a trailing .git from the Screwdriver repo name",
+          "url": "https://github.com/danger/danger/pull/1603",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-22"
         },
         {
-          "number": 6746,
-          "title": "Fix stripFormatPrecision for formats with a non-float verb",
-          "url": "https://github.com/fyne-io/fyne/pull/6746",
+          "number": 1602,
+          "title": "Keep dots in the repo name when reading a Bitbucket Server or Jenkins URL",
+          "url": "https://github.com/danger/danger/pull/1602",
           "state": "open",
-          "updated": "2026-12-19"
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "doorkeeper-gem/doorkeeper",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 2034,
+          "title": "Accept more than one space after Bearer in the Authorization header",
+          "url": "https://github.com/doorkeeper-gem/doorkeeper/pull/2034",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2033,
+          "title": "Apply scopes_by_grant_type when grant types are given as strings",
+          "url": "https://github.com/doorkeeper-gem/doorkeeper/pull/2033",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "drapergem/draper",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 968,
+          "title": "Stop Factory.new from removing :with from the options hash it is given",
+          "url": "https://github.com/drapergem/draper/pull/968",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 967,
+          "title": "Take the options off the arguments before calling a dynamic finder",
+          "url": "https://github.com/drapergem/draper/pull/967",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "earwig/mwparserfromhell",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 383,
+          "title": "Fix Wikicode.get_sections consuming a generator passed as levels",
+          "url": "https://github.com/earwig/mwparserfromhell/pull/383",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 382,
+          "title": "Fix Template.add before/after ignoring a parameter with an empty value",
+          "url": "https://github.com/earwig/mwparserfromhell/pull/382",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "F1bonacc1/process-compose",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 612,
+          "title": "fix(mcp): format number arguments without exponent notation",
+          "url": "https://github.com/F1bonacc1/process-compose/pull/612",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 611,
+          "title": "fix(health): bracket a bare IPv6 host in HTTP probe URLs",
+          "url": "https://github.com/F1bonacc1/process-compose/pull/611",
+          "state": "open",
+          "updated": "2026-12-22"
         }
       ],
       "total": 2
@@ -1615,21 +2148,43 @@
       "total": 2
     },
     {
-      "repo": "hub4j/github-api",
+      "repo": "graphql-rust/juniper",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 2369,
-          "title": "Throw IOException, not NullPointerException, for a redirect without a Location header",
-          "url": "https://github.com/hub4j/github-api/pull/2369",
+          "number": 1440,
+          "title": "Lex the escaped triple quote in a block string as a single unit",
+          "url": "https://github.com/graphql-rust/juniper/pull/1440",
           "state": "open",
           "updated": "2026-12-22"
         },
         {
-          "number": 2368,
-          "title": "Fix GHIssue.getRepository for repositories whose name or owner starts with issues or pulls",
-          "url": "https://github.com/hub4j/github-api/pull/2368",
+          "number": 1439,
+          "title": "Remove leading and trailing blank lines from block strings with no indent",
+          "url": "https://github.com/graphql-rust/juniper/pull/1439",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "jnunemaker/httparty",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 956,
+          "title": "Percent-decode username and password taken from the URL",
+          "url": "https://github.com/jnunemaker/httparty/pull/956",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 955,
+          "title": "Percent-encode query keys when the value is an array or nil",
+          "url": "https://github.com/jnunemaker/httparty/pull/955",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -1703,6 +2258,28 @@
       "total": 2
     },
     {
+      "repo": "rails/thor",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 963,
+          "title": "Print non-String array defaults in help instead of raising",
+          "url": "https://github.com/rails/thor/pull/963",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 962,
+          "title": "Stop file helpers from modifying the options hash they are given",
+          "url": "https://github.com/rails/thor/pull/962",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "react-native-datetimepicker/datetimepicker",
       "merged": 0,
       "open": 2,
@@ -1725,21 +2302,21 @@
       "total": 2
     },
     {
-      "repo": "rhaiscript/rhai",
+      "repo": "rspec/rspec-rails",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 1267,
-          "title": "Iterate Scope::iter_raw in order again",
-          "url": "https://github.com/rhaiscript/rhai/pull/1267",
+          "number": 2961,
+          "title": "Make negated have_performed_job and have_been_performed fail when several jobs ran",
+          "url": "https://github.com/rspec/rspec-rails/pull/2961",
           "state": "open",
           "updated": "2026-12-22"
         },
         {
-          "number": 1266,
-          "title": "Report errors from object-map map as in call to function 'map'",
-          "url": "https://github.com/rhaiscript/rhai/pull/1266",
+          "number": 2960,
+          "title": "Make a negated have_broadcasted_to fail when several messages are broadcast",
+          "url": "https://github.com/rspec/rspec-rails/pull/2960",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -1747,21 +2324,87 @@
       "total": 2
     },
     {
-      "repo": "udecode/plate",
+      "repo": "ruby-concurrency/concurrent-ruby",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 5530,
-          "title": "fix(find-replace): keep match offsets aligned when lowercasing changes length",
-          "url": "https://github.com/udecode/plate/pull/5530",
+          "number": 1143,
+          "title": "Make struct [] raise NameError for names that are not members",
+          "url": "https://github.com/ruby-concurrency/concurrent-ruby/pull/1143",
           "state": "open",
           "updated": "2026-12-22"
         },
         {
-          "number": 5529,
-          "title": "fix(basic-styles): keep the fractional part in toUnitLess",
-          "url": "https://github.com/udecode/plate/pull/5529",
+          "number": 1142,
+          "title": "Raise IndexError for an out-of-range negative struct index",
+          "url": "https://github.com/ruby-concurrency/concurrent-ruby/pull/1142",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "shazow/ssh-chat",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 462,
+          "title": "Refuse /ignore of yourself when the name differs only in case",
+          "url": "https://github.com/shazow/ssh-chat/pull/462",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 461,
+          "title": "Return ErrMissing from set Get for an expired item",
+          "url": "https://github.com/shazow/ssh-chat/pull/461",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "terraform-linters/tflint",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 2738,
+          "title": "Stop module variable callers from accumulating across lookups",
+          "url": "https://github.com/terraform-linters/tflint/pull/2738",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 2737,
+          "title": "Keep a plus sign in file URIs when the language server maps them to paths",
+          "url": "https://github.com/terraform-linters/tflint/pull/2737",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "warpstreamlabs/bento",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1247,
+          "title": "Index strings by character in the Bloblang bracket syntax",
+          "url": "https://github.com/warpstreamlabs/bento/pull/1247",
+          "state": "open",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 1246,
+          "title": "Allow a positive start with a negative end in Bloblang bracket slices",
+          "url": "https://github.com/warpstreamlabs/bento/pull/1246",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -1824,6 +2467,36 @@
           "url": "https://github.com/browsh-org/browsh/pull/575",
           "state": "merged",
           "updated": "2026-12-10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "crmne/ruby_llm",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2098,
+          "title": "Send unstreamed reply text in the AG-UI stream",
+          "url": "https://github.com/crmne/ruby_llm/pull/2098",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "django-mptt/django-mptt",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 884,
+          "title": "Use the related model's default manager in add_related_count",
+          "url": "https://github.com/django-mptt/django-mptt/pull/884",
+          "state": "merged",
+          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -1919,6 +2592,81 @@
       "total": 1
     },
     {
+      "repo": "jeremyevans/sequel",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2412,
+          "title": "Keep the proleptic Gregorian calendar in eval_inspect of Date and DateTime",
+          "url": "https://github.com/jeremyevans/sequel/pull/2412",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "joshmedeski/sesh",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 607,
+          "title": "fix(cloner): derive the repo name the way git does for trailing slashes, .git/ and scp URLs",
+          "url": "https://github.com/joshmedeski/sesh/pull/607",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "lucaslorentz/caddy-docker-proxy",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 864,
+          "title": "Write empty and backtick-containing label arguments so Caddy reads them back",
+          "url": "https://github.com/lucaslorentz/caddy-docker-proxy/pull/864",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "modelcontextprotocol/ruby-sdk",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 861,
+          "title": "fix: accept an MCP::Tool::Annotations object as tool annotations",
+          "url": "https://github.com/modelcontextprotocol/ruby-sdk/pull/861",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "msgpack/msgpack-ruby",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 433,
+          "title": "Raise RangeError for a negative or oversized size in the Packer header methods",
+          "url": "https://github.com/msgpack/msgpack-ruby/pull/433",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "mxsm/rocketmq-rust",
       "merged": 1,
       "open": 0,
@@ -1929,6 +2677,21 @@
           "url": "https://github.com/mxsm/rocketmq-rust/pull/15167",
           "state": "merged",
           "updated": "2026-12-19"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "omgovich/colord",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 227,
+          "title": "fix(oklch): take chroma and hue from the unrounded axes",
+          "url": "https://github.com/omgovich/colord/pull/227",
+          "state": "merged",
+          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -2114,36 +2877,6 @@
       "total": 1
     },
     {
-      "repo": "crmne/ruby_llm",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2098,
-          "title": "Send unstreamed reply text in the AG-UI stream",
-          "url": "https://github.com/crmne/ruby_llm/pull/2098",
-          "state": "open",
-          "updated": "2026-12-21"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "django-mptt/django-mptt",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 884,
-          "title": "Use the related model's default manager in add_related_count",
-          "url": "https://github.com/django-mptt/django-mptt/pull/884",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "docsifyjs/docsify",
       "merged": 0,
       "open": 1,
@@ -2279,21 +3012,6 @@
       "total": 1
     },
     {
-      "repo": "joshmedeski/sesh",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 607,
-          "title": "fix(cloner): derive the repo name the way git does for trailing slashes, .git/ and scp URLs",
-          "url": "https://github.com/joshmedeski/sesh/pull/607",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "langchain-ai/langsmith-python",
       "merged": 0,
       "open": 1,
@@ -2319,21 +3037,6 @@
           "url": "https://github.com/lingdojo/kana-dojo/pull/35330",
           "state": "open",
           "updated": "2026-12-10"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "lucaslorentz/caddy-docker-proxy",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 864,
-          "title": "Write empty and backtick-containing label arguments so Caddy reads them back",
-          "url": "https://github.com/lucaslorentz/caddy-docker-proxy/pull/864",
-          "state": "open",
-          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -2379,21 +3082,6 @@
           "url": "https://github.com/neo4j-labs/create-context-graph/pull/64",
           "state": "open",
           "updated": "2026-09-14"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "omgovich/colord",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 227,
-          "title": "fix(oklch): take chroma and hue from the unrounded axes",
-          "url": "https://github.com/omgovich/colord/pull/227",
-          "state": "open",
-          "updated": "2026-12-21"
         }
       ],
       "total": 1
@@ -2489,6 +3177,21 @@
       "total": 1
     },
     {
+      "repo": "pysam-developers/pysam",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1439,
+          "title": "Fix IndexError for a region string with a start but no end",
+          "url": "https://github.com/pysam-developers/pysam/pull/1439",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "python-telegram-bot/python-telegram-bot",
       "merged": 0,
       "open": 1,
@@ -2549,6 +3252,21 @@
       "total": 1
     },
     {
+      "repo": "scipopt/PySCIPOpt",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1305,
+          "title": "fix: keep the output file when structured_optimization_trace is rejected",
+          "url": "https://github.com/scipopt/PySCIPOpt/pull/1305",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "serbanghita/Mobile-Detect",
       "merged": 0,
       "open": 1,
@@ -2594,21 +3312,6 @@
       "total": 1
     },
     {
-      "repo": "TanStack/table",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 6705,
-          "title": "fix(table-core): skip NaN in median aggregation",
-          "url": "https://github.com/TanStack/table/pull/6705",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "tox-dev/tox",
       "merged": 0,
       "open": 1,
@@ -2617,6 +3320,21 @@
           "number": 4811,
           "title": "\ud83d\udc1b fix: detect Bamboo in shell tasks",
           "url": "https://github.com/tox-dev/tox/pull/4811",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "urfave/cli",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2615,
+          "title": "fix: format time.Time map source values as RFC3339",
+          "url": "https://github.com/urfave/cli/pull/2615",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -2662,6 +3380,21 @@
           "number": 1415,
           "title": "Include verbatim string openers in important_syntax",
           "url": "https://github.com/XAMPPRocky/tokei/pull/1415",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "yippee-fun/phlex",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1127,
+          "title": "Join a Set the way an Array is joined in comma-separated attributes",
+          "url": "https://github.com/yippee-fun/phlex/pull/1127",
           "state": "open",
           "updated": "2026-12-22"
         }
