@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-23T04:25:25Z",
+  "generated": "2026-12-23T18:32:45Z",
   "excludes_own_repos": true,
-  "merged": 162,
-  "in_review": 170,
-  "repo_count": 142,
-  "all_prs_including_own": 381,
+  "merged": 178,
+  "in_review": 204,
+  "repo_count": 164,
+  "all_prs_including_own": 435,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1169,6 +1169,64 @@
       "total": 3
     },
     {
+      "repo": "root-gg/plik",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 866,
+          "title": "fix(server): strip backslashes from the Content-Disposition file name",
+          "url": "https://github.com/root-gg/plik/pull/866",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 865,
+          "title": "fix(client): find a profile header with a comment or inner spaces on --login",
+          "url": "https://github.com/root-gg/plik/pull/865",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 864,
+          "title": "fix(client): replace a single-quoted Token on --login",
+          "url": "https://github.com/root-gg/plik/pull/864",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "Spenhouet/confluence-markdown-exporter",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 396,
+          "title": "fix: find mermaid data on any UserObject in a drawio file",
+          "url": "https://github.com/Spenhouet/confluence-markdown-exporter/pull/396",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 395,
+          "title": "fix: match a stored context path only at a path boundary",
+          "url": "https://github.com/Spenhouet/confluence-markdown-exporter/pull/395",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 394,
+          "title": "fix: carry rounded seconds and include days in the export duration",
+          "url": "https://github.com/Spenhouet/confluence-markdown-exporter/pull/394",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "t8y2/dbx",
       "merged": 3,
       "open": 0,
@@ -1251,6 +1309,35 @@
           "url": "https://github.com/confident-ai/deepeval/pull/3764",
           "state": "open",
           "updated": "2026-11-25"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "frappe/builder",
+      "merged": 1,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1254,
+          "title": "fix: move shortenNumber up a unit when rounding reaches 1000",
+          "url": "https://github.com/frappe/builder/pull/1254",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1256,
+          "title": "fix: read turn, rad and grad angles in parseGradient",
+          "url": "https://github.com/frappe/builder/pull/1256",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1255,
+          "title": "fix: parse a background position and size written as center/cover",
+          "url": "https://github.com/frappe/builder/pull/1255",
+          "state": "open",
+          "updated": "2026-12-23"
         }
       ],
       "total": 3
@@ -1343,6 +1430,35 @@
       "total": 3
     },
     {
+      "repo": "basecamp/writebook",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 541,
+          "title": "Handle uploads of files that have no extension",
+          "url": "https://github.com/basecamp/writebook/pull/541",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 540,
+          "title": "Fall back to a dash for a book slug with no ASCII letters",
+          "url": "https://github.com/basecamp/writebook/pull/540",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 539,
+          "title": "Keep non-ASCII letters in search queries",
+          "url": "https://github.com/basecamp/writebook/pull/539",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "brentp/cyvcf2",
       "merged": 0,
       "open": 3,
@@ -1365,6 +1481,151 @@
           "number": 362,
           "title": "Remove an excluded INFO field from the CLI output even when its value is 0 or empty",
           "url": "https://github.com/brentp/cyvcf2/pull/362",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "cortex-js/compute-engine",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 725,
+          "title": "Carry rounded seconds into the minutes in dmsFormat",
+          "url": "https://github.com/cortex-js/compute-engine/pull/725",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 724,
+          "title": "Keep the minus sign of an angle between -1 and 0 degrees in dmsFormat",
+          "url": "https://github.com/cortex-js/compute-engine/pull/724",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 723,
+          "title": "Fix the digit grouping of the lakh numbering system",
+          "url": "https://github.com/cortex-js/compute-engine/pull/723",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "dev-five-git/devup-ui",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 1236,
+          "title": "fix(css): keep the case of a fragment id inside url()",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1236",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1235,
+          "title": "fix(css): leave minmax and later functions alone when adding units to zero",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1235",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1234,
+          "title": "fix(css): keep the unit of a decimal length ending in zero",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1234",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "ebkr/r2modmanPlus",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 2353,
+          "title": "Keep settings above the first section when saving a config file",
+          "url": "https://github.com/ebkr/r2modmanPlus/pull/2353",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 2352,
+          "title": "Keep dollar sequences in paths when parsing launch instructions",
+          "url": "https://github.com/ebkr/r2modmanPlus/pull/2352",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 2351,
+          "title": "Fix the size shown for downloads just under 1 GB",
+          "url": "https://github.com/ebkr/r2modmanPlus/pull/2351",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "expo/snack",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 837,
+          "title": "[snack-content] Skip null dependencies in standardizeDependencies",
+          "url": "https://github.com/expo/snack/pull/837",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 836,
+          "title": "[snack-require-context] Resolve require.context('./') in a root file",
+          "url": "https://github.com/expo/snack/pull/836",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 835,
+          "title": "[snack-require-context] Match only files inside the context directory",
+          "url": "https://github.com/expo/snack/pull/835",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "hackclub/hcb",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 16845,
+          "title": "Round the admin quick search amount to cents",
+          "url": "https://github.com/hackclub/hcb/pull/16845",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 16844,
+          "title": "Apply the amount and date search filters",
+          "url": "https://github.com/hackclub/hcb/pull/16844",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 16843,
+          "title": "Round IntraFi CSV amounts to the nearest cent",
+          "url": "https://github.com/hackclub/hcb/pull/16843",
           "state": "open",
           "updated": "2026-12-23"
         }
@@ -1435,16 +1696,16 @@
       "open": 3,
       "prs": [
         {
-          "number": 2764,
-          "title": "utils: report empty passphrase_cmd output",
-          "url": "https://github.com/PlakarKorp/plakar/pull/2764",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
           "number": 2763,
           "title": "utils: stop wrapping a nil error in ValidateEmail",
           "url": "https://github.com/PlakarKorp/plakar/pull/2763",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 2764,
+          "title": "utils: report empty passphrase_cmd output",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2764",
           "state": "open",
           "updated": "2026-12-22"
         },
@@ -1488,28 +1749,57 @@
       "total": 3
     },
     {
-      "repo": "root-gg/plik",
+      "repo": "resque/redis-namespace",
       "merged": 0,
       "open": 3,
       "prs": [
         {
-          "number": 866,
-          "title": "fix(server): strip backslashes from the Content-Disposition file name",
-          "url": "https://github.com/root-gg/plik/pull/866",
+          "number": 250,
+          "title": "Scan only the namespace when match is nil",
+          "url": "https://github.com/resque/redis-namespace/pull/250",
           "state": "open",
           "updated": "2026-12-23"
         },
         {
-          "number": 865,
-          "title": "fix(client): find a profile header with a comment or inner spaces on --login",
-          "url": "https://github.com/root-gg/plik/pull/865",
+          "number": 249,
+          "title": "Yield the namespace, not the raw client, to a watch block",
+          "url": "https://github.com/resque/redis-namespace/pull/249",
           "state": "open",
           "updated": "2026-12-23"
         },
         {
-          "number": 864,
-          "title": "fix(client): replace a single-quoted Token on --login",
-          "url": "https://github.com/root-gg/plik/pull/864",
+          "number": 248,
+          "title": "Namespace the last key of blpop and brpop when no timeout is given",
+          "url": "https://github.com/resque/redis-namespace/pull/248",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "sfu-db/connector-x",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 1286,
+          "title": "fix: strip a trailing semicolon followed by whitespace",
+          "url": "https://github.com/sfu-db/connector-x/pull/1286",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1285,
+          "title": "fix: percent-encode the username and password in ConnectionUrl",
+          "url": "https://github.com/sfu-db/connector-x/pull/1285",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1284,
+          "title": "fix: rewrite redshift:// URLs when a protocol is given",
+          "url": "https://github.com/sfu-db/connector-x/pull/1284",
           "state": "open",
           "updated": "2026-12-23"
         }
@@ -1678,6 +1968,28 @@
       "total": 2
     },
     {
+      "repo": "nicolargo/glances",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 3985,
+          "title": "fix(globals): drop trailing whitespace after maxsplit in split_esc",
+          "url": "https://github.com/nicolargo/glances/pull/3985",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 3984,
+          "title": "fix(processlist): keep memory and I/O cells within 5 characters near 100 units",
+          "url": "https://github.com/nicolargo/glances/pull/3984",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "pay-rails/pay",
       "merged": 2,
       "open": 0,
@@ -1766,6 +2078,28 @@
       "total": 2
     },
     {
+      "repo": "rspec/rspec-rails",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2961,
+          "title": "Make negated have_performed_job and have_been_performed fail when several jobs ran",
+          "url": "https://github.com/rspec/rspec-rails/pull/2961",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 2960,
+          "title": "Make a negated have_broadcasted_to fail when several messages are broadcast",
+          "url": "https://github.com/rspec/rspec-rails/pull/2960",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "starship/starship",
       "merged": 2,
       "open": 0,
@@ -1832,6 +2166,28 @@
       "total": 2
     },
     {
+      "repo": "cython/cython",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 8258,
+          "title": "Parse signed integers in -E/--compile-time-env as int",
+          "url": "https://github.com/cython/cython/pull/8258",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 8259,
+          "title": "Strip leading zeros in normalise_float_repr",
+          "url": "https://github.com/cython/cython/pull/8259",
+          "state": "open",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "dexidp/dex",
       "merged": 1,
       "open": 1,
@@ -1881,17 +2237,17 @@
       "open": 1,
       "prs": [
         {
-          "number": 1266,
-          "title": "Report errors from object-map map as in call to function 'map'",
-          "url": "https://github.com/rhaiscript/rhai/pull/1266",
-          "state": "merged",
-          "updated": "2026-12-22"
-        },
-        {
           "number": 1267,
           "title": "Iterate Scope::iter_raw in order again",
           "url": "https://github.com/rhaiscript/rhai/pull/1267",
           "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1266,
+          "title": "Report errors from object-map map as in call to function 'map'",
+          "url": "https://github.com/rhaiscript/rhai/pull/1266",
+          "state": "merged",
           "updated": "2026-12-22"
         }
       ],
@@ -1986,6 +2342,50 @@
       "total": 2
     },
     {
+      "repo": "allinurl/goaccess",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 3019,
+          "title": "Round the %T serve time to the nearest microsecond",
+          "url": "https://github.com/allinurl/goaccess/pull/3019",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 3018,
+          "title": "Backtrack in wildcard matching of ignored and hidden referrers",
+          "url": "https://github.com/allinurl/goaccess/pull/3018",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "avo-hq/avo",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 5249,
+          "title": "fix: TextFilter selected_value passes the applied filters",
+          "url": "https://github.com/avo-hq/avo/pull/5249",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 5248,
+          "title": "fix: discreet timestamps no longer crash when only one timestamp is set",
+          "url": "https://github.com/avo-hq/avo/pull/5248",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "bililive-go/bililive-go",
       "merged": 0,
       "open": 2,
@@ -2008,6 +2408,28 @@
       "total": 2
     },
     {
+      "repo": "cardmagic/classifier",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 301,
+          "title": "Apply min_word_length to the n-gram tokenizer in TFIDF",
+          "url": "https://github.com/cardmagic/classifier/pull/301",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 300,
+          "title": "Return no items for a count of 0 in LSI#highest_relative_content and String#summary",
+          "url": "https://github.com/cardmagic/classifier/pull/300",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "caronc/apprise",
       "merged": 0,
       "open": 2,
@@ -2023,28 +2445,6 @@
           "number": 2017,
           "title": "Treat a closing-sequence-only heading as empty in commonmark_headings_to_bold",
           "url": "https://github.com/caronc/apprise/pull/2017",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "cython/cython",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 8259,
-          "title": "Strip leading zeros in normalise_float_repr",
-          "url": "https://github.com/cython/cython/pull/8259",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 8258,
-          "title": "Parse signed integers in -E/--compile-time-env as int",
-          "url": "https://github.com/cython/cython/pull/8258",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -2083,14 +2483,14 @@
           "title": "Accept more than one space after Bearer in the Authorization header",
           "url": "https://github.com/doorkeeper-gem/doorkeeper/pull/2034",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         },
         {
           "number": 2033,
           "title": "Apply scopes_by_grant_type when grant types are given as strings",
           "url": "https://github.com/doorkeeper-gem/doorkeeper/pull/2033",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2135,6 +2535,50 @@
           "url": "https://github.com/earwig/mwparserfromhell/pull/382",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "excon/excon",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1023,
+          "title": "Slice a stubbed response body by bytes, not characters, in response_call",
+          "url": "https://github.com/excon/excon/pull/1023",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1022,
+          "title": "Keep the elements after an empty one in Utils.split_header_value",
+          "url": "https://github.com/excon/excon/pull/1022",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "exoego/rspec-openapi",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 610,
+          "title": "Handle Rails glob routes and a literal suffix after a param in normalize_path",
+          "url": "https://github.com/exoego/rspec-openapi/pull/610",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 609,
+          "title": "Read numeric-looking params as decimal integers in try_cast",
+          "url": "https://github.com/exoego/rspec-openapi/pull/609",
+          "state": "open",
+          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2272,6 +2716,28 @@
       "total": 2
     },
     {
+      "repo": "ocrmypdf/OCRmyPDF",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1837,
+          "title": "Reject nan for numeric float options",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1837",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1836,
+          "title": "Prefix Windows reserved names that have more than one dot in the watcher",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1836",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "PRQL/prql",
       "merged": 0,
       "open": 2,
@@ -2333,28 +2799,6 @@
           "url": "https://github.com/react-native-datetimepicker/datetimepicker/pull/1083",
           "state": "open",
           "updated": "2026-12-11"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "rspec/rspec-rails",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 2961,
-          "title": "Make negated have_performed_job and have_been_performed fail when several jobs ran",
-          "url": "https://github.com/rspec/rspec-rails/pull/2961",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 2960,
-          "title": "Make a negated have_broadcasted_to fail when several messages are broadcast",
-          "url": "https://github.com/rspec/rspec-rails/pull/2960",
-          "state": "open",
-          "updated": "2026-12-22"
         }
       ],
       "total": 2
@@ -2431,18 +2875,40 @@
       "open": 2,
       "prs": [
         {
+          "number": 1246,
+          "title": "Allow a positive start with a negative end in Bloblang bracket slices",
+          "url": "https://github.com/warpstreamlabs/bento/pull/1246",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
           "number": 1247,
           "title": "Index strings by character in the Bloblang bracket syntax",
           "url": "https://github.com/warpstreamlabs/bento/pull/1247",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "yorukot/superfile",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1768,
+          "title": "fix(file-operations): keep dotfiles hidden when renaming duplicates",
+          "url": "https://github.com/yorukot/superfile/pull/1768",
+          "state": "open",
+          "updated": "2026-12-23"
         },
         {
-          "number": 1246,
-          "title": "Allow a positive start with a negative end in Bloblang bracket slices",
-          "url": "https://github.com/warpstreamlabs/bento/pull/1246",
+          "number": 1767,
+          "title": "fix(preview): show files with lines over 64 KiB",
+          "url": "https://github.com/yorukot/superfile/pull/1767",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2503,6 +2969,21 @@
           "url": "https://github.com/browsh-org/browsh/pull/575",
           "state": "merged",
           "updated": "2026-12-10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "bruin-data/ingestr",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1536,
+          "title": "fix(mysql,starrocks): keep the brackets around an IPv6 host in the DSN",
+          "url": "https://github.com/bruin-data/ingestr/pull/1536",
+          "state": "merged",
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -2733,6 +3214,36 @@
       "total": 1
     },
     {
+      "repo": "ouch-org/ouch",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1154,
+          "title": "fix(list): do not count a leading ./ as a level for --depth",
+          "url": "https://github.com/ouch-org/ouch/pull/1154",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "ruby-amqp/bunny",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 767,
+          "title": "Do not modify the caller's arguments hash in delayed_queue and jms_queue",
+          "url": "https://github.com/ruby-amqp/bunny/pull/767",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "sigoden/dufs",
       "merged": 1,
       "open": 0,
@@ -2818,6 +3329,21 @@
           "url": "https://github.com/XX-net/XX-Net/pull/14196",
           "state": "merged",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "yippee-fun/phlex",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1127,
+          "title": "Join a Set the way an Array is joined in comma-separated attributes",
+          "url": "https://github.com/yippee-fun/phlex/pull/1127",
+          "state": "merged",
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -2913,16 +3439,16 @@
       "total": 1
     },
     {
-      "repo": "bruin-data/ingestr",
+      "repo": "bucketeer-io/bucketeer",
       "merged": 0,
       "open": 1,
       "prs": [
         {
-          "number": 1536,
-          "title": "fix(mysql,starrocks): keep the brackets around an IPv6 host in the DSN",
-          "url": "https://github.com/bruin-data/ingestr/pull/1536",
+          "number": 3208,
+          "title": "fix(evaluation): treat NaN and Inf strings as non-numeric in the Go clause evaluator",
+          "url": "https://github.com/bucketeer-io/bucketeer/pull/3208",
           "state": "open",
-          "updated": "2026-12-21"
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -3078,6 +3604,21 @@
       "total": 1
     },
     {
+      "repo": "labstack/echo",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 3312,
+          "title": "Return a copy of the query values from the query extractor",
+          "url": "https://github.com/labstack/echo/pull/3312",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "langchain-ai/langsmith-python",
       "merged": 0,
       "open": 1,
@@ -3163,21 +3704,6 @@
           "url": "https://github.com/OpenHands/OpenHands/pull/17655",
           "state": "open",
           "updated": "2026-11-10"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "ouch-org/ouch",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 1154,
-          "title": "fix(list): do not count a leading ./ as a level for --depth",
-          "url": "https://github.com/ouch-org/ouch/pull/1154",
-          "state": "open",
-          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -3283,6 +3809,21 @@
           "url": "https://github.com/reflex-dev/reflex/pull/8399",
           "state": "open",
           "updated": "2026-12-21"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "ruby/rbs",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 3447,
+          "title": "Do not add a blank line before a member whose annotation is on its own line",
+          "url": "https://github.com/ruby/rbs/pull/3447",
+          "state": "open",
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -3431,21 +3972,6 @@
           "number": 1415,
           "title": "Include verbatim string openers in important_syntax",
           "url": "https://github.com/XAMPPRocky/tokei/pull/1415",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "yippee-fun/phlex",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 1127,
-          "title": "Join a Set the way an Array is joined in comma-separated attributes",
-          "url": "https://github.com/yippee-fun/phlex/pull/1127",
           "state": "open",
           "updated": "2026-12-22"
         }
