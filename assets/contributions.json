@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-22T18:38:01Z",
+  "generated": "2026-12-23T04:25:25Z",
   "excludes_own_repos": true,
-  "merged": 156,
-  "in_review": 171,
-  "repo_count": 140,
-  "all_prs_including_own": 375,
+  "merged": 162,
+  "in_review": 170,
+  "repo_count": 142,
+  "all_prs_including_own": 381,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -995,6 +995,35 @@
       "total": 4
     },
     {
+      "repo": "AfterShip/email-verifier",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 252,
+          "title": "Strip the trailing dot from a parsed domain",
+          "url": "https://github.com/AfterShip/email-verifier/pull/252",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 251,
+          "title": "Normalize domains passed to AddDisposableDomains",
+          "url": "https://github.com/AfterShip/email-verifier/pull/251",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 250,
+          "title": "Fix SuggestDomain corrupting a domain that contains the typo",
+          "url": "https://github.com/AfterShip/email-verifier/pull/250",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "AlexsJones/llmfit",
       "merged": 3,
       "open": 0,
@@ -1256,35 +1285,6 @@
       "total": 3
     },
     {
-      "repo": "AfterShip/email-verifier",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 252,
-          "title": "Strip the trailing dot from a parsed domain",
-          "url": "https://github.com/AfterShip/email-verifier/pull/252",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 251,
-          "title": "Normalize domains passed to AddDisposableDomains",
-          "url": "https://github.com/AfterShip/email-verifier/pull/251",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 250,
-          "title": "Fix SuggestDomain corrupting a domain that contains the typo",
-          "url": "https://github.com/AfterShip/email-verifier/pull/250",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "air-verse/air",
       "merged": 0,
       "open": 3,
@@ -1338,6 +1338,35 @@
           "url": "https://github.com/Arize-ai/openinference/pull/4539",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "brentp/cyvcf2",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 364,
+          "title": "Decode the extra keys and values in HREC.info so keys are not duplicated",
+          "url": "https://github.com/brentp/cyvcf2/pull/364",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 363,
+          "title": "Keep a missing allele missing when Allele.value is set to -1",
+          "url": "https://github.com/brentp/cyvcf2/pull/363",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 362,
+          "title": "Remove an excluded INFO field from the CLI output even when its value is 0 or empty",
+          "url": "https://github.com/brentp/cyvcf2/pull/362",
+          "state": "open",
+          "updated": "2026-12-23"
         }
       ],
       "total": 3
@@ -1454,6 +1483,35 @@
           "url": "https://github.com/rack/rack/pull/2613",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "root-gg/plik",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 866,
+          "title": "fix(server): strip backslashes from the Content-Disposition file name",
+          "url": "https://github.com/root-gg/plik/pull/866",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 865,
+          "title": "fix(client): find a profile header with a comment or inner spaces on --login",
+          "url": "https://github.com/root-gg/plik/pull/865",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 864,
+          "title": "fix(client): replace a single-quoted Token on --login",
+          "url": "https://github.com/root-gg/plik/pull/864",
+          "state": "open",
+          "updated": "2026-12-23"
         }
       ],
       "total": 3
@@ -1730,6 +1788,28 @@
       "total": 2
     },
     {
+      "repo": "uber-go/nilaway",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 591,
+          "title": "fix(config): ignore empty and whitespace-padded entries in list flags",
+          "url": "https://github.com/uber-go/nilaway/pull/591",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 590,
+          "title": "fix(nolint): trim linter names and reject non-directive comments",
+          "url": "https://github.com/uber-go/nilaway/pull/590",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "blue-yonder/tsfresh",
       "merged": 1,
       "open": 1,
@@ -1769,6 +1849,28 @@
           "url": "https://github.com/dexidp/dex/pull/5271",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "F1bonacc1/process-compose",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 612,
+          "title": "fix(mcp): format number arguments without exponent notation",
+          "url": "https://github.com/F1bonacc1/process-compose/pull/612",
+          "state": "merged",
+          "updated": "2026-12-22"
+        },
+        {
+          "number": 611,
+          "title": "fix(health): bracket a bare IPv6 host in HTTP probe URLs",
+          "url": "https://github.com/F1bonacc1/process-compose/pull/611",
+          "state": "open",
+          "updated": "2026-12-22"
         }
       ],
       "total": 2
@@ -1840,28 +1942,6 @@
       "total": 2
     },
     {
-      "repo": "uber-go/nilaway",
-      "merged": 1,
-      "open": 1,
-      "prs": [
-        {
-          "number": 590,
-          "title": "fix(nolint): trim linter names and reject non-directive comments",
-          "url": "https://github.com/uber-go/nilaway/pull/590",
-          "state": "merged",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 591,
-          "title": "fix(config): ignore empty and whitespace-padded entries in list flags",
-          "url": "https://github.com/uber-go/nilaway/pull/591",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "0no-co/gql.tada",
       "merged": 0,
       "open": 2,
@@ -1877,28 +1957,6 @@
           "number": 633,
           "title": "Accept version ranges with omitted minor or patch in doctor",
           "url": "https://github.com/0no-co/gql.tada/pull/633",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "ahupp/python-magic",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 380,
-          "title": "Fix AttributeError in MagicDetect.__del__ after a failed load",
-          "url": "https://github.com/ahupp/python-magic/pull/380",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 379,
-          "title": "Accept bytearray and memoryview in from_buffer",
-          "url": "https://github.com/ahupp/python-magic/pull/379",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -2075,28 +2133,6 @@
           "number": 382,
           "title": "Fix Template.add before/after ignoring a parameter with an empty value",
           "url": "https://github.com/earwig/mwparserfromhell/pull/382",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "F1bonacc1/process-compose",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 612,
-          "title": "fix(mcp): format number arguments without exponent notation",
-          "url": "https://github.com/F1bonacc1/process-compose/pull/612",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 611,
-          "title": "fix(health): bracket a bare IPv6 host in HTTP probe URLs",
-          "url": "https://github.com/F1bonacc1/process-compose/pull/611",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -2742,6 +2778,21 @@
       "total": 1
     },
     {
+      "repo": "urfave/cli",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2615,
+          "title": "fix: format time.Time map source values as RFC3339",
+          "url": "https://github.com/urfave/cli/pull/2615",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "version-fox/vfox",
       "merged": 1,
       "open": 0,
@@ -2797,6 +2848,21 @@
           "url": "https://github.com/agno-agi/agno/pull/10652",
           "state": "open",
           "updated": "2026-11-24"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "ahupp/python-magic",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 380,
+          "title": "Fix AttributeError in MagicDetect.__del__ after a failed load",
+          "url": "https://github.com/ahupp/python-magic/pull/380",
+          "state": "open",
+          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -2886,7 +2952,7 @@
           "title": "fix(front-matter): only close front matter on a delimiter line",
           "url": "https://github.com/docsifyjs/docsify/pull/2881",
           "state": "open",
-          "updated": "2026-12-11"
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -3126,7 +3192,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -3320,21 +3386,6 @@
           "number": 4811,
           "title": "\ud83d\udc1b fix: detect Bamboo in shell tasks",
           "url": "https://github.com/tox-dev/tox/pull/4811",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "urfave/cli",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2615,
-          "title": "fix: format time.Time map source values as RFC3339",
-          "url": "https://github.com/urfave/cli/pull/2615",
           "state": "open",
           "updated": "2026-12-22"
         }
