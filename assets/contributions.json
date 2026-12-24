@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-23T18:32:45Z",
+  "generated": "2026-12-24T04:32:30Z",
   "excludes_own_repos": true,
-  "merged": 178,
-  "in_review": 204,
-  "repo_count": 164,
-  "all_prs_including_own": 435,
+  "merged": 195,
+  "in_review": 196,
+  "repo_count": 168,
+  "all_prs_including_own": 447,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1111,6 +1111,64 @@
       "total": 3
     },
     {
+      "repo": "dev-five-git/devup-ui",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1236,
+          "title": "fix(css): keep the case of a fragment id inside url()",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1236",
+          "state": "merged",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 1235,
+          "title": "fix(css): leave minmax and later functions alone when adding units to zero",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1235",
+          "state": "merged",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 1234,
+          "title": "fix(css): keep the unit of a decimal length ending in zero",
+          "url": "https://github.com/dev-five-git/devup-ui/pull/1234",
+          "state": "merged",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "fwupd/fwupd",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 11655,
+          "title": "libfwupdplugin: Print BCD versions in decimal when parsing hex values",
+          "url": "https://github.com/fwupd/fwupd/pull/11655",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 11654,
+          "title": "libfwupdplugin: Detect underflow in fu_strtoll()",
+          "url": "https://github.com/fwupd/fwupd/pull/11654",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 11653,
+          "title": "libfwupdplugin: Do not accept negative values in fu_strtoull()",
+          "url": "https://github.com/fwupd/fwupd/pull/11653",
+          "state": "merged",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "jingyaogong/minimind",
       "merged": 3,
       "open": 0,
@@ -1164,6 +1222,35 @@
           "url": "https://github.com/jooby-project/jooby/pull/4076",
           "state": "merged",
           "updated": "2026-12-21"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "resque/redis-namespace",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 250,
+          "title": "Scan only the namespace when match is nil",
+          "url": "https://github.com/resque/redis-namespace/pull/250",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 249,
+          "title": "Yield the namespace, not the raw client, to a watch block",
+          "url": "https://github.com/resque/redis-namespace/pull/249",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 248,
+          "title": "Namespace the last key of blpop and brpop when no timeout is given",
+          "url": "https://github.com/resque/redis-namespace/pull/248",
+          "state": "merged",
+          "updated": "2026-12-23"
         }
       ],
       "total": 3
@@ -1488,64 +1575,6 @@
       "total": 3
     },
     {
-      "repo": "cortex-js/compute-engine",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 725,
-          "title": "Carry rounded seconds into the minutes in dmsFormat",
-          "url": "https://github.com/cortex-js/compute-engine/pull/725",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 724,
-          "title": "Keep the minus sign of an angle between -1 and 0 degrees in dmsFormat",
-          "url": "https://github.com/cortex-js/compute-engine/pull/724",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 723,
-          "title": "Fix the digit grouping of the lakh numbering system",
-          "url": "https://github.com/cortex-js/compute-engine/pull/723",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "dev-five-git/devup-ui",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 1236,
-          "title": "fix(css): keep the case of a fragment id inside url()",
-          "url": "https://github.com/dev-five-git/devup-ui/pull/1236",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 1235,
-          "title": "fix(css): leave minmax and later functions alone when adding units to zero",
-          "url": "https://github.com/dev-five-git/devup-ui/pull/1235",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 1234,
-          "title": "fix(css): keep the unit of a decimal length ending in zero",
-          "url": "https://github.com/dev-five-git/devup-ui/pull/1234",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "ebkr/r2modmanPlus",
       "merged": 0,
       "open": 3,
@@ -1671,7 +1700,7 @@
           "title": "fix(schema): reject non-2xx responses when loading a schema URL",
           "url": "https://github.com/Permify/permify/pull/3319",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         },
         {
           "number": 3318,
@@ -1686,6 +1715,35 @@
           "url": "https://github.com/Permify/permify/pull/3317",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "pglombardo/PasswordPusher",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 5292,
+          "title": "Ignore zero, negative and non-numeric durations in FileLimits",
+          "url": "https://github.com/pglombardo/PasswordPusher/pull/5292",
+          "state": "open",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 5291,
+          "title": "Print the pebibyte unit as PiB in the filesize helper",
+          "url": "https://github.com/pglombardo/PasswordPusher/pull/5291",
+          "state": "open",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 5290,
+          "title": "Parse string integers as decimal in the generator API",
+          "url": "https://github.com/pglombardo/PasswordPusher/pull/5290",
+          "state": "open",
+          "updated": "2026-12-24"
         }
       ],
       "total": 3
@@ -1749,35 +1807,6 @@
       "total": 3
     },
     {
-      "repo": "resque/redis-namespace",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 250,
-          "title": "Scan only the namespace when match is nil",
-          "url": "https://github.com/resque/redis-namespace/pull/250",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 249,
-          "title": "Yield the namespace, not the raw client, to a watch block",
-          "url": "https://github.com/resque/redis-namespace/pull/249",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 248,
-          "title": "Namespace the last key of blpop and brpop when no timeout is given",
-          "url": "https://github.com/resque/redis-namespace/pull/248",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "sfu-db/connector-x",
       "merged": 0,
       "open": 3,
@@ -1836,6 +1865,28 @@
       "total": 3
     },
     {
+      "repo": "CursorTouch/Windows-MCP",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 817,
+          "title": "fix(registry): split MultiString values only at line breaks",
+          "url": "https://github.com/CursorTouch/Windows-MCP/pull/817",
+          "state": "merged",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 816,
+          "title": "fix(config): reject config sections that are not TOML tables",
+          "url": "https://github.com/CursorTouch/Windows-MCP/pull/816",
+          "state": "merged",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "easegress-io/easegress",
       "merged": 2,
       "open": 0,
@@ -1853,6 +1904,28 @@
           "url": "https://github.com/easegress-io/easegress/pull/1533",
           "state": "merged",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "excon/excon",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1023,
+          "title": "Slice a stubbed response body by bytes, not characters, in response_call",
+          "url": "https://github.com/excon/excon/pull/1023",
+          "state": "merged",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1022,
+          "title": "Keep the elements after an empty one in Utils.split_header_value",
+          "url": "https://github.com/excon/excon/pull/1022",
+          "state": "merged",
+          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2122,6 +2195,28 @@
       "total": 2
     },
     {
+      "repo": "terraform-linters/tflint",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2738,
+          "title": "Stop module variable callers from accumulating across lookups",
+          "url": "https://github.com/terraform-linters/tflint/pull/2738",
+          "state": "merged",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 2737,
+          "title": "Keep a plus sign in file URIs when the language server maps them to paths",
+          "url": "https://github.com/terraform-linters/tflint/pull/2737",
+          "state": "merged",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "uber-go/nilaway",
       "merged": 2,
       "open": 0,
@@ -2259,17 +2354,17 @@
       "open": 1,
       "prs": [
         {
-          "number": 1277,
-          "title": "Build the queue URL host from the SDK endpoint provider for aws-cn queue ARNs",
-          "url": "https://github.com/ruby-shoryuken/shoryuken/pull/1277",
-          "state": "merged",
-          "updated": "2026-12-22"
-        },
-        {
           "number": 1278,
           "title": "Do not modify the queue array passed to shoryuken_options",
           "url": "https://github.com/ruby-shoryuken/shoryuken/pull/1278",
           "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1277,
+          "title": "Build the queue URL host from the SDK endpoint provider for aws-cn queue ARNs",
+          "url": "https://github.com/ruby-shoryuken/shoryuken/pull/1277",
+          "state": "merged",
           "updated": "2026-12-22"
         }
       ],
@@ -2391,16 +2486,16 @@
       "open": 2,
       "prs": [
         {
-          "number": 1294,
-          "title": "fix(danmaku): \u6597\u9c7c STT \u53cd\u8f6c\u4e49\u4e0d\u518d\u628a @S \u8bef\u8f6c\u6210 /",
-          "url": "https://github.com/bililive-go/bililive-go/pull/1294",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
           "number": 1293,
           "title": "fix(utils): ParseUnicode \u5728\u672b\u5c3e\u53cd\u659c\u6760\u6216\u4e0d\u5b8c\u6574\u7684 \\uXX \u65f6\u4e0d\u518d panic",
           "url": "https://github.com/bililive-go/bililive-go/pull/1293",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 1294,
+          "title": "fix(danmaku): \u6597\u9c7c STT \u53cd\u8f6c\u4e49\u4e0d\u518d\u628a @S \u8bef\u8f6c\u6210 /",
+          "url": "https://github.com/bililive-go/bililive-go/pull/1294",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -2435,18 +2530,40 @@
       "open": 2,
       "prs": [
         {
+          "number": 2017,
+          "title": "Treat a closing-sequence-only heading as empty in commonmark_headings_to_bold",
+          "url": "https://github.com/caronc/apprise/pull/2017",
+          "state": "open",
+          "updated": "2026-12-24"
+        },
+        {
           "number": 2018,
           "title": "Keep the closing bold marker when a heading ends in a backslash",
           "url": "https://github.com/caronc/apprise/pull/2018",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "cboxdoerfer/fsearch",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 769,
+          "title": "time_utils: reset the DST flag when computing the start of a date range",
+          "url": "https://github.com/cboxdoerfer/fsearch/pull/769",
+          "state": "open",
+          "updated": "2026-12-23"
         },
         {
-          "number": 2017,
-          "title": "Treat a closing-sequence-only heading as empty in commonmark_headings_to_bold",
-          "url": "https://github.com/caronc/apprise/pull/2017",
+          "number": 768,
+          "title": "time_utils: handle seconds in relative date ranges",
+          "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2535,28 +2652,6 @@
           "url": "https://github.com/earwig/mwparserfromhell/pull/382",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "excon/excon",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1023,
-          "title": "Slice a stubbed response body by bytes, not characters, in response_call",
-          "url": "https://github.com/excon/excon/pull/1023",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 1022,
-          "title": "Keep the elements after an empty one in Utils.split_header_value",
-          "url": "https://github.com/excon/excon/pull/1022",
-          "state": "open",
-          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -2738,6 +2833,28 @@
       "total": 2
     },
     {
+      "repo": "php/frankenphp",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 2957,
+          "title": "fix(extgen): count every constant line when numbering iota",
+          "url": "https://github.com/php/frankenphp/pull/2957",
+          "state": "open",
+          "updated": "2026-12-23"
+        },
+        {
+          "number": 2956,
+          "title": "fix(extgen): ignore trailing comments on exported constants",
+          "url": "https://github.com/php/frankenphp/pull/2956",
+          "state": "open",
+          "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "PRQL/prql",
       "merged": 0,
       "open": 2,
@@ -2841,28 +2958,6 @@
           "number": 461,
           "title": "Return ErrMissing from set Get for an expired item",
           "url": "https://github.com/shazow/ssh-chat/pull/461",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "terraform-linters/tflint",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 2738,
-          "title": "Stop module variable callers from accumulating across lookups",
-          "url": "https://github.com/terraform-linters/tflint/pull/2738",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 2737,
-          "title": "Keep a plus sign in file URIs when the language server maps them to paths",
-          "url": "https://github.com/terraform-linters/tflint/pull/2737",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -3229,6 +3324,21 @@
       "total": 1
     },
     {
+      "repo": "padrino/padrino-framework",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2651,
+          "title": "Move number_to_human_size to the next unit when rounding reaches 1024",
+          "url": "https://github.com/padrino/padrino-framework/pull/2651",
+          "state": "merged",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "ruby-amqp/bunny",
       "merged": 1,
       "open": 0,
@@ -3239,6 +3349,21 @@
           "url": "https://github.com/ruby-amqp/bunny/pull/767",
           "state": "merged",
           "updated": "2026-12-23"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "ruby/rbs",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 3447,
+          "title": "Do not add a blank line before a member whose annotation is on its own line",
+          "url": "https://github.com/ruby/rbs/pull/3447",
+          "state": "merged",
+          "updated": "2026-12-24"
         }
       ],
       "total": 1
@@ -3349,21 +3474,6 @@
       "total": 1
     },
     {
-      "repo": "advplyr/audiobookshelf",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 5850,
-          "title": "fix: validate library autoScanCronExpression and tolerate invalid saved values",
-          "url": "https://github.com/advplyr/audiobookshelf/pull/5850",
-          "state": "open",
-          "updated": "2026-12-14"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "agno-agi/agno",
       "merged": 0,
       "open": 1,
@@ -3409,6 +3519,21 @@
       "total": 1
     },
     {
+      "repo": "audiobookshelf/audiobookshelf",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 5850,
+          "title": "fix: validate library autoScanCronExpression and tolerate invalid saved values",
+          "url": "https://github.com/audiobookshelf/audiobookshelf/pull/5850",
+          "state": "open",
+          "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "boa-dev/boa",
       "merged": 0,
       "open": 1,
@@ -3448,7 +3573,7 @@
           "title": "fix(evaluation): treat NaN and Inf strings as non-numeric in the Go clause evaluator",
           "url": "https://github.com/bucketeer-io/bucketeer/pull/3208",
           "state": "open",
-          "updated": "2026-12-23"
+          "updated": "2026-12-24"
         }
       ],
       "total": 1
@@ -3718,22 +3843,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "padrino/padrino-framework",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2651,
-          "title": "Move number_to_human_size to the next unit when rounding reaches 1024",
-          "url": "https://github.com/padrino/padrino-framework/pull/2651",
-          "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-24"
         }
       ],
       "total": 1
@@ -3809,21 +3919,6 @@
           "url": "https://github.com/reflex-dev/reflex/pull/8399",
           "state": "open",
           "updated": "2026-12-21"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "ruby/rbs",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 3447,
-          "title": "Do not add a blank line before a member whose annotation is on its own line",
-          "url": "https://github.com/ruby/rbs/pull/3447",
-          "state": "open",
-          "updated": "2026-12-23"
         }
       ],
       "total": 1
@@ -3958,7 +4053,7 @@
           "title": "dynamic: return an error for an invalid Duration instead of panicking",
           "url": "https://github.com/wezterm/wezterm/pull/8512",
           "state": "open",
-          "updated": "2026-12-21"
+          "updated": "2026-12-23"
         }
       ],
       "total": 1
