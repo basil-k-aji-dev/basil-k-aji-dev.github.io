@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-24T18:11:07Z",
+  "generated": "2026-12-25T04:12:02Z",
   "excludes_own_repos": true,
-  "merged": 214,
-  "in_review": 234,
+  "merged": 218,
+  "in_review": 230,
   "repo_count": 192,
   "all_prs_including_own": 507,
   "repos": [
@@ -2106,7 +2106,7 @@
           "title": "Reject packets that do not fit the length-prefix header",
           "url": "https://github.com/vi/websocat/pull/329",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         },
         {
           "number": 328,
@@ -2392,6 +2392,28 @@
           "url": "https://github.com/nicolargo/glances/pull/3984",
           "state": "merged",
           "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "ocrmypdf/OCRmyPDF",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1837,
+          "title": "Reject nan for numeric float options",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1837",
+          "state": "merged",
+          "updated": "2026-12-24"
+        },
+        {
+          "number": 1836,
+          "title": "Prefix Windows reserved names that have more than one dot in the watcher",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1836",
+          "state": "merged",
+          "updated": "2026-12-24"
         }
       ],
       "total": 2
@@ -3277,28 +3299,6 @@
       "total": 2
     },
     {
-      "repo": "ocrmypdf/OCRmyPDF",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1837,
-          "title": "Reject nan for numeric float options",
-          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1837",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 1836,
-          "title": "Prefix Windows reserved names that have more than one dot in the watcher",
-          "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1836",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "open-source-parsers/jsoncpp",
       "merged": 0,
       "open": 2,
@@ -3705,6 +3705,21 @@
       "total": 1
     },
     {
+      "repo": "docsifyjs/docsify",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2881,
+          "title": "fix(front-matter): only close front matter on a delimiter line",
+          "url": "https://github.com/docsifyjs/docsify/pull/2881",
+          "state": "merged",
+          "updated": "2026-12-25"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "embeddings-benchmark/mteb",
       "merged": 1,
       "open": 0,
@@ -3923,6 +3938,21 @@
           "number": 2651,
           "title": "Move number_to_human_size to the next unit when rounding reaches 1024",
           "url": "https://github.com/padrino/padrino-framework/pull/2651",
+          "state": "merged",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "reflex-dev/reflex",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 8399,
+          "title": "Skip virtual environments when renaming an app",
+          "url": "https://github.com/reflex-dev/reflex/pull/8399",
           "state": "merged",
           "updated": "2026-12-24"
         }
@@ -4185,21 +4215,6 @@
       "total": 1
     },
     {
-      "repo": "docsifyjs/docsify",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2881,
-          "title": "fix(front-matter): only close front matter on a delimiter line",
-          "url": "https://github.com/docsifyjs/docsify/pull/2881",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "gaogaotiantian/viztracer",
       "merged": 0,
       "open": 1,
@@ -4434,7 +4449,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-25"
         }
       ],
       "total": 1
@@ -4495,21 +4510,6 @@
           "url": "https://github.com/python-telegram-bot/python-telegram-bot/pull/5457",
           "state": "open",
           "updated": "2026-12-19"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "reflex-dev/reflex",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 8399,
-          "title": "Skip virtual environments when renaming an app",
-          "url": "https://github.com/reflex-dev/reflex/pull/8399",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 1
