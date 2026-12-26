@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-25T18:12:32Z",
+  "generated": "2026-12-26T04:10:03Z",
   "excludes_own_repos": true,
-  "merged": 254,
-  "in_review": 282,
-  "repo_count": 233,
-  "all_prs_including_own": 607,
+  "merged": 263,
+  "in_review": 283,
+  "repo_count": 238,
+  "all_prs_including_own": 622,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1024,6 +1024,35 @@
       "total": 3
     },
     {
+      "repo": "agentjido/req_llm",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1452,
+          "title": "fix: map integer, number and boolean enum choices to their JSON type",
+          "url": "https://github.com/agentjido/req_llm/pull/1452",
+          "state": "merged",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 1451,
+          "title": "fix: leave the text inside strings alone when removing trailing commas",
+          "url": "https://github.com/agentjido/req_llm/pull/1451",
+          "state": "merged",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 1450,
+          "title": "fix: keep the data of a truncated JSON payload when repairing it",
+          "url": "https://github.com/agentjido/req_llm/pull/1450",
+          "state": "merged",
+          "updated": "2026-12-25"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "AlexsJones/llmfit",
       "merged": 3,
       "open": 0,
@@ -1546,6 +1575,35 @@
       "total": 3
     },
     {
+      "repo": "voku/portable-utf8",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 380,
+          "title": "fix: resolve a negative start before computing the length in str_slice()",
+          "url": "https://github.com/voku/portable-utf8/pull/380",
+          "state": "merged",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 379,
+          "title": "fix: prepend the replacement in str_replace_beginning() with an empty search",
+          "url": "https://github.com/voku/portable-utf8/pull/379",
+          "state": "merged",
+          "updated": "2026-12-25"
+        },
+        {
+          "number": 378,
+          "title": "fix: apply offset and length in strcspn() with an empty char list",
+          "url": "https://github.com/voku/portable-utf8/pull/378",
+          "state": "merged",
+          "updated": "2026-12-25"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "SRombauts/SQLiteCpp",
       "merged": 2,
       "open": 1,
@@ -1715,35 +1773,6 @@
           "url": "https://github.com/1Password/typeshare/pull/304",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "agentjido/req_llm",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 1452,
-          "title": "fix: map integer, number and boolean enum choices to their JSON type",
-          "url": "https://github.com/agentjido/req_llm/pull/1452",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 1451,
-          "title": "fix: leave the text inside strings alone when removing trailing commas",
-          "url": "https://github.com/agentjido/req_llm/pull/1451",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 1450,
-          "title": "fix: keep the data of a truncated JSON payload when repairing it",
-          "url": "https://github.com/agentjido/req_llm/pull/1450",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 3
@@ -1923,35 +1952,6 @@
       "total": 3
     },
     {
-      "repo": "cloe-lang/cloe",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 191,
-          "title": "Skip dictionary values that cannot be encoded as JSON",
-          "url": "https://github.com/cloe-lang/cloe/pull/191",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 190,
-          "title": "Encode strings as valid JSON",
-          "url": "https://github.com/cloe-lang/cloe/pull/190",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 189,
-          "title": "Count characters in string insert and delete",
-          "url": "https://github.com/cloe-lang/cloe/pull/189",
-          "state": "open",
-          "updated": "2026-12-25"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "codelibs/libdxfrw",
       "merged": 0,
       "open": 3,
@@ -2044,16 +2044,16 @@
       "open": 3,
       "prs": [
         {
-          "number": 1733,
-          "title": "Fix etl::to_sentence_case overflowing on an empty string",
-          "url": "https://github.com/ETLCPP/etl/pull/1733",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
           "number": 1732,
           "title": "Normalise the sign of etl::ratio",
           "url": "https://github.com/ETLCPP/etl/pull/1732",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 1733,
+          "title": "Fix etl::to_sentence_case overflowing on an empty string",
+          "url": "https://github.com/ETLCPP/etl/pull/1733",
           "state": "open",
           "updated": "2026-12-25"
         },
@@ -2358,6 +2358,35 @@
       "total": 3
     },
     {
+      "repo": "PyCQA/flake8-bugbear",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 793,
+          "title": "B035: report a tuple of constants as a dict comprehension key",
+          "url": "https://github.com/PyCQA/flake8-bugbear/pull/793",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 792,
+          "title": "B017: treat an empty match string as no match",
+          "url": "https://github.com/PyCQA/flake8-bugbear/pull/792",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 791,
+          "title": "B950: do not count the newline and trailing spaces as indentation of a URL comment",
+          "url": "https://github.com/PyCQA/flake8-bugbear/pull/791",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "rack/rack",
       "merged": 0,
       "open": 3,
@@ -2387,6 +2416,35 @@
       "total": 3
     },
     {
+      "repo": "rails/propshaft",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 302,
+          "title": "Do not raise when an asset is compared to a non-asset",
+          "url": "https://github.com/rails/propshaft/pull/302",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 301,
+          "title": "Exclude the asset itself from the assets it references",
+          "url": "https://github.com/rails/propshaft/pull/301",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 300,
+          "title": "Serve assets with a plus sign in their name in development",
+          "url": "https://github.com/rails/propshaft/pull/300",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "ruby/did_you_mean",
       "merged": 0,
       "open": 3,
@@ -2411,6 +2469,35 @@
           "url": "https://github.com/ruby/did_you_mean/pull/217",
           "state": "open",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "Skardyy/mcat",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 137,
+          "title": "fix(markdownify): skip macos metadata files in tar archives",
+          "url": "https://github.com/Skardyy/mcat/pull/137",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 136,
+          "title": "fix(markdownify): accept csv rows of different widths",
+          "url": "https://github.com/Skardyy/mcat/pull/136",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 135,
+          "title": "fix(markdownify): keep the text of a link inside an odt table cell",
+          "url": "https://github.com/Skardyy/mcat/pull/135",
+          "state": "open",
+          "updated": "2026-12-26"
         }
       ],
       "total": 3
@@ -2614,35 +2701,6 @@
           "url": "https://github.com/voila-dashboards/voila/pull/1575",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "voku/portable-utf8",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 380,
-          "title": "fix: resolve a negative start before computing the length in str_slice()",
-          "url": "https://github.com/voku/portable-utf8/pull/380",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 379,
-          "title": "fix: prepend the replacement in str_replace_beginning() with an empty search",
-          "url": "https://github.com/voku/portable-utf8/pull/379",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 378,
-          "title": "fix: apply offset and length in strcspn() with an empty char list",
-          "url": "https://github.com/voku/portable-utf8/pull/378",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 3
@@ -3359,28 +3417,6 @@
       "total": 2
     },
     {
-      "repo": "cardmagic/classifier",
-      "merged": 1,
-      "open": 1,
-      "prs": [
-        {
-          "number": 300,
-          "title": "Return no items for a count of 0 in LSI#highest_relative_content and String#summary",
-          "url": "https://github.com/cardmagic/classifier/pull/300",
-          "state": "merged",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 301,
-          "title": "Apply min_word_length to the n-gram tokenizer in TFIDF",
-          "url": "https://github.com/cardmagic/classifier/pull/301",
-          "state": "open",
-          "updated": "2026-12-25"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "cython/cython",
       "merged": 1,
       "open": 1,
@@ -3618,6 +3654,28 @@
           "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
           "state": "open",
           "updated": "2026-12-23"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "codelibs/fess",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 4377,
+          "title": "fix(helper): encode supplementary characters as one code point in encodeUrlFilter",
+          "url": "https://github.com/codelibs/fess/pull/4377",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 4376,
+          "title": "fix(util): encode supplementary characters as one code point in encodeUrl",
+          "url": "https://github.com/codelibs/fess/pull/4376",
+          "state": "open",
+          "updated": "2026-12-26"
         }
       ],
       "total": 2
@@ -4261,6 +4319,28 @@
       "total": 2
     },
     {
+      "repo": "valor-software/ng2-charts",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 2055,
+          "title": "fix: keep dependencies with an empty version range in ng add",
+          "url": "https://github.com/valor-software/ng2-charts/pull/2055",
+          "state": "open",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 2054,
+          "title": "fix: append registerables from every provideCharts() configuration",
+          "url": "https://github.com/valor-software/ng2-charts/pull/2054",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "vimeo/psalm",
       "merged": 0,
       "open": 2,
@@ -4270,7 +4350,7 @@
           "title": "Fix a crash on a missing --plugin file",
           "url": "https://github.com/vimeo/psalm/pull/18442",
           "state": "open",
-          "updated": "2026-12-25"
+          "updated": "2026-12-26"
         },
         {
           "number": 18441,
@@ -4439,6 +4519,21 @@
       "total": 1
     },
     {
+      "repo": "cardmagic/classifier",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 300,
+          "title": "Return no items for a count of 0 in LSI#highest_relative_content and String#summary",
+          "url": "https://github.com/cardmagic/classifier/pull/300",
+          "state": "merged",
+          "updated": "2026-12-25"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "crmne/ruby_llm",
       "merged": 1,
       "open": 0,
@@ -4479,6 +4574,21 @@
           "url": "https://github.com/docsifyjs/docsify/pull/2881",
           "state": "merged",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "elalish/manifold",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2393,
+          "title": "Keep Box and Rect bounds valid under scaling and transforming",
+          "url": "https://github.com/elalish/manifold/pull/2393",
+          "state": "merged",
+          "updated": "2026-12-26"
         }
       ],
       "total": 1
@@ -4664,6 +4774,21 @@
       "total": 1
     },
     {
+      "repo": "neilotoole/sq",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2307,
+          "title": "Fix Ellipsify cutting multibyte characters",
+          "url": "https://github.com/neilotoole/sq/pull/2307",
+          "state": "merged",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "omgovich/colord",
       "merged": 1,
       "open": 0,
@@ -4794,6 +4919,21 @@
           "url": "https://github.com/THU-MAIC/OpenMAIC/pull/2558",
           "state": "merged",
           "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "Ulauncher/Ulauncher",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1813,
+          "title": "fix(calc): keep every digit of integers longer than 28 digits",
+          "url": "https://github.com/Ulauncher/Ulauncher/pull/1813",
+          "state": "merged",
+          "updated": "2026-12-25"
         }
       ],
       "total": 1
@@ -5054,21 +5194,6 @@
       "total": 1
     },
     {
-      "repo": "elalish/manifold",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2393,
-          "title": "Keep Box and Rect bounds valid under scaling and transforming",
-          "url": "https://github.com/elalish/manifold/pull/2393",
-          "state": "open",
-          "updated": "2026-12-25"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "gaogaotiantian/viztracer",
       "merged": 0,
       "open": 1,
@@ -5154,6 +5279,21 @@
           "url": "https://github.com/github/scientist/pull/329",
           "state": "open",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "go-pkgz/auth",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 396,
+          "title": "Keep one pixel on the short side when resizing a thin avatar",
+          "url": "https://github.com/go-pkgz/auth/pull/396",
+          "state": "open",
+          "updated": "2026-12-26"
         }
       ],
       "total": 1
@@ -5264,21 +5404,6 @@
       "total": 1
     },
     {
-      "repo": "max0x7ba/atomic_queue",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 117,
-          "title": "Make a moved-from AtomicQueueB and AtomicQueueB2 empty",
-          "url": "https://github.com/max0x7ba/atomic_queue/pull/117",
-          "state": "open",
-          "updated": "2026-12-25"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "meteor/meteor",
       "merged": 0,
       "open": 1,
@@ -5289,21 +5414,6 @@
           "url": "https://github.com/meteor/meteor/pull/15088",
           "state": "open",
           "updated": "2026-12-13"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "neilotoole/sq",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2307,
-          "title": "Fix Ellipsify cutting multibyte characters",
-          "url": "https://github.com/neilotoole/sq/pull/2307",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 1
@@ -5333,7 +5443,7 @@
           "title": "fix(cron): validate jitter_seconds in shipped cron job definitions",
           "url": "https://github.com/NousResearch/hermes-agent/pull/176375",
           "state": "open",
-          "updated": "2026-12-25"
+          "updated": "2026-12-26"
         }
       ],
       "total": 1
@@ -5363,7 +5473,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-25"
+          "updated": "2026-12-26"
         }
       ],
       "total": 1
@@ -5489,6 +5599,21 @@
       "total": 1
     },
     {
+      "repo": "semantic-release/semantic-release",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 4413,
+          "title": "fix(cli): ignore empty values in comma separated list options",
+          "url": "https://github.com/semantic-release/semantic-release/pull/4413",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "serbanghita/Mobile-Detect",
       "merged": 0,
       "open": 1,
@@ -5544,21 +5669,6 @@
           "url": "https://github.com/tox-dev/tox/pull/4811",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "Ulauncher/Ulauncher",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 1813,
-          "title": "fix(calc): keep every digit of integers longer than 28 digits",
-          "url": "https://github.com/Ulauncher/Ulauncher/pull/1813",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 1
