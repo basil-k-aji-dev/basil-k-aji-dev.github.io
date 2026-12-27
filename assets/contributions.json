@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-27T03:52:01Z",
+  "generated": "2026-12-27T17:42:11Z",
   "excludes_own_repos": true,
-  "merged": 311,
-  "in_review": 375,
-  "repo_count": 302,
-  "all_prs_including_own": 772,
+  "merged": 330,
+  "in_review": 367,
+  "repo_count": 308,
+  "all_prs_including_own": 784,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -1263,6 +1263,35 @@
       "total": 3
     },
     {
+      "repo": "DapperLib/Dapper",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2319,
+          "title": "Match literal names in DynamicParameters ignoring case",
+          "url": "https://github.com/DapperLib/Dapper/pull/2319",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2318,
+          "title": "Only count bound pseudo-positional tokens as used",
+          "url": "https://github.com/DapperLib/Dapper/pull/2318",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2317,
+          "title": "Treat a bare begin as text, not a stored procedure",
+          "url": "https://github.com/DapperLib/Dapper/pull/2317",
+          "state": "merged",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "dev-five-git/devup-ui",
       "merged": 3,
       "open": 0,
@@ -1287,6 +1316,35 @@
           "url": "https://github.com/dev-five-git/devup-ui/pull/1234",
           "state": "merged",
           "updated": "2026-12-24"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "dlclark/regexp2",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 173,
+          "title": "syntax: report the whole input in Unescape errors",
+          "url": "https://github.com/dlclark/regexp2/pull/173",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 172,
+          "title": "Create the replacer cache for an unbounded entry limit",
+          "url": "https://github.com/dlclark/regexp2/pull/172",
+          "state": "merged",
+          "updated": "2026-12-26"
+        },
+        {
+          "number": 171,
+          "title": "Reject a startAt past the end in FindRunesMatchStartingAt",
+          "url": "https://github.com/dlclark/regexp2/pull/171",
+          "state": "merged",
+          "updated": "2026-12-26"
         }
       ],
       "total": 3
@@ -1785,6 +1843,35 @@
       "total": 3
     },
     {
+      "repo": "urfave/cli",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2684,
+          "title": "Remove the extra space in the root help usage line without visible flags",
+          "url": "https://github.com/urfave/cli/pull/2684",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2683,
+          "title": "Do not modify the customFuncs map in DefaultPrintHelpCustom",
+          "url": "https://github.com/urfave/cli/pull/2683",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2615,
+          "title": "fix: format time.Time map source values as RFC3339",
+          "url": "https://github.com/urfave/cli/pull/2615",
+          "state": "merged",
+          "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "Velocidex/velociraptor",
       "merged": 3,
       "open": 0,
@@ -1872,30 +1959,30 @@
       "total": 3
     },
     {
-      "repo": "dlclark/regexp2",
+      "repo": "davatorium/rofi",
       "merged": 2,
       "open": 1,
       "prs": [
         {
-          "number": 173,
-          "title": "syntax: report the whole input in Unescape errors",
-          "url": "https://github.com/dlclark/regexp2/pull/173",
-          "state": "open",
+          "number": 2387,
+          "title": "theme: dump doubles with printf_double so -dump-theme keeps their value",
+          "url": "https://github.com/davatorium/rofi/pull/2387",
+          "state": "merged",
           "updated": "2026-12-27"
         },
         {
-          "number": 172,
-          "title": "Create the replacer cache for an unbounded entry limit",
-          "url": "https://github.com/dlclark/regexp2/pull/172",
+          "number": 2386,
+          "title": "theme: return grey for hwb colors with whiteness and blackness summing to 100% or more",
+          "url": "https://github.com/davatorium/rofi/pull/2386",
           "state": "merged",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         },
         {
-          "number": 171,
-          "title": "Reject a startAt past the end in FindRunesMatchStartingAt",
-          "url": "https://github.com/dlclark/regexp2/pull/171",
-          "state": "merged",
-          "updated": "2026-12-26"
+          "number": 2388,
+          "title": "theme: escape strings in -dump-theme output so the dump parses back",
+          "url": "https://github.com/davatorium/rofi/pull/2388",
+          "state": "open",
+          "updated": "2026-12-27"
         }
       ],
       "total": 3
@@ -2104,35 +2191,6 @@
       "total": 3
     },
     {
-      "repo": "urfave/cli",
-      "merged": 1,
-      "open": 2,
-      "prs": [
-        {
-          "number": 2684,
-          "title": "Remove the extra space in the root help usage line without visible flags",
-          "url": "https://github.com/urfave/cli/pull/2684",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 2683,
-          "title": "Do not modify the customFuncs map in DefaultPrintHelpCustom",
-          "url": "https://github.com/urfave/cli/pull/2683",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 2615,
-          "title": "fix: format time.Time map source values as RFC3339",
-          "url": "https://github.com/urfave/cli/pull/2615",
-          "state": "merged",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "1Password/typeshare",
       "merged": 0,
       "open": 3,
@@ -2215,6 +2273,35 @@
           "url": "https://github.com/air-verse/air/pull/986",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "airbytehq/airbyte",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 94648,
+          "title": "fix(source-file): detect zip URLs that carry a query string",
+          "url": "https://github.com/airbytehq/airbyte/pull/94648",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 94647,
+          "title": "fix(source-file): strip only the leading scheme from a URL",
+          "url": "https://github.com/airbytehq/airbyte/pull/94647",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 94646,
+          "title": "fix(source-file): keep the Dropbox rlkey when forcing a download link",
+          "url": "https://github.com/airbytehq/airbyte/pull/94646",
+          "state": "open",
+          "updated": "2026-12-27"
         }
       ],
       "total": 3
@@ -2452,64 +2539,6 @@
       "total": 3
     },
     {
-      "repo": "DapperLib/Dapper",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 2319,
-          "title": "Match literal names in DynamicParameters ignoring case",
-          "url": "https://github.com/DapperLib/Dapper/pull/2319",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 2318,
-          "title": "Only count bound pseudo-positional tokens as used",
-          "url": "https://github.com/DapperLib/Dapper/pull/2318",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 2317,
-          "title": "Treat a bare begin as text, not a stored procedure",
-          "url": "https://github.com/DapperLib/Dapper/pull/2317",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "davatorium/rofi",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 2388,
-          "title": "theme: escape strings in -dump-theme output so the dump parses back",
-          "url": "https://github.com/davatorium/rofi/pull/2388",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 2387,
-          "title": "theme: dump doubles with printf_double so -dump-theme keeps their value",
-          "url": "https://github.com/davatorium/rofi/pull/2387",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 2386,
-          "title": "theme: return grey for hwb colors with whiteness and blackness summing to 100% or more",
-          "url": "https://github.com/davatorium/rofi/pull/2386",
-          "state": "open",
-          "updated": "2026-12-27"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "EasyEngine/easyengine",
       "merged": 0,
       "open": 3,
@@ -2737,35 +2766,6 @@
           "url": "https://github.com/getmoto/moto/pull/10757",
           "state": "open",
           "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "gollum/gollum",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 2183,
-          "title": "Stop unescaping form parameters twice",
-          "url": "https://github.com/gollum/gollum/pull/2183",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 2182,
-          "title": "Fix comparing against the initial commit",
-          "url": "https://github.com/gollum/gollum/pull/2182",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 2181,
-          "title": "Encode characters above U+FFFF as four UTF-8 bytes",
-          "url": "https://github.com/gollum/gollum/pull/2181",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 3
@@ -3467,6 +3467,35 @@
       "total": 3
     },
     {
+      "repo": "windtf/wireproxy",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 240,
+          "title": "fix(http): match the Proxy-Authorization scheme case-insensitively",
+          "url": "https://github.com/windtf/wireproxy/pull/240",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 239,
+          "title": "fix(http): add the default port to bracketed IPv6 hosts",
+          "url": "https://github.com/windtf/wireproxy/pull/239",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 238,
+          "title": "fix(config): report missing required keys",
+          "url": "https://github.com/windtf/wireproxy/pull/238",
+          "state": "open",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "wintercms/winter",
       "merged": 0,
       "open": 3,
@@ -3513,6 +3542,50 @@
           "url": "https://github.com/allinurl/goaccess/pull/3018",
           "state": "merged",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "APIJSON/APIJSON",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 902,
+          "title": "fix: read a not-equal length rule like !=5 in verifyLength",
+          "url": "https://github.com/APIJSON/APIJSON/pull/902",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 901,
+          "title": "fix: StringUtil.split treats the separator as a literal",
+          "url": "https://github.com/APIJSON/APIJSON/pull/901",
+          "state": "merged",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "bludit/bludit",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1891,
+          "title": "Do not warn on a plain number in Text::toBytes",
+          "url": "https://github.com/bludit/bludit/pull/1891",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 1890,
+          "title": "Show the right hour for negative half-hour time zones in Date::timezoneList",
+          "url": "https://github.com/bludit/bludit/pull/1890",
+          "state": "merged",
+          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -3760,6 +3833,28 @@
       "total": 2
     },
     {
+      "repo": "expert-lsp/expert",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1113,
+          "title": "fix(forge): support the second unit in time formatting",
+          "url": "https://github.com/expert-lsp/expert/pull/1113",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 1112,
+          "title": "fix(forge): remove the length check from `parent_path?`",
+          "url": "https://github.com/expert-lsp/expert/pull/1112",
+          "state": "merged",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "fyne-io/fyne",
       "merged": 2,
       "open": 0,
@@ -3997,6 +4092,28 @@
           "url": "https://github.com/php/frankenphp/pull/2956",
           "state": "merged",
           "updated": "2026-12-24"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "poweradmin/poweradmin",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2052,
+          "title": "fix(dns): require an even number of salt digits and at most 255 octets in NSEC3 records",
+          "url": "https://github.com/poweradmin/poweradmin/pull/2052",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2051,
+          "title": "fix(dns): reject LOC coordinates past the poles and the antimeridian",
+          "url": "https://github.com/poweradmin/poweradmin/pull/2051",
+          "state": "merged",
+          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4332,6 +4449,28 @@
       "total": 2
     },
     {
+      "repo": "commerceguys/addressing",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 262,
+          "title": "Fall back to the country code in PostalLabelFormatter",
+          "url": "https://github.com/commerceguys/addressing/pull/262",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 263,
+          "title": "Canonicalize the fallback locale in Locale::resolve",
+          "url": "https://github.com/commerceguys/addressing/pull/263",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "cython/cython",
       "merged": 1,
       "open": 1,
@@ -4393,6 +4532,28 @@
           "url": "https://github.com/F1bonacc1/process-compose/pull/611",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "gollum/gollum",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2182,
+          "title": "Fix comparing against the initial commit",
+          "url": "https://github.com/gollum/gollum/pull/2182",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 2181,
+          "title": "Encode characters above U+FFFF as four UTF-8 bytes",
+          "url": "https://github.com/gollum/gollum/pull/2181",
+          "state": "open",
+          "updated": "2026-12-24"
         }
       ],
       "total": 2
@@ -4552,6 +4713,28 @@
       "total": 2
     },
     {
+      "repo": "amzxyz/rime-wanxiang",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1346,
+          "title": "fix(lua): load calculator expressions through load() when setfenv is missing",
+          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1346",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 1345,
+          "title": "fix(lua): atan2 returned an angle outside -pi..pi for points with x < 0 and y < 0",
+          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1345",
+          "state": "open",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "ankane/pghero",
       "merged": 0,
       "open": 2,
@@ -4574,21 +4757,21 @@
       "total": 2
     },
     {
-      "repo": "APIJSON/APIJSON",
+      "repo": "Anxcye/anx-reader",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 902,
-          "title": "fix: read a not-equal length rule like !=5 in verifyLength",
-          "url": "https://github.com/APIJSON/APIJSON/pull/902",
+          "number": 1065,
+          "title": "fix: default chapter split rule never matches chap headings",
+          "url": "https://github.com/Anxcye/anx-reader/pull/1065",
           "state": "open",
           "updated": "2026-12-27"
         },
         {
-          "number": 901,
-          "title": "fix: StringUtil.split treats the separator as a literal",
-          "url": "https://github.com/APIJSON/APIJSON/pull/901",
+          "number": 1064,
+          "title": "fix: week of year is one too low in years that start on a Thursday",
+          "url": "https://github.com/Anxcye/anx-reader/pull/1064",
           "state": "open",
           "updated": "2026-12-27"
         }
@@ -4613,28 +4796,6 @@
           "url": "https://github.com/avo-hq/avo/pull/5248",
           "state": "open",
           "updated": "2026-12-23"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "bludit/bludit",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1891,
-          "title": "Do not warn on a plain number in Text::toBytes",
-          "url": "https://github.com/bludit/bludit/pull/1891",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 1890,
-          "title": "Show the right hour for negative half-hour time zones in Date::timezoneList",
-          "url": "https://github.com/bludit/bludit/pull/1890",
-          "state": "open",
-          "updated": "2026-12-26"
         }
       ],
       "total": 2
@@ -4677,28 +4838,6 @@
           "number": 1199,
           "title": "fix(export): unescape every quote in PostgreSQL JSON function defaults",
           "url": "https://github.com/chartdb/chartdb/pull/1199",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "commerceguys/addressing",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 263,
-          "title": "Canonicalize the fallback locale in Locale::resolve",
-          "url": "https://github.com/commerceguys/addressing/pull/263",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 262,
-          "title": "Fall back to the country code in PostalLabelFormatter",
-          "url": "https://github.com/commerceguys/addressing/pull/262",
           "state": "open",
           "updated": "2026-12-26"
         }
@@ -4789,28 +4928,6 @@
           "url": "https://github.com/earwig/mwparserfromhell/pull/382",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "expert-lsp/expert",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1113,
-          "title": "fix(forge): support the second unit in time formatting",
-          "url": "https://github.com/expert-lsp/expert/pull/1113",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 1112,
-          "title": "fix(forge): normalize paths before the parent_path? length check",
-          "url": "https://github.com/expert-lsp/expert/pull/1112",
-          "state": "open",
-          "updated": "2026-12-26"
         }
       ],
       "total": 2
@@ -5251,28 +5368,6 @@
           "url": "https://github.com/patroni/patroni/pull/3896",
           "state": "open",
           "updated": "2026-12-26"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "poweradmin/poweradmin",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 2052,
-          "title": "fix(dns): require an even number of salt digits and at most 255 octets in NSEC3 records",
-          "url": "https://github.com/poweradmin/poweradmin/pull/2052",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 2051,
-          "title": "fix(dns): reject LOC coordinates past the poles and the antimeridian",
-          "url": "https://github.com/poweradmin/poweradmin/pull/2051",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 2
@@ -5811,6 +5906,21 @@
           "url": "https://github.com/cardmagic/classifier/pull/300",
           "state": "merged",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "chromebrew/chromebrew",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 21777,
+          "title": "Fix PackageUtils.incompatible_reason glibc bounds and message",
+          "url": "https://github.com/chromebrew/chromebrew/pull/21777",
+          "state": "merged",
+          "updated": "2026-12-27"
         }
       ],
       "total": 1
@@ -6386,6 +6496,21 @@
       "total": 1
     },
     {
+      "repo": "alibaba/DataX",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2573,
+          "title": "fix(common): StringColumn.asDate(format) returns null for a null column",
+          "url": "https://github.com/alibaba/DataX/pull/2573",
+          "state": "open",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "ankane/pretender",
       "merged": 0,
       "open": 1,
@@ -6500,7 +6625,7 @@
           "title": "Count minutes in the persisted run time when balancing jobs",
           "url": "https://github.com/briandunn/flatware/pull/134",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         }
       ],
       "total": 1
@@ -6536,21 +6661,6 @@
       "total": 1
     },
     {
-      "repo": "chromebrew/chromebrew",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 21777,
-          "title": "Fix PackageUtils.incompatible_reason glibc bounds and message",
-          "url": "https://github.com/chromebrew/chromebrew/pull/21777",
-          "state": "open",
-          "updated": "2026-12-27"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "dependabot/dependabot-core",
       "merged": 0,
       "open": 1,
@@ -6561,6 +6671,21 @@
           "url": "https://github.com/dependabot/dependabot-core/pull/17439",
           "state": "open",
           "updated": "2026-12-26"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "doctrine/collections",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 574,
+          "title": "Do not throw on nested field paths with a null parent",
+          "url": "https://github.com/doctrine/collections/pull/574",
+          "state": "open",
+          "updated": "2026-12-27"
         }
       ],
       "total": 1
