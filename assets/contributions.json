@@ -1,10 +1,10 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-27T17:42:11Z",
+  "generated": "2026-12-28T04:16:52Z",
   "excludes_own_repos": true,
-  "merged": 330,
-  "in_review": 367,
-  "repo_count": 308,
+  "merged": 339,
+  "in_review": 357,
+  "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
     {
@@ -1205,6 +1205,64 @@
       "total": 3
     },
     {
+      "repo": "cakephp/cakephp",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 20034,
+          "title": "Fix Text::truncate() when the length is shorter than the ellipsis",
+          "url": "https://github.com/cakephp/cakephp/pull/20034",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 20033,
+          "title": "Treat q=0.0 as not acceptable in HeaderUtility::parseAccept()",
+          "url": "https://github.com/cakephp/cakephp/pull/20033",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 20032,
+          "title": "Fix HeaderUtility::parseLinks() with = in a value and with valueless params",
+          "url": "https://github.com/cakephp/cakephp/pull/20032",
+          "state": "merged",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "codelibs/libdxfrw",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 58,
+          "title": "Decode 16-bit values in the binary DXF reader as signed",
+          "url": "https://github.com/codelibs/libdxfrw/pull/58",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 57,
+          "title": "Write each polyline vertex's own flags",
+          "url": "https://github.com/codelibs/libdxfrw/pull/57",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 56,
+          "title": "Write boolean group codes as one byte in binary DXF",
+          "url": "https://github.com/codelibs/libdxfrw/pull/56",
+          "state": "merged",
+          "updated": "2026-12-28"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "comet-ml/opik",
       "merged": 3,
       "open": 0,
@@ -2075,35 +2133,6 @@
       "total": 3
     },
     {
-      "repo": "cakephp/cakephp",
-      "merged": 1,
-      "open": 2,
-      "prs": [
-        {
-          "number": 20032,
-          "title": "Fix HeaderUtility::parseLinks() with = in a value and with valueless params",
-          "url": "https://github.com/cakephp/cakephp/pull/20032",
-          "state": "merged",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 20034,
-          "title": "Fix Text::truncate() when the length is shorter than the ellipsis",
-          "url": "https://github.com/cakephp/cakephp/pull/20034",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 20033,
-          "title": "Treat q=0.0 as not acceptable in HeaderUtility::parseAccept()",
-          "url": "https://github.com/cakephp/cakephp/pull/20033",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "confident-ai/deepeval",
       "merged": 1,
       "open": 2,
@@ -2447,35 +2476,6 @@
           "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "codelibs/libdxfrw",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 58,
-          "title": "Decode 16-bit values in the binary DXF reader as signed",
-          "url": "https://github.com/codelibs/libdxfrw/pull/58",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 57,
-          "title": "Write each polyline vertex's own flags",
-          "url": "https://github.com/codelibs/libdxfrw/pull/57",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 56,
-          "title": "Write boolean group codes as one byte in binary DXF",
-          "url": "https://github.com/codelibs/libdxfrw/pull/56",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 3
@@ -3356,23 +3356,23 @@
       "open": 3,
       "prs": [
         {
-          "number": 1512,
-          "title": ":bug: Carry rounded seconds in duration strings",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
           "number": 1511,
           "title": ":bug: Stop mutating escaped tool arguments",
           "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1511",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-27"
         },
         {
           "number": 1510,
           "title": ":bug: Keep code after a block comment holding //",
           "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1510",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 1512,
+          "title": ":bug: Carry rounded seconds in duration strings",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
           "state": "open",
           "updated": "2026-12-24"
         }
@@ -3542,6 +3542,28 @@
           "url": "https://github.com/allinurl/goaccess/pull/3018",
           "state": "merged",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "amzxyz/rime-wanxiang",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1346,
+          "title": "fix(lua): load calculator expressions through load() when setfenv is missing",
+          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1346",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 1345,
+          "title": "fix(lua): atan2 returned an angle outside -pi..pi for points with x < 0 and y < 0",
+          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1345",
+          "state": "merged",
+          "updated": "2026-12-28"
         }
       ],
       "total": 2
@@ -4559,6 +4581,28 @@
       "total": 2
     },
     {
+      "repo": "MagicMirrorOrg/MagicMirror",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 4427,
+          "title": "fix(calendar): do not shorten a title that only exceeds maxLength because of surrounding whitespace",
+          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4427",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 4428,
+          "title": "fix(weather): handle exponential notation in limitDecimals",
+          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4428",
+          "state": "open",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "rails/bootsnap",
       "merged": 1,
       "open": 1,
@@ -4625,6 +4669,28 @@
       "total": 2
     },
     {
+      "repo": "vimeo/psalm",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 18441,
+          "title": "Fix a crash on an unknown --report file extension",
+          "url": "https://github.com/vimeo/psalm/pull/18441",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 18442,
+          "title": "Fix a crash on a missing --plugin file",
+          "url": "https://github.com/vimeo/psalm/pull/18442",
+          "state": "open",
+          "updated": "2026-12-26"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "0no-co/gql.tada",
       "merged": 0,
       "open": 2,
@@ -4653,17 +4719,17 @@
       "prs": [
         {
           "number": 9187,
-          "title": "Accept html options on a row without a block",
+          "title": "Fix HTML options on `attributes_table` rows without a block",
           "url": "https://github.com/activeadmin/activeadmin/pull/9187",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         },
         {
           "number": 9186,
-          "title": "Keep column_names: false for every CSV build",
+          "title": "Fix CSV `column_names: false` only applying to the first export",
           "url": "https://github.com/activeadmin/activeadmin/pull/9186",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4678,14 +4744,14 @@
           "title": "Accept symbols in find_by_tag and find_by_class",
           "url": "https://github.com/activeadmin/arbre/pull/770",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         },
         {
           "number": 769,
           "title": "Make remove_class accept symbols and space-separated names",
           "url": "https://github.com/activeadmin/arbre/pull/769",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4708,28 +4774,6 @@
           "url": "https://github.com/aiogram/aiogram/pull/2220",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "amzxyz/rime-wanxiang",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1346,
-          "title": "fix(lua): load calculator expressions through load() when setfenv is missing",
-          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1346",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 1345,
-          "title": "fix(lua): atan2 returned an angle outside -pi..pi for points with x < 0 and y < 0",
-          "url": "https://github.com/amzxyz/rime-wanxiang/pull/1345",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -5219,28 +5263,6 @@
       "total": 2
     },
     {
-      "repo": "MagicMirrorOrg/MagicMirror",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 4428,
-          "title": "fix(weather): handle exponential notation in limitDecimals",
-          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4428",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 4427,
-          "title": "fix(calendar): do not shorten a title that only exceeds maxLength because of surrounding whitespace",
-          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4427",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "middleman/middleman",
       "merged": 0,
       "open": 2,
@@ -5698,28 +5720,6 @@
           "url": "https://github.com/valor-software/ng2-charts/pull/2054",
           "state": "open",
           "updated": "2026-12-26"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "vimeo/psalm",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 18442,
-          "title": "Fix a crash on a missing --plugin file",
-          "url": "https://github.com/vimeo/psalm/pull/18442",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 18441,
-          "title": "Fix a crash on an unknown --report file extension",
-          "url": "https://github.com/vimeo/psalm/pull/18441",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 2
@@ -6496,21 +6496,6 @@
       "total": 1
     },
     {
-      "repo": "alibaba/DataX",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 2573,
-          "title": "fix(common): StringColumn.asDate(format) returns null for a null column",
-          "url": "https://github.com/alibaba/DataX/pull/2573",
-          "state": "open",
-          "updated": "2026-12-27"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "ankane/pretender",
       "merged": 0,
       "open": 1,
@@ -7060,7 +7045,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-27"
+          "updated": "2026-12-28"
         }
       ],
       "total": 1
