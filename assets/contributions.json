@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-28T04:16:52Z",
+  "generated": "2026-12-28T21:54:01Z",
   "excludes_own_repos": true,
-  "merged": 339,
-  "in_review": 357,
+  "merged": 354,
+  "in_review": 340,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -774,7 +774,7 @@
           "title": "fix(logstore): create a column's declared indexes when a migration adds it",
           "url": "https://github.com/maximhq/bifrost/pull/7465",
           "state": "open",
-          "updated": "2026-12-21"
+          "updated": "2026-12-28"
         },
         {
           "number": 7466,
@@ -924,29 +924,29 @@
     },
     {
       "repo": "padrino/padrino-framework",
-      "merged": 1,
-      "open": 3,
+      "merged": 3,
+      "open": 1,
       "prs": [
-        {
-          "number": 2675,
-          "title": "Take mail_to options given with string keys",
-          "url": "https://github.com/padrino/padrino-framework/pull/2675",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
         {
           "number": 2674,
           "title": "Report 42 hours as 2 days in distance_of_time_in_words",
           "url": "https://github.com/padrino/padrino-framework/pull/2674",
-          "state": "open",
-          "updated": "2026-12-26"
+          "state": "merged",
+          "updated": "2026-12-28"
         },
         {
           "number": 2673,
           "title": "Keep the options given to simple_format and word_wrap as they are",
           "url": "https://github.com/padrino/padrino-framework/pull/2673",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 2675,
+          "title": "Take mail_to options given with string keys",
+          "url": "https://github.com/padrino/padrino-framework/pull/2675",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         },
         {
           "number": 2651,
@@ -1698,6 +1698,35 @@
       "total": 3
     },
     {
+      "repo": "pixelfed/pixelfed",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 8202,
+          "title": "Pick the byte unit after rounding in formatBytes",
+          "url": "https://github.com/pixelfed/pixelfed/pull/8202",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 8201,
+          "title": "Keep a closing parenthesis that belongs to a URL",
+          "url": "https://github.com/pixelfed/pixelfed/pull/8201",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 8200,
+          "title": "Fix list and quote formatting on an empty line",
+          "url": "https://github.com/pixelfed/pixelfed/pull/8200",
+          "state": "merged",
+          "updated": "2026-12-28"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "resque/redis-namespace",
       "merged": 3,
       "open": 0,
@@ -2017,6 +2046,35 @@
       "total": 3
     },
     {
+      "repo": "carrierwaveuploader/carrierwave",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 2835,
+          "title": "Reject an image at the excluded end of an exclusive width or height range",
+          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2835",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 2834,
+          "title": "Fix the failure messages of the permission matchers",
+          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2834",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 2833,
+          "title": "Accept endless and beginless ranges for size_range",
+          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
+          "state": "open",
+          "updated": "2026-12-24"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "davatorium/rofi",
       "merged": 2,
       "open": 1,
@@ -2215,6 +2273,35 @@
           "url": "https://github.com/glebm/i18n-tasks/pull/902",
           "state": "open",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "ThrowTheSwitch/Ceedling",
+      "merged": 1,
+      "open": 2,
+      "prs": [
+        {
+          "number": 1512,
+          "title": ":bug: Carry rounded seconds in duration strings",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 1511,
+          "title": ":bug: Stop mutating escaped tool arguments",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1511",
+          "state": "open",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 1510,
+          "title": ":bug: Keep code after a block comment holding //",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1510",
+          "state": "open",
+          "updated": "2026-12-27"
         }
       ],
       "total": 3
@@ -2447,35 +2534,6 @@
           "url": "https://github.com/brentp/cyvcf2/pull/362",
           "state": "open",
           "updated": "2026-12-23"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "carrierwaveuploader/carrierwave",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 2835,
-          "title": "Reject an image at the excluded end of an exclusive width or height range",
-          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2835",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 2834,
-          "title": "Fix the failure messages of the permission matchers",
-          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2834",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 2833,
-          "title": "Accept endless and beginless ranges for size_range",
-          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 3
@@ -2974,35 +3032,6 @@
       "total": 3
     },
     {
-      "repo": "pixelfed/pixelfed",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 8202,
-          "title": "Pick the byte unit after rounding in formatBytes",
-          "url": "https://github.com/pixelfed/pixelfed/pull/8202",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 8201,
-          "title": "Keep a closing parenthesis that belongs to a URL",
-          "url": "https://github.com/pixelfed/pixelfed/pull/8201",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 8200,
-          "title": "Fix list and quote formatting on an empty line",
-          "url": "https://github.com/pixelfed/pixelfed/pull/8200",
-          "state": "open",
-          "updated": "2026-12-24"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "PlakarKorp/plakar",
       "merged": 0,
       "open": 3,
@@ -3215,21 +3244,21 @@
           "title": "fix(smtp): make parameter hash codes match case-insensitive equality",
           "url": "https://github.com/smtp4dev/smtp4dev/pull/2197",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-28"
         },
         {
           "number": 2196,
           "title": "fix(smtp): keep the connection open when a command has repeated spaces",
           "url": "https://github.com/smtp4dev/smtp4dev/pull/2196",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-28"
         },
         {
           "number": 2195,
           "title": "fix(smtp): reject invalid or oversized SIZE parameter on MAIL FROM",
           "url": "https://github.com/smtp4dev/smtp4dev/pull/2195",
           "state": "open",
-          "updated": "2026-12-24"
+          "updated": "2026-12-28"
         }
       ],
       "total": 3
@@ -3346,35 +3375,6 @@
           "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6794",
           "state": "open",
           "updated": "2026-12-25"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "ThrowTheSwitch/Ceedling",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 1511,
-          "title": ":bug: Stop mutating escaped tool arguments",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1511",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 1510,
-          "title": ":bug: Keep code after a block comment holding //",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1510",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 1512,
-          "title": ":bug: Carry rounded seconds in duration strings",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 3
@@ -3525,6 +3525,28 @@
       "total": 3
     },
     {
+      "repo": "activeadmin/activeadmin",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 9187,
+          "title": "Fix HTML options on `attributes_table` rows without a block",
+          "url": "https://github.com/activeadmin/activeadmin/pull/9187",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 9186,
+          "title": "Fix CSV `column_names: false` only applying to the first export",
+          "url": "https://github.com/activeadmin/activeadmin/pull/9186",
+          "state": "merged",
+          "updated": "2026-12-28"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "allinurl/goaccess",
       "merged": 2,
       "open": 0,
@@ -3562,6 +3584,28 @@
           "number": 1345,
           "title": "fix(lua): atan2 returned an angle outside -pi..pi for points with x < 0 and y < 0",
           "url": "https://github.com/amzxyz/rime-wanxiang/pull/1345",
+          "state": "merged",
+          "updated": "2026-12-28"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "Anxcye/anx-reader",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1065,
+          "title": "fix: default chapter split rule never matches chap headings",
+          "url": "https://github.com/Anxcye/anx-reader/pull/1065",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 1064,
+          "title": "fix: week of year is one too low in years that start on a Thursday",
+          "url": "https://github.com/Anxcye/anx-reader/pull/1064",
           "state": "merged",
           "updated": "2026-12-28"
         }
@@ -3696,6 +3740,28 @@
           "url": "https://github.com/dagucloud/dagu/pull/5652",
           "state": "merged",
           "updated": "2026-12-25"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "dexidp/dex",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 5271,
+          "title": "fix(atlassiancrowd): escape the username in user and group lookups",
+          "url": "https://github.com/dexidp/dex/pull/5271",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 5272,
+          "title": "fix(authflow): let the device flow finish when PKCE is enforced",
+          "url": "https://github.com/dexidp/dex/pull/5272",
+          "state": "merged",
+          "updated": "2026-12-21"
         }
       ],
       "total": 2
@@ -4405,6 +4471,28 @@
       "total": 2
     },
     {
+      "repo": "thorsten/phpMyFAQ",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 5105,
+          "title": "fix(utils): do not escape the entities of a sanitized comment twice",
+          "url": "https://github.com/thorsten/phpMyFAQ/pull/5105",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 5104,
+          "title": "fix(pagination): keep the query string when page is the first parameter",
+          "url": "https://github.com/thorsten/phpMyFAQ/pull/5104",
+          "state": "merged",
+          "updated": "2026-12-28"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "uber-go/nilaway",
       "merged": 2,
       "open": 0,
@@ -4515,28 +4603,6 @@
       "total": 2
     },
     {
-      "repo": "dexidp/dex",
-      "merged": 1,
-      "open": 1,
-      "prs": [
-        {
-          "number": 5272,
-          "title": "fix(authflow): let the device flow finish when PKCE is enforced",
-          "url": "https://github.com/dexidp/dex/pull/5272",
-          "state": "merged",
-          "updated": "2026-12-21"
-        },
-        {
-          "number": 5271,
-          "title": "fix(atlassiancrowd): escape the username in user and group lookups",
-          "url": "https://github.com/dexidp/dex/pull/5271",
-          "state": "open",
-          "updated": "2026-12-11"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "F1bonacc1/process-compose",
       "merged": 1,
       "open": 1,
@@ -4576,28 +4642,6 @@
           "url": "https://github.com/gollum/gollum/pull/2181",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "MagicMirrorOrg/MagicMirror",
-      "merged": 1,
-      "open": 1,
-      "prs": [
-        {
-          "number": 4427,
-          "title": "fix(calendar): do not shorten a title that only exceeds maxLength because of surrounding whitespace",
-          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4427",
-          "state": "merged",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 4428,
-          "title": "fix(weather): handle exponential notation in limitDecimals",
-          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4428",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4713,28 +4757,6 @@
       "total": 2
     },
     {
-      "repo": "activeadmin/activeadmin",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 9187,
-          "title": "Fix HTML options on `attributes_table` rows without a block",
-          "url": "https://github.com/activeadmin/activeadmin/pull/9187",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 9186,
-          "title": "Fix CSV `column_names: false` only applying to the first export",
-          "url": "https://github.com/activeadmin/activeadmin/pull/9186",
-          "state": "open",
-          "updated": "2026-12-27"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "activeadmin/arbre",
       "merged": 0,
       "open": 2,
@@ -4796,28 +4818,6 @@
           "url": "https://github.com/ankane/pghero/pull/551",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "Anxcye/anx-reader",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1065,
-          "title": "fix: default chapter split rule never matches chap headings",
-          "url": "https://github.com/Anxcye/anx-reader/pull/1065",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 1064,
-          "title": "fix: week of year is one too low in years that start on a Thursday",
-          "url": "https://github.com/Anxcye/anx-reader/pull/1064",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4920,14 +4920,14 @@
           "title": "Strip only a trailing .git from the Screwdriver repo name",
           "url": "https://github.com/danger/danger/pull/1603",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-28"
         },
         {
           "number": 1602,
           "title": "Keep dots in the repo name when reading a Bitbucket Server or Jenkins URL",
           "url": "https://github.com/danger/danger/pull/1602",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-28"
         }
       ],
       "total": 2
@@ -5052,14 +5052,14 @@
           "title": "Remove old heap profiles with readdir instead of glob",
           "url": "https://github.com/gperftools/gperftools/pull/1661",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         },
         {
           "number": 1660,
           "title": "Do not stop reading /proc/self/maps at a line longer than 1024 bytes",
           "url": "https://github.com/gperftools/gperftools/pull/1660",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         }
       ],
       "total": 2
@@ -5250,14 +5250,14 @@
           "title": "fix: return false stored under an atom key in Utils.Map.get",
           "url": "https://github.com/Logflare/logflare/pull/4587",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         },
         {
           "number": 4586,
           "title": "fix: format a negative timezone offset with minutes correctly",
           "url": "https://github.com/Logflare/logflare/pull/4586",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         }
       ],
       "total": 2
@@ -5368,28 +5368,6 @@
           "url": "https://github.com/open-source-parsers/jsoncpp/pull/1766",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "patroni/patroni",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 3897,
-          "title": "Accept an uppercase 0X hex prefix in parse_int",
-          "url": "https://github.com/patroni/patroni/pull/3897",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 3896,
-          "title": "Handle IPv6 hosts and invalid ports in patronictl --dcs-url",
-          "url": "https://github.com/patroni/patroni/pull/3896",
-          "state": "open",
-          "updated": "2026-12-26"
         }
       ],
       "total": 2
@@ -5610,28 +5588,6 @@
           "url": "https://github.com/socketry/nio4r/pull/348",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "thorsten/phpMyFAQ",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 5105,
-          "title": "fix(utils): do not escape the entities of a sanitized comment twice",
-          "url": "https://github.com/thorsten/phpMyFAQ/pull/5105",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 5104,
-          "title": "fix(pagination): keep the query string when page is the first parameter",
-          "url": "https://github.com/thorsten/phpMyFAQ/pull/5104",
-          "state": "open",
-          "updated": "2026-12-25"
         }
       ],
       "total": 2
@@ -6181,6 +6137,21 @@
       "total": 1
     },
     {
+      "repo": "MagicMirrorOrg/MagicMirror",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 4427,
+          "title": "fix(calendar): do not shorten a title that only exceeds maxLength because of surrounding whitespace",
+          "url": "https://github.com/MagicMirrorOrg/MagicMirror/pull/4427",
+          "state": "merged",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "msgpack/msgpack-ruby",
       "merged": 1,
       "open": 0,
@@ -6715,7 +6686,7 @@
           "title": "Fix: age difference between Jewish dates in a year without Adar I",
           "url": "https://github.com/fisharebest/webtrees/pull/5613",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-28"
         }
       ],
       "total": 1
@@ -7046,6 +7017,21 @@
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
           "updated": "2026-12-28"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "patroni/patroni",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 3897,
+          "title": "Accept an uppercase 0X hex prefix in parse_int",
+          "url": "https://github.com/patroni/patroni/pull/3897",
+          "state": "open",
+          "updated": "2026-12-26"
         }
       ],
       "total": 1
