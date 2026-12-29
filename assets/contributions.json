@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-29T05:35:36Z",
+  "generated": "2026-12-29T19:31:02Z",
   "excludes_own_repos": true,
-  "merged": 354,
-  "in_review": 340,
+  "merged": 362,
+  "in_review": 332,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -450,6 +450,34 @@
       "open": 10,
       "prs": [
         {
+          "number": 1047,
+          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
+          "state": "open",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1046,
+          "title": "fix(instrumentation-cohere): pass streamed response chunks through to the caller",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1046",
+          "state": "open",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1045,
+          "title": "fix(instrumentation-bedrock): pass streamed response chunks through to the caller",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1045",
+          "state": "open",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1043,
+          "title": "fix(instrumentation-together): end the span with error status when a request fails",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1043",
+          "state": "open",
+          "updated": "2026-12-29"
+        },
+        {
           "number": 1048,
           "title": "fix(instrumentation-llamaindex): end the span when a streaming call fails or is abandoned",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1048",
@@ -471,37 +499,9 @@
           "updated": "2026-11-25"
         },
         {
-          "number": 1047,
-          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 1046,
-          "title": "fix(instrumentation-cohere): pass streamed response chunks through to the caller",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1046",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 1045,
-          "title": "fix(instrumentation-bedrock): pass streamed response chunks through to the caller",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1045",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
           "number": 1044,
           "title": "fix(instrumentation-anthropic): record finish reasons for streamed messages",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1044",
-          "state": "open",
-          "updated": "2026-11-25"
-        },
-        {
-          "number": 1043,
-          "title": "fix(instrumentation-together): end the span with error status when a request fails",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1043",
           "state": "open",
           "updated": "2026-11-25"
         },
@@ -1123,6 +1123,13 @@
       "open": 0,
       "prs": [
         {
+          "number": 1323,
+          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
           "number": 1328,
           "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
           "url": "https://github.com/AlexsJones/llmfit/pull/1328",
@@ -1135,13 +1142,6 @@
           "url": "https://github.com/AlexsJones/llmfit/pull/1322",
           "state": "merged",
           "updated": "2026-12-25"
-        },
-        {
-          "number": 1323,
-          "title": "fix(benchmarks): match hardware presets on whole tokens, not substrings",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1323",
-          "state": "merged",
-          "updated": "2026-12-18"
         }
       ],
       "total": 3
@@ -1722,6 +1722,35 @@
           "url": "https://github.com/pixelfed/pixelfed/pull/8200",
           "state": "merged",
           "updated": "2026-12-28"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "PlakarKorp/plakar",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 2764,
+          "title": "utils: report empty passphrase_cmd output",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2764",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 2763,
+          "title": "utils: stop wrapping a nil error in ValidateEmail",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2763",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 2762,
+          "title": "policy: report an unknown key in unset",
+          "url": "https://github.com/PlakarKorp/plakar/pull/2762",
+          "state": "merged",
+          "updated": "2026-12-29"
         }
       ],
       "total": 3
@@ -2631,18 +2660,18 @@
       "open": 3,
       "prs": [
         {
-          "number": 1732,
-          "title": "Normalise the sign of etl::ratio",
-          "url": "https://github.com/ETLCPP/etl/pull/1732",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
           "number": 1733,
           "title": "Fix etl::to_sentence_case overflowing on an empty string",
           "url": "https://github.com/ETLCPP/etl/pull/1733",
           "state": "open",
-          "updated": "2026-12-25"
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1732,
+          "title": "Normalise the sign of etl::ratio",
+          "url": "https://github.com/ETLCPP/etl/pull/1732",
+          "state": "open",
+          "updated": "2026-12-29"
         },
         {
           "number": 1731,
@@ -2925,21 +2954,21 @@
           "title": "Strip the memory token slots from the mask before attention pooling",
           "url": "https://github.com/lucidrains/x-transformers/pull/449",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-29"
         },
         {
           "number": 448,
           "title": "Let ScaledSinusoidalEmbedding take batched positions",
           "url": "https://github.com/lucidrains/x-transformers/pull/448",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-29"
         },
         {
           "number": 447,
           "title": "Pass attn_kwargs to the cross attender in AttentionPool",
           "url": "https://github.com/lucidrains/x-transformers/pull/447",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2026-12-29"
         }
       ],
       "total": 3
@@ -3025,35 +3054,6 @@
           "number": 3317,
           "title": "fix(attribute): keep colons in string attribute values",
           "url": "https://github.com/Permify/permify/pull/3317",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "PlakarKorp/plakar",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 2763,
-          "title": "utils: stop wrapping a nil error in ValidateEmail",
-          "url": "https://github.com/PlakarKorp/plakar/pull/2763",
-          "state": "open",
-          "updated": "2026-12-29"
-        },
-        {
-          "number": 2764,
-          "title": "utils: report empty passphrase_cmd output",
-          "url": "https://github.com/PlakarKorp/plakar/pull/2764",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 2762,
-          "title": "policy: report an unknown key in unset",
-          "url": "https://github.com/PlakarKorp/plakar/pull/2762",
           "state": "open",
           "updated": "2026-12-22"
         }
@@ -3723,6 +3723,28 @@
       "total": 2
     },
     {
+      "repo": "cycle/orm",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 656,
+          "title": "fix(typecast): cast negative numeric strings to int-backed enums",
+          "url": "https://github.com/cycle/orm/pull/656",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 655,
+          "title": "fix(select): treat identifiers starting with \"(\" as expressions in QueryBuilder",
+          "url": "https://github.com/cycle/orm/pull/655",
+          "state": "merged",
+          "updated": "2026-12-29"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "dagucloud/dagu",
       "merged": 2,
       "open": 0,
@@ -4070,6 +4092,28 @@
           "url": "https://github.com/knowsuchagency/mcp2cli/pull/185",
           "state": "merged",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "Logflare/logflare",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 4587,
+          "title": "fix: return false stored under an atom key in Utils.Map.get",
+          "url": "https://github.com/Logflare/logflare/pull/4587",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 4586,
+          "title": "fix: format a negative timezone offset with minutes correctly",
+          "url": "https://github.com/Logflare/logflare/pull/4586",
+          "state": "merged",
+          "updated": "2026-12-29"
         }
       ],
       "total": 2
@@ -4889,28 +4933,6 @@
       "total": 2
     },
     {
-      "repo": "cycle/orm",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 656,
-          "title": "fix(typecast): cast negative numeric strings to int-backed enums",
-          "url": "https://github.com/cycle/orm/pull/656",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 655,
-          "title": "fix(select): treat identifiers starting with \"(\" as expressions in QueryBuilder",
-          "url": "https://github.com/cycle/orm/pull/655",
-          "state": "open",
-          "updated": "2026-12-25"
-        }
-      ],
-      "total": 2
-    },
-    {
       "repo": "danger/danger",
       "merged": 0,
       "open": 2,
@@ -5236,28 +5258,6 @@
           "url": "https://github.com/lark-parser/lark/pull/1780",
           "state": "open",
           "updated": "2026-12-26"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "Logflare/logflare",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 4587,
-          "title": "fix: return false stored under an atom key in Utils.Map.get",
-          "url": "https://github.com/Logflare/logflare/pull/4587",
-          "state": "open",
-          "updated": "2026-12-28"
-        },
-        {
-          "number": 4586,
-          "title": "fix: format a negative timezone offset with minutes correctly",
-          "url": "https://github.com/Logflare/logflare/pull/4586",
-          "state": "open",
-          "updated": "2026-12-28"
         }
       ],
       "total": 2
@@ -5802,6 +5802,21 @@
           "url": "https://github.com/Avenx-JS/avenx-js/pull/2402",
           "state": "merged",
           "updated": "2026-12-14"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "boa-dev/boa",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 5804,
+          "title": "fix(typed_array): skip undefined elements in toLocaleString after the buffer is detached",
+          "url": "https://github.com/boa-dev/boa/pull/5804",
+          "state": "merged",
+          "updated": "2026-12-29"
         }
       ],
       "total": 1
@@ -6542,21 +6557,6 @@
       "total": 1
     },
     {
-      "repo": "boa-dev/boa",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 5804,
-          "title": "fix(typed_array): skip undefined elements in toLocaleString after the buffer is detached",
-          "url": "https://github.com/boa-dev/boa/pull/5804",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "bramp/ffmpeg-cli-wrapper",
       "merged": 0,
       "open": 1,
@@ -6686,7 +6686,7 @@
           "title": "Fix: age difference between Jewish dates in a year without Adar I",
           "url": "https://github.com/fisharebest/webtrees/pull/5613",
           "state": "open",
-          "updated": "2026-12-28"
+          "updated": "2026-12-29"
         }
       ],
       "total": 1
