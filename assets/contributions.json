@@ -1,6 +1,6 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-28T21:54:01Z",
+  "generated": "2026-12-29T05:35:36Z",
   "excludes_own_repos": true,
   "merged": 354,
   "in_review": 340,
@@ -1123,6 +1123,13 @@
       "open": 0,
       "prs": [
         {
+          "number": 1328,
+          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
+          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
           "number": 1322,
           "title": "fix(claim): reject NaN and infinite --min-tps",
           "url": "https://github.com/AlexsJones/llmfit/pull/1322",
@@ -1135,13 +1142,6 @@
           "url": "https://github.com/AlexsJones/llmfit/pull/1323",
           "state": "merged",
           "updated": "2026-12-18"
-        },
-        {
-          "number": 1328,
-          "title": "fix(models): size AutoRound-6bit and NVFP4 quants and score uncovered catalog labels",
-          "url": "https://github.com/AlexsJones/llmfit/pull/1328",
-          "state": "merged",
-          "updated": "2026-12-15"
         }
       ],
       "total": 3
@@ -3041,7 +3041,7 @@
           "title": "utils: stop wrapping a nil error in ValidateEmail",
           "url": "https://github.com/PlakarKorp/plakar/pull/2763",
           "state": "open",
-          "updated": "2026-12-23"
+          "updated": "2026-12-29"
         },
         {
           "number": 2764,
@@ -7016,7 +7016,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-28"
+          "updated": "2026-12-29"
         }
       ],
       "total": 1
