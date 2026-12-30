@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-30T04:35:07Z",
+  "generated": "2026-12-30T18:57:00Z",
   "excludes_own_repos": true,
-  "merged": 363,
-  "in_review": 331,
+  "merged": 364,
+  "in_review": 330,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -2249,6 +2249,35 @@
       "total": 3
     },
     {
+      "repo": "air-verse/air",
+      "merged": 1,
+      "open": 2,
+      "prs": [
+        {
+          "number": 986,
+          "title": "fix: stop watch goroutines when the watcher channels close",
+          "url": "https://github.com/air-verse/air/pull/986",
+          "state": "merged",
+          "updated": "2026-12-30"
+        },
+        {
+          "number": 988,
+          "title": "fix: follow symlinked directories at startup when follow_symlink is set",
+          "url": "https://github.com/air-verse/air/pull/988",
+          "state": "open",
+          "updated": "2026-12-30"
+        },
+        {
+          "number": 987,
+          "title": "fix: keep zero and false values set in the config file",
+          "url": "https://github.com/air-verse/air/pull/987",
+          "state": "open",
+          "updated": "2026-12-30"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "confident-ai/deepeval",
       "merged": 1,
       "open": 2,
@@ -2389,35 +2418,6 @@
           "url": "https://github.com/aannoo/hcom/pull/225",
           "state": "open",
           "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "air-verse/air",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 988,
-          "title": "fix: follow symlinked directories at startup when follow_symlink is set",
-          "url": "https://github.com/air-verse/air/pull/988",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 987,
-          "title": "fix: keep zero and false values set in the config file",
-          "url": "https://github.com/air-verse/air/pull/987",
-          "state": "open",
-          "updated": "2026-12-22"
-        },
-        {
-          "number": 986,
-          "title": "fix: stop watch goroutines when the watcher channels close",
-          "url": "https://github.com/air-verse/air/pull/986",
-          "state": "open",
-          "updated": "2026-12-22"
         }
       ],
       "total": 3
@@ -3356,6 +3356,13 @@
       "open": 3,
       "prs": [
         {
+          "number": 6794,
+          "title": "fix(core): evaluate int64 variations when an int is expected",
+          "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6794",
+          "state": "open",
+          "updated": "2026-12-30"
+        },
+        {
           "number": 6796,
           "title": "fix(core): copy the builder attributes in EvaluationContextBuilder.Build",
           "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6796",
@@ -3366,13 +3373,6 @@
           "number": 6795,
           "title": "fix(core): accept int64 variations next to float variations",
           "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6795",
-          "state": "open",
-          "updated": "2026-12-25"
-        },
-        {
-          "number": 6794,
-          "title": "fix(core): evaluate int64 variations when an int is expected",
-          "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6794",
           "state": "open",
           "updated": "2026-12-25"
         }
@@ -6731,7 +6731,7 @@
           "title": "fix(hmsl): accept a decrypt mapping file without names",
           "url": "https://github.com/GitGuardian/ggshield/pull/1831",
           "state": "open",
-          "updated": "2026-12-21"
+          "updated": "2026-12-30"
         }
       ],
       "total": 1
