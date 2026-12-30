@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-29T19:31:02Z",
+  "generated": "2026-12-30T04:35:07Z",
   "excludes_own_repos": true,
-  "merged": 362,
-  "in_review": 332,
+  "merged": 363,
+  "in_review": 331,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -2162,6 +2162,35 @@
       "total": 3
     },
     {
+      "repo": "ThrowTheSwitch/Ceedling",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 1510,
+          "title": ":bug: Keep code after a block comment holding //",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1510",
+          "state": "merged",
+          "updated": "2026-12-29"
+        },
+        {
+          "number": 1512,
+          "title": ":bug: Carry rounded seconds in duration strings",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
+          "state": "merged",
+          "updated": "2026-12-28"
+        },
+        {
+          "number": 1511,
+          "title": ":bug: Stop mutating escaped tool arguments",
+          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1511",
+          "state": "open",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "vega/ts-json-schema-generator",
       "merged": 2,
       "open": 1,
@@ -2302,35 +2331,6 @@
           "url": "https://github.com/glebm/i18n-tasks/pull/902",
           "state": "open",
           "updated": "2026-12-25"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "ThrowTheSwitch/Ceedling",
-      "merged": 1,
-      "open": 2,
-      "prs": [
-        {
-          "number": 1512,
-          "title": ":bug: Carry rounded seconds in duration strings",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1512",
-          "state": "merged",
-          "updated": "2026-12-28"
-        },
-        {
-          "number": 1511,
-          "title": ":bug: Stop mutating escaped tool arguments",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1511",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 1510,
-          "title": ":bug: Keep code after a block comment holding //",
-          "url": "https://github.com/ThrowTheSwitch/Ceedling/pull/1510",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 3
@@ -7016,7 +7016,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-29"
+          "updated": "2026-12-30"
         }
       ],
       "total": 1
