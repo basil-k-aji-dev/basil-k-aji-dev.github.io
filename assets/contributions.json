@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-30T18:57:00Z",
+  "generated": "2026-12-31T04:42:13Z",
   "excludes_own_repos": true,
-  "merged": 364,
-  "in_review": 330,
+  "merged": 365,
+  "in_review": 329,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -450,23 +450,23 @@
       "open": 10,
       "prs": [
         {
-          "number": 1047,
-          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
-          "state": "open",
-          "updated": "2026-12-29"
-        },
-        {
           "number": 1046,
           "title": "fix(instrumentation-cohere): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1046",
           "state": "open",
-          "updated": "2026-12-29"
+          "updated": "2026-12-31"
         },
         {
           "number": 1045,
           "title": "fix(instrumentation-bedrock): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1045",
+          "state": "open",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 1047,
+          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
           "state": "open",
           "updated": "2026-12-29"
         },
@@ -5762,6 +5762,21 @@
       "total": 1
     },
     {
+      "repo": "ahupp/python-magic",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 380,
+          "title": "Fix AttributeError in MagicDetect.__del__ after a failed load",
+          "url": "https://github.com/ahupp/python-magic/pull/380",
+          "state": "merged",
+          "updated": "2026-12-30"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "alexballas/go2tv",
       "merged": 1,
       "open": 0,
@@ -6452,21 +6467,6 @@
       "total": 1
     },
     {
-      "repo": "ahupp/python-magic",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 380,
-          "title": "Fix AttributeError in MagicDetect.__del__ after a failed load",
-          "url": "https://github.com/ahupp/python-magic/pull/380",
-          "state": "open",
-          "updated": "2026-12-22"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "alecthomas/participle",
       "merged": 0,
       "open": 1,
@@ -6536,7 +6536,7 @@
           "title": "Reject service names that contain a newline",
           "url": "https://github.com/basecamp/kamal/pull/2026",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2026-12-30"
         }
       ],
       "total": 1
@@ -6686,7 +6686,7 @@
           "title": "Fix: age difference between Jewish dates in a year without Adar I",
           "url": "https://github.com/fisharebest/webtrees/pull/5613",
           "state": "open",
-          "updated": "2026-12-29"
+          "updated": "2026-12-30"
         }
       ],
       "total": 1
@@ -6701,7 +6701,7 @@
           "title": "Make --quiet apply to --combine and --align_combine",
           "url": "https://github.com/gaogaotiantian/viztracer/pull/777",
           "state": "open",
-          "updated": "2026-12-21"
+          "updated": "2026-12-30"
         }
       ],
       "total": 1
@@ -7016,7 +7016,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-30"
+          "updated": "2026-12-31"
         }
       ],
       "total": 1
