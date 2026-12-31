@@ -1,9 +1,9 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-31T04:42:13Z",
+  "generated": "2026-12-31T19:23:35Z",
   "excludes_own_repos": true,
-  "merged": 365,
-  "in_review": 329,
+  "merged": 371,
+  "in_review": 323,
   "repo_count": 307,
   "all_prs_including_own": 784,
   "repos": [
@@ -1872,6 +1872,35 @@
       "total": 3
     },
     {
+      "repo": "Softmotions/ejdb",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 399,
+          "title": "Validate the new name in ejdb_rename_collection",
+          "url": "https://github.com/Softmotions/ejdb/pull/399",
+          "state": "merged",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 398,
+          "title": "Reject a non-array right side of the in operator",
+          "url": "https://github.com/Softmotions/ejdb/pull/398",
+          "state": "merged",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 397,
+          "title": "Read the JSON string placeholder of a primary key query from its node value",
+          "url": "https://github.com/Softmotions/ejdb/pull/397",
+          "state": "merged",
+          "updated": "2026-12-31"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "Spenhouet/confluence-markdown-exporter",
       "merged": 3,
       "open": 0,
@@ -2080,6 +2109,13 @@
       "open": 1,
       "prs": [
         {
+          "number": 2833,
+          "title": "Accept endless and beginless ranges for size_range",
+          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
+          "state": "open",
+          "updated": "2026-12-31"
+        },
+        {
           "number": 2835,
           "title": "Reject an image at the excluded end of an exclusive width or height range",
           "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2835",
@@ -2092,13 +2128,6 @@
           "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2834",
           "state": "merged",
           "updated": "2026-12-28"
-        },
-        {
-          "number": 2833,
-          "title": "Accept endless and beginless ranges for size_range",
-          "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 3
@@ -3264,35 +3293,6 @@
       "total": 3
     },
     {
-      "repo": "Softmotions/ejdb",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 399,
-          "title": "Validate the new name in ejdb_rename_collection",
-          "url": "https://github.com/Softmotions/ejdb/pull/399",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 398,
-          "title": "Reject a non-array right side of the in operator",
-          "url": "https://github.com/Softmotions/ejdb/pull/398",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 397,
-          "title": "Read the JSON string placeholder of a primary key query from its node value",
-          "url": "https://github.com/Softmotions/ejdb/pull/397",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "square/moshi",
       "merged": 0,
       "open": 3,
@@ -3630,6 +3630,28 @@
           "url": "https://github.com/APIJSON/APIJSON/pull/901",
           "state": "merged",
           "updated": "2026-12-27"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "avo-hq/avo",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 5249,
+          "title": "fix: TextFilter selected_value passes the applied filters",
+          "url": "https://github.com/avo-hq/avo/pull/5249",
+          "state": "merged",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 5248,
+          "title": "fix: discreet timestamps no longer crash when only one timestamp is set",
+          "url": "https://github.com/avo-hq/avo/pull/5248",
+          "state": "merged",
+          "updated": "2026-12-31"
         }
       ],
       "total": 2
@@ -4603,6 +4625,28 @@
       "total": 2
     },
     {
+      "repo": "cboxdoerfer/fsearch",
+      "merged": 1,
+      "open": 1,
+      "prs": [
+        {
+          "number": 768,
+          "title": "time_utils: handle seconds in relative date ranges",
+          "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
+          "state": "merged",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 769,
+          "title": "time_utils: reset the DST flag when computing the start of a date range",
+          "url": "https://github.com/cboxdoerfer/fsearch/pull/769",
+          "state": "open",
+          "updated": "2026-12-31"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "commerceguys/addressing",
       "merged": 1,
       "open": 1,
@@ -4862,50 +4906,6 @@
           "url": "https://github.com/ankane/pghero/pull/551",
           "state": "open",
           "updated": "2026-12-24"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "avo-hq/avo",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 5249,
-          "title": "fix: TextFilter selected_value passes the applied filters",
-          "url": "https://github.com/avo-hq/avo/pull/5249",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 5248,
-          "title": "fix: discreet timestamps no longer crash when only one timestamp is set",
-          "url": "https://github.com/avo-hq/avo/pull/5248",
-          "state": "open",
-          "updated": "2026-12-23"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "cboxdoerfer/fsearch",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 769,
-          "title": "time_utils: reset the DST flag when computing the start of a date range",
-          "url": "https://github.com/cboxdoerfer/fsearch/pull/769",
-          "state": "open",
-          "updated": "2026-12-23"
-        },
-        {
-          "number": 768,
-          "title": "time_utils: handle seconds in relative date ranges",
-          "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
-          "state": "open",
-          "updated": "2026-12-23"
         }
       ],
       "total": 2
@@ -6686,7 +6686,7 @@
           "title": "Fix: age difference between Jewish dates in a year without Adar I",
           "url": "https://github.com/fisharebest/webtrees/pull/5613",
           "state": "open",
-          "updated": "2026-12-30"
+          "updated": "2026-12-31"
         }
       ],
       "total": 1
