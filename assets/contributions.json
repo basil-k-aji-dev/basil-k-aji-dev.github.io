@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2027-01-01T04:57:38Z",
+  "generated": "2027-01-01T19:20:22Z",
   "excludes_own_repos": true,
-  "merged": 372,
-  "in_review": 321,
-  "repo_count": 306,
-  "all_prs_including_own": 784,
+  "merged": 387,
+  "in_review": 325,
+  "repo_count": 319,
+  "all_prs_including_own": 805,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -450,32 +450,32 @@
       "open": 10,
       "prs": [
         {
+          "number": 1047,
+          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
           "number": 1046,
           "title": "fix(instrumentation-cohere): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1046",
           "state": "open",
-          "updated": "2026-12-31"
+          "updated": "2027-01-01"
         },
         {
           "number": 1045,
           "title": "fix(instrumentation-bedrock): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1045",
           "state": "open",
-          "updated": "2026-12-31"
-        },
-        {
-          "number": 1047,
-          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
-          "state": "open",
-          "updated": "2026-12-29"
+          "updated": "2027-01-01"
         },
         {
           "number": 1043,
           "title": "fix(instrumentation-together): end the span with error status when a request fails",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1043",
           "state": "open",
-          "updated": "2026-12-29"
+          "updated": "2027-01-01"
         },
         {
           "number": 1048,
@@ -924,9 +924,16 @@
     },
     {
       "repo": "padrino/padrino-framework",
-      "merged": 3,
-      "open": 1,
+      "merged": 4,
+      "open": 0,
       "prs": [
+        {
+          "number": 2675,
+          "title": "Take mail_to options given with string keys",
+          "url": "https://github.com/padrino/padrino-framework/pull/2675",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
         {
           "number": 2674,
           "title": "Report 42 hours as 2 days in distance_of_time_in_words",
@@ -939,13 +946,6 @@
           "title": "Keep the options given to simple_format and word_wrap as they are",
           "url": "https://github.com/padrino/padrino-framework/pull/2673",
           "state": "merged",
-          "updated": "2026-12-28"
-        },
-        {
-          "number": 2675,
-          "title": "Take mail_to options given with string keys",
-          "url": "https://github.com/padrino/padrino-framework/pull/2675",
-          "state": "open",
           "updated": "2026-12-28"
         },
         {
@@ -1872,6 +1872,35 @@
       "total": 3
     },
     {
+      "repo": "Skardyy/mcat",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 137,
+          "title": "fix(markdownify): skip macos metadata files in tar archives",
+          "url": "https://github.com/Skardyy/mcat/pull/137",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 136,
+          "title": "fix(markdownify): accept csv rows of different widths",
+          "url": "https://github.com/Skardyy/mcat/pull/136",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 135,
+          "title": "fix(markdownify): keep the text of a link inside an odt table cell",
+          "url": "https://github.com/Skardyy/mcat/pull/135",
+          "state": "merged",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "Softmotions/ejdb",
       "merged": 3,
       "open": 0,
@@ -1925,6 +1954,35 @@
           "url": "https://github.com/Spenhouet/confluence-markdown-exporter/pull/394",
           "state": "merged",
           "updated": "2026-12-23"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "repo": "sunng87/handlebars-rust",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 835,
+          "title": "fix: put the caret of a template error segment under the reported column",
+          "url": "https://github.com/sunng87/handlebars-rust/pull/835",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 834,
+          "title": "fix: set @key to the index when iterating an array in each",
+          "url": "https://github.com/sunng87/handlebars-rust/pull/834",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 833,
+          "title": "fix: treat very small non-zero numbers as truthy",
+          "url": "https://github.com/sunng87/handlebars-rust/pull/833",
+          "state": "merged",
+          "updated": "2027-01-01"
         }
       ],
       "total": 3
@@ -2104,6 +2162,35 @@
       "total": 3
     },
     {
+      "repo": "air-verse/air",
+      "merged": 2,
+      "open": 1,
+      "prs": [
+        {
+          "number": 987,
+          "title": "fix: keep rerun_delay = 0 from the config file",
+          "url": "https://github.com/air-verse/air/pull/987",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 988,
+          "title": "fix: follow symlinked directories at startup when follow_symlink is set",
+          "url": "https://github.com/air-verse/air/pull/988",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 986,
+          "title": "fix: stop watch goroutines when the watcher channels close",
+          "url": "https://github.com/air-verse/air/pull/986",
+          "state": "merged",
+          "updated": "2026-12-30"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "carrierwaveuploader/carrierwave",
       "merged": 2,
       "open": 1,
@@ -2113,7 +2200,7 @@
           "title": "Accept endless and beginless ranges for size_range",
           "url": "https://github.com/carrierwaveuploader/carrierwave/pull/2833",
           "state": "open",
-          "updated": "2026-12-31"
+          "updated": "2027-01-01"
         },
         {
           "number": 2835,
@@ -2273,35 +2360,6 @@
           "url": "https://github.com/vi/websocat/pull/329",
           "state": "open",
           "updated": "2026-12-27"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "air-verse/air",
-      "merged": 1,
-      "open": 2,
-      "prs": [
-        {
-          "number": 986,
-          "title": "fix: stop watch goroutines when the watcher channels close",
-          "url": "https://github.com/air-verse/air/pull/986",
-          "state": "merged",
-          "updated": "2026-12-30"
-        },
-        {
-          "number": 988,
-          "title": "fix: follow symlinked directories at startup when follow_symlink is set",
-          "url": "https://github.com/air-verse/air/pull/988",
-          "state": "open",
-          "updated": "2026-12-30"
-        },
-        {
-          "number": 987,
-          "title": "fix: keep zero and false values set in the config file",
-          "url": "https://github.com/air-verse/air/pull/987",
-          "state": "open",
-          "updated": "2026-12-30"
         }
       ],
       "total": 3
@@ -2597,6 +2655,35 @@
       "total": 3
     },
     {
+      "repo": "cdgriffith/Box",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 442,
+          "title": "Keep box_intact_types inside lists of a frozen Box",
+          "url": "https://github.com/cdgriffith/Box/pull/442",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 441,
+          "title": "Keep shared references when deep copying a BoxList",
+          "url": "https://github.com/cdgriffith/Box/pull/441",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 440,
+          "title": "Fix BoxList.to_list() and to_yaml() with Boxes inside tuples",
+          "url": "https://github.com/cdgriffith/Box/pull/440",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "conwnet/github1s",
       "merged": 0,
       "open": 3,
@@ -2693,7 +2780,7 @@
           "title": "Normalise the sign of etl::ratio",
           "url": "https://github.com/ETLCPP/etl/pull/1732",
           "state": "open",
-          "updated": "2026-12-31"
+          "updated": "2027-01-01"
         },
         {
           "number": 1733,
@@ -3061,6 +3148,35 @@
       "total": 3
     },
     {
+      "repo": "olekukonko/tablewriter",
+      "merged": 0,
+      "open": 3,
+      "prs": [
+        {
+          "number": 554,
+          "title": "fix(markdown): keep the caption out of the table",
+          "url": "https://github.com/olekukonko/tablewriter/pull/554",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 553,
+          "title": "fix(twwidth): stop the editorconfig search at root = true",
+          "url": "https://github.com/olekukonko/tablewriter/pull/553",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 552,
+          "title": "fix(wrap): split long words that contain no-break spaces",
+          "url": "https://github.com/olekukonko/tablewriter/pull/552",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "Permify/permify",
       "merged": 0,
       "open": 3,
@@ -3235,35 +3351,6 @@
       "total": 3
     },
     {
-      "repo": "Skardyy/mcat",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 137,
-          "title": "fix(markdownify): skip macos metadata files in tar archives",
-          "url": "https://github.com/Skardyy/mcat/pull/137",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 136,
-          "title": "fix(markdownify): accept csv rows of different widths",
-          "url": "https://github.com/Skardyy/mcat/pull/136",
-          "state": "open",
-          "updated": "2026-12-26"
-        },
-        {
-          "number": 135,
-          "title": "fix(markdownify): keep the text of a link inside an odt table cell",
-          "url": "https://github.com/Skardyy/mcat/pull/135",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "smtp4dev/smtp4dev",
       "merged": 0,
       "open": 3,
@@ -3322,35 +3409,6 @@
       "total": 3
     },
     {
-      "repo": "sunng87/handlebars-rust",
-      "merged": 0,
-      "open": 3,
-      "prs": [
-        {
-          "number": 835,
-          "title": "fix: put the caret of a template error segment under the reported column",
-          "url": "https://github.com/sunng87/handlebars-rust/pull/835",
-          "state": "open",
-          "updated": "2027-01-01"
-        },
-        {
-          "number": 834,
-          "title": "fix: set @key to the index when iterating an array in each",
-          "url": "https://github.com/sunng87/handlebars-rust/pull/834",
-          "state": "open",
-          "updated": "2027-01-01"
-        },
-        {
-          "number": 833,
-          "title": "fix: treat very small non-zero numbers as truthy",
-          "url": "https://github.com/sunng87/handlebars-rust/pull/833",
-          "state": "open",
-          "updated": "2027-01-01"
-        }
-      ],
-      "total": 3
-    },
-    {
       "repo": "thomaspoignant/go-feature-flag",
       "merged": 0,
       "open": 3,
@@ -3360,7 +3418,7 @@
           "title": "fix(core): evaluate int64 variations when an int is expected",
           "url": "https://github.com/thomaspoignant/go-feature-flag/pull/6794",
           "state": "open",
-          "updated": "2026-12-30"
+          "updated": "2027-01-01"
         },
         {
           "number": 6796,
@@ -3542,6 +3600,28 @@
           "url": "https://github.com/activeadmin/activeadmin/pull/9186",
           "state": "merged",
           "updated": "2026-12-28"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "activeadmin/arbre",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 770,
+          "title": "Accept symbols in `find_by_tag` and `find_by_class` methods",
+          "url": "https://github.com/activeadmin/arbre/pull/770",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 769,
+          "title": "Accept symbols in ClassList and space-separated names in `remove_class`",
+          "url": "https://github.com/activeadmin/arbre/pull/769",
+          "state": "merged",
+          "updated": "2027-01-01"
         }
       ],
       "total": 2
@@ -4449,6 +4529,28 @@
       "total": 2
     },
     {
+      "repo": "sadmann7/diceui",
+      "merged": 2,
+      "open": 0,
+      "prs": [
+        {
+          "number": 559,
+          "title": "fix(tags-input): count only new values against max on paste",
+          "url": "https://github.com/sadmann7/diceui/pull/559",
+          "state": "merged",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 558,
+          "title": "fix(tags-input): ignore whitespace only input",
+          "url": "https://github.com/sadmann7/diceui/pull/558",
+          "state": "merged",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "schemathesis/schemathesis",
       "merged": 2,
       "open": 0,
@@ -4630,17 +4732,17 @@
       "open": 1,
       "prs": [
         {
-          "number": 768,
-          "title": "time_utils: handle seconds in relative date ranges",
-          "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
-          "state": "merged",
-          "updated": "2026-12-31"
-        },
-        {
           "number": 769,
           "title": "time_utils: reset the DST flag when computing the start of a date range",
           "url": "https://github.com/cboxdoerfer/fsearch/pull/769",
           "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 768,
+          "title": "time_utils: handle seconds in relative date ranges",
+          "url": "https://github.com/cboxdoerfer/fsearch/pull/768",
+          "state": "merged",
           "updated": "2026-12-31"
         }
       ],
@@ -4806,18 +4908,18 @@
       "open": 1,
       "prs": [
         {
+          "number": 18442,
+          "title": "Fix a crash on a missing --plugin file",
+          "url": "https://github.com/vimeo/psalm/pull/18442",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
           "number": 18441,
           "title": "Fix a crash on an unknown --report file extension",
           "url": "https://github.com/vimeo/psalm/pull/18441",
           "state": "merged",
           "updated": "2026-12-27"
-        },
-        {
-          "number": 18442,
-          "title": "Fix a crash on a missing --plugin file",
-          "url": "https://github.com/vimeo/psalm/pull/18442",
-          "state": "open",
-          "updated": "2026-12-26"
         }
       ],
       "total": 2
@@ -4840,28 +4942,6 @@
           "url": "https://github.com/0no-co/gql.tada/pull/633",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "activeadmin/arbre",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 770,
-          "title": "Accept symbols in find_by_tag and find_by_class",
-          "url": "https://github.com/activeadmin/arbre/pull/770",
-          "state": "open",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 769,
-          "title": "Make remove_class accept symbols and space-separated names",
-          "url": "https://github.com/activeadmin/arbre/pull/769",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 2
@@ -4950,6 +5030,28 @@
           "url": "https://github.com/danger/danger/pull/1602",
           "state": "open",
           "updated": "2026-12-28"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "dgilland/pydash",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 640,
+          "title": "fix(strings): do not group digits of non-finite numbers in number_format",
+          "url": "https://github.com/dgilland/pydash/pull/640",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 639,
+          "title": "fix(predicates): compare bytes as whole values in is_match",
+          "url": "https://github.com/dgilland/pydash/pull/639",
+          "state": "open",
+          "updated": "2027-01-01"
         }
       ],
       "total": 2
@@ -5065,23 +5167,23 @@
       "total": 2
     },
     {
-      "repo": "gperftools/gperftools",
+      "repo": "gookit/color",
       "merged": 0,
       "open": 2,
       "prs": [
         {
-          "number": 1661,
-          "title": "Remove old heap profiles with readdir instead of glob",
-          "url": "https://github.com/gperftools/gperftools/pull/1661",
+          "number": 199,
+          "title": "fix(convert): keep dark gray when converting 256 colors to basic",
+          "url": "https://github.com/gookit/color/pull/199",
           "state": "open",
-          "updated": "2026-12-28"
+          "updated": "2027-01-01"
         },
         {
-          "number": 1660,
-          "title": "Do not stop reading /proc/self/maps at a line longer than 1024 bytes",
-          "url": "https://github.com/gperftools/gperftools/pull/1660",
+          "number": 198,
+          "title": "fix: copy options in SetOpts so styles do not share them",
+          "url": "https://github.com/gookit/color/pull/198",
           "state": "open",
-          "updated": "2026-12-28"
+          "updated": "2027-01-01"
         }
       ],
       "total": 2
@@ -5351,6 +5453,28 @@
       "total": 2
     },
     {
+      "repo": "oklog/ulid",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 144,
+          "title": "fix: keep trailing zeros in default ULID time format",
+          "url": "https://github.com/oklog/ulid/pull/144",
+          "state": "open",
+          "updated": "2027-01-01"
+        },
+        {
+          "number": 143,
+          "title": "fix: print correct milliseconds for ULIDs after year 2262",
+          "url": "https://github.com/oklog/ulid/pull/143",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "open-source-parsers/jsoncpp",
       "merged": 0,
       "open": 2,
@@ -5500,28 +5624,6 @@
           "url": "https://github.com/ruby-concurrency/concurrent-ruby/pull/1142",
           "state": "open",
           "updated": "2026-12-22"
-        }
-      ],
-      "total": 2
-    },
-    {
-      "repo": "sadmann7/diceui",
-      "merged": 0,
-      "open": 2,
-      "prs": [
-        {
-          "number": 559,
-          "title": "fix(tags-input): count only new values against max on paste",
-          "url": "https://github.com/sadmann7/diceui/pull/559",
-          "state": "open",
-          "updated": "2026-12-24"
-        },
-        {
-          "number": 558,
-          "title": "fix(tags-input): ignore whitespace only input",
-          "url": "https://github.com/sadmann7/diceui/pull/558",
-          "state": "open",
-          "updated": "2026-12-24"
         }
       ],
       "total": 2
@@ -5837,6 +5939,21 @@
       "total": 1
     },
     {
+      "repo": "briandunn/flatware",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 134,
+          "title": "Count minutes in the persisted run time when balancing jobs",
+          "url": "https://github.com/briandunn/flatware/pull/134",
+          "state": "merged",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "browsh-org/browsh",
       "merged": 1,
       "open": 0,
@@ -6072,6 +6189,21 @@
           "url": "https://github.com/go-pkgz/auth/pull/396",
           "state": "merged",
           "updated": "2026-12-26"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "gperftools/gperftools",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1660,
+          "title": "Do not stop reading /proc/self/maps at a long line",
+          "url": "https://github.com/gperftools/gperftools/pull/1660",
+          "state": "merged",
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
@@ -6317,6 +6449,21 @@
       "total": 1
     },
     {
+      "repo": "scipopt/PySCIPOpt",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 1305,
+          "title": "fix: keep the output file when structured_optimization_trace is rejected",
+          "url": "https://github.com/scipopt/PySCIPOpt/pull/1305",
+          "state": "merged",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "shirou/gopsutil",
       "merged": 1,
       "open": 0,
@@ -6482,6 +6629,21 @@
       "total": 1
     },
     {
+      "repo": "alecthomas/kong",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 751,
+          "title": "fix: allocate pointer elements before decoding",
+          "url": "https://github.com/alecthomas/kong/pull/751",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "alecthomas/participle",
       "merged": 0,
       "open": 1,
@@ -6572,16 +6734,16 @@
       "total": 1
     },
     {
-      "repo": "briandunn/flatware",
+      "repo": "briandowns/spinner",
       "merged": 0,
       "open": 1,
       "prs": [
         {
-          "number": 134,
-          "title": "Count minutes in the persisted run time when balancing jobs",
-          "url": "https://github.com/briandunn/flatware/pull/134",
+          "number": 187,
+          "title": "fix: read terminal width from the spinner's output file",
+          "url": "https://github.com/briandowns/spinner/pull/187",
           "state": "open",
-          "updated": "2026-12-27"
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
@@ -6647,6 +6809,21 @@
       "total": 1
     },
     {
+      "repo": "dustin/go-humanize",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 214,
+          "title": "Honor FtoaWithDigits limits above six decimals",
+          "url": "https://github.com/dustin/go-humanize/pull/214",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "ebkr/r2modmanPlus",
       "merged": 0,
       "open": 1,
@@ -6677,21 +6854,6 @@
       "total": 1
     },
     {
-      "repo": "gaogaotiantian/viztracer",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 777,
-          "title": "Make --quiet apply to --combine and --align_combine",
-          "url": "https://github.com/gaogaotiantian/viztracer/pull/777",
-          "state": "open",
-          "updated": "2026-12-30"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "ghostfolio/ghostfolio",
       "merged": 0,
       "open": 1,
@@ -6716,7 +6878,7 @@
           "title": "fix(hmsl): accept a decrypt mapping file without names",
           "url": "https://github.com/GitGuardian/ggshield/pull/1831",
           "state": "open",
-          "updated": "2026-12-30"
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
@@ -6812,6 +6974,21 @@
       "total": 1
     },
     {
+      "repo": "jd/tenacity",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 826,
+          "title": "fix: do not reraise an unrelated outer exception for TryAgain",
+          "url": "https://github.com/jd/tenacity/pull/826",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "kimai/kimai",
       "merged": 0,
       "open": 1,
@@ -6882,6 +7059,21 @@
           "url": "https://github.com/MagicStack/asyncpg/pull/1420",
           "state": "open",
           "updated": "2026-12-22"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "martinblech/xmltodict",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 483,
+          "title": "fix(unparse): emit each comment in an iterable",
+          "url": "https://github.com/martinblech/xmltodict/pull/483",
+          "state": "open",
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
@@ -7082,6 +7274,36 @@
       "total": 1
     },
     {
+      "repo": "pytoolz/toolz",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 692,
+          "title": "Fix tail and last on defaultdict and Counter in Python 3.12+",
+          "url": "https://github.com/pytoolz/toolz/pull/692",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "r1chardj0n3s/parse",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 354,
+          "title": "Keep the leading underscore of a custom type name",
+          "url": "https://github.com/r1chardj0n3s/parse/pull/354",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "run-llama/llama_index",
       "merged": 0,
       "open": 1,
@@ -7122,21 +7344,6 @@
           "url": "https://github.com/sbdchd/squawk/pull/1560",
           "state": "open",
           "updated": "2026-12-25"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "scipopt/PySCIPOpt",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 1305,
-          "title": "fix: keep the output file when structured_optimization_trace is rejected",
-          "url": "https://github.com/scipopt/PySCIPOpt/pull/1305",
-          "state": "open",
-          "updated": "2026-12-22"
         }
       ],
       "total": 1
@@ -7187,6 +7394,21 @@
       "total": 1
     },
     {
+      "repo": "shopspring/decimal",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 508,
+          "title": "fix: NewFromBigFloat hangs on huge exponents",
+          "url": "https://github.com/shopspring/decimal/pull/508",
+          "state": "open",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "soutaro/steep",
       "merged": 0,
       "open": 1,
@@ -7197,6 +7419,21 @@
           "url": "https://github.com/soutaro/steep/pull/2410",
           "state": "open",
           "updated": "2026-12-26"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "repo": "Suor/funcy",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 267,
+          "title": "Fix IndexError in cache() when threads expire entries concurrently",
+          "url": "https://github.com/Suor/funcy/pull/267",
+          "state": "open",
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
@@ -7226,7 +7463,7 @@
           "title": "\ud83d\udc1b fix: detect Bamboo in shell tasks",
           "url": "https://github.com/tox-dev/tox/pull/4811",
           "state": "open",
-          "updated": "2026-12-22"
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
