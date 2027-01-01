@@ -1,10 +1,10 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2026-12-31T19:23:35Z",
+  "generated": "2027-01-01T04:57:38Z",
   "excludes_own_repos": true,
-  "merged": 371,
-  "in_review": 323,
-  "repo_count": 307,
+  "merged": 372,
+  "in_review": 321,
+  "repo_count": 306,
   "all_prs_including_own": 784,
   "repos": [
     {
@@ -2689,16 +2689,16 @@
       "open": 3,
       "prs": [
         {
-          "number": 1733,
-          "title": "Fix etl::to_sentence_case overflowing on an empty string",
-          "url": "https://github.com/ETLCPP/etl/pull/1733",
-          "state": "open",
-          "updated": "2026-12-29"
-        },
-        {
           "number": 1732,
           "title": "Normalise the sign of etl::ratio",
           "url": "https://github.com/ETLCPP/etl/pull/1732",
+          "state": "open",
+          "updated": "2026-12-31"
+        },
+        {
+          "number": 1733,
+          "title": "Fix etl::to_sentence_case overflowing on an empty string",
+          "url": "https://github.com/ETLCPP/etl/pull/1733",
           "state": "open",
           "updated": "2026-12-29"
         },
@@ -3331,21 +3331,21 @@
           "title": "fix: put the caret of a template error segment under the reported column",
           "url": "https://github.com/sunng87/handlebars-rust/pull/835",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2027-01-01"
         },
         {
           "number": 834,
           "title": "fix: set @key to the index when iterating an array in each",
           "url": "https://github.com/sunng87/handlebars-rust/pull/834",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2027-01-01"
         },
         {
           "number": 833,
           "title": "fix: treat very small non-zero numbers as truthy",
           "url": "https://github.com/sunng87/handlebars-rust/pull/833",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2027-01-01"
         }
       ],
       "total": 3
@@ -6002,6 +6002,21 @@
       "total": 1
     },
     {
+      "repo": "ericblade/quagga2",
+      "merged": 1,
+      "open": 0,
+      "prs": [
+        {
+          "number": 751,
+          "title": "fix(i2of5): decode correctly with normalizeBarSpaceWidth",
+          "url": "https://github.com/ericblade/quagga2/pull/751",
+          "state": "merged",
+          "updated": "2027-01-01"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "freelensapp/freelens",
       "merged": 1,
       "open": 0,
@@ -6482,21 +6497,6 @@
       "total": 1
     },
     {
-      "repo": "ankane/pretender",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 70,
-          "title": "Keep a private or protected current_user private",
-          "url": "https://github.com/ankane/pretender/pull/70",
-          "state": "open",
-          "updated": "2026-12-26"
-        }
-      ],
-      "total": 1
-    },
-    {
       "repo": "audiobookshelf/audiobookshelf",
       "merged": 0,
       "open": 1,
@@ -6657,21 +6657,6 @@
           "url": "https://github.com/ebkr/r2modmanPlus/pull/2351",
           "state": "open",
           "updated": "2026-12-25"
-        }
-      ],
-      "total": 1
-    },
-    {
-      "repo": "ericblade/quagga2",
-      "merged": 0,
-      "open": 1,
-      "prs": [
-        {
-          "number": 751,
-          "title": "fix(i2of5): decode correctly with normalizeBarSpaceWidth",
-          "url": "https://github.com/ericblade/quagga2/pull/751",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 1
@@ -7016,7 +7001,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2026-12-31"
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
