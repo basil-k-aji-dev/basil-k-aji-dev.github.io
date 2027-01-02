@@ -1,11 +1,11 @@
 {
   "user": "basil-k-aji-dev",
-  "generated": "2027-01-01T19:20:22Z",
+  "generated": "2027-01-02T04:29:47Z",
   "excludes_own_repos": true,
-  "merged": 387,
-  "in_review": 325,
-  "repo_count": 319,
-  "all_prs_including_own": 805,
+  "merged": 388,
+  "in_review": 329,
+  "repo_count": 322,
+  "all_prs_including_own": 810,
   "repos": [
     {
       "repo": "openlit/openlit",
@@ -450,23 +450,23 @@
       "open": 10,
       "prs": [
         {
-          "number": 1047,
-          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
-          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
-          "state": "open",
-          "updated": "2027-01-01"
-        },
-        {
           "number": 1046,
           "title": "fix(instrumentation-cohere): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1046",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         },
         {
           "number": 1045,
           "title": "fix(instrumentation-bedrock): pass streamed response chunks through to the caller",
           "url": "https://github.com/traceloop/openllmetry-js/pull/1045",
+          "state": "open",
+          "updated": "2027-01-02"
+        },
+        {
+          "number": 1047,
+          "title": "fix(instrumentation-openai): end the span with error status when a request fails",
+          "url": "https://github.com/traceloop/openllmetry-js/pull/1047",
           "state": "open",
           "updated": "2027-01-01"
         },
@@ -2104,6 +2104,35 @@
       "total": 3
     },
     {
+      "repo": "vi/websocat",
+      "merged": 3,
+      "open": 0,
+      "prs": [
+        {
+          "number": 329,
+          "title": "Reject packets that do not fit the length-prefix header",
+          "url": "https://github.com/vi/websocat/pull/329",
+          "state": "merged",
+          "updated": "2027-01-02"
+        },
+        {
+          "number": 328,
+          "title": "Treat CR as whitespace in the jsonrpc parser",
+          "url": "https://github.com/vi/websocat/pull/328",
+          "state": "merged",
+          "updated": "2026-12-27"
+        },
+        {
+          "number": 327,
+          "title": "Keep sending a long unfinished last line in line2msg at EOF",
+          "url": "https://github.com/vi/websocat/pull/327",
+          "state": "merged",
+          "updated": "2026-12-27"
+        }
+      ],
+      "total": 3
+    },
+    {
       "repo": "voku/anti-xss",
       "merged": 3,
       "open": 0,
@@ -2331,35 +2360,6 @@
           "url": "https://github.com/vega/ts-json-schema-generator/pull/2585",
           "state": "open",
           "updated": "2026-12-08"
-        }
-      ],
-      "total": 3
-    },
-    {
-      "repo": "vi/websocat",
-      "merged": 2,
-      "open": 1,
-      "prs": [
-        {
-          "number": 328,
-          "title": "Treat CR as whitespace in the jsonrpc parser",
-          "url": "https://github.com/vi/websocat/pull/328",
-          "state": "merged",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 327,
-          "title": "Keep sending a long unfinished last line in line2msg at EOF",
-          "url": "https://github.com/vi/websocat/pull/327",
-          "state": "merged",
-          "updated": "2026-12-27"
-        },
-        {
-          "number": 329,
-          "title": "Reject packets that do not fit the length-prefix header",
-          "url": "https://github.com/vi/websocat/pull/329",
-          "state": "open",
-          "updated": "2026-12-27"
         }
       ],
       "total": 3
@@ -2664,21 +2664,21 @@
           "title": "Keep box_intact_types inside lists of a frozen Box",
           "url": "https://github.com/cdgriffith/Box/pull/442",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         },
         {
           "number": 441,
           "title": "Keep shared references when deep copying a BoxList",
           "url": "https://github.com/cdgriffith/Box/pull/441",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         },
         {
           "number": 440,
           "title": "Fix BoxList.to_list() and to_yaml() with Boxes inside tuples",
           "url": "https://github.com/cdgriffith/Box/pull/440",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         }
       ],
       "total": 3
@@ -2780,7 +2780,7 @@
           "title": "Normalise the sign of etl::ratio",
           "url": "https://github.com/ETLCPP/etl/pull/1732",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         },
         {
           "number": 1733,
@@ -5189,6 +5189,28 @@
       "total": 2
     },
     {
+      "repo": "gookit/validate",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 446,
+          "title": "fix: write an integer rule argument as a number for a string parameter",
+          "url": "https://github.com/gookit/validate/pull/446",
+          "state": "open",
+          "updated": "2027-01-02"
+        },
+        {
+          "number": 445,
+          "title": "fix: don't panic when rule_one_of gets a value of another type",
+          "url": "https://github.com/gookit/validate/pull/445",
+          "state": "open",
+          "updated": "2027-01-02"
+        }
+      ],
+      "total": 2
+    },
+    {
       "repo": "graphql-rust/juniper",
       "merged": 0,
       "open": 2,
@@ -5602,6 +5624,28 @@
           "url": "https://github.com/react-native-datetimepicker/datetimepicker/pull/1083",
           "state": "open",
           "updated": "2026-12-11"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "repo": "rs/zerolog",
+      "merged": 0,
+      "open": 2,
+      "prs": [
+        {
+          "number": 905,
+          "title": "fix(console): apply TimeFormat to CBOR timestamps",
+          "url": "https://github.com/rs/zerolog/pull/905",
+          "state": "open",
+          "updated": "2027-01-02"
+        },
+        {
+          "number": 904,
+          "title": "fix(cbor): preserve log events with an empty MAC address",
+          "url": "https://github.com/rs/zerolog/pull/904",
+          "state": "open",
+          "updated": "2027-01-02"
         }
       ],
       "total": 2
@@ -6764,6 +6808,21 @@
       "total": 1
     },
     {
+      "repo": "chardet/chardet",
+      "merged": 0,
+      "open": 1,
+      "prs": [
+        {
+          "number": 555,
+          "title": "Treat a trailing Ctrl-Z as end of file, not binary",
+          "url": "https://github.com/chardet/chardet/pull/555",
+          "state": "open",
+          "updated": "2027-01-02"
+        }
+      ],
+      "total": 1
+    },
+    {
       "repo": "chroma-core/chroma",
       "merged": 0,
       "open": 1,
@@ -6983,7 +7042,7 @@
           "title": "fix: do not reraise an unrelated outer exception for TryAgain",
           "url": "https://github.com/jd/tenacity/pull/826",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         }
       ],
       "total": 1
@@ -7193,7 +7252,7 @@
           "title": "fix(api): keep merged runner override lists in a deterministic order",
           "url": "https://github.com/padok-team/burrito/pull/1246",
           "state": "open",
-          "updated": "2027-01-01"
+          "updated": "2027-01-02"
         }
       ],
       "total": 1
@@ -7208,7 +7267,7 @@
           "title": "Accept an uppercase 0X hex prefix in parse_int",
           "url": "https://github.com/patroni/patroni/pull/3897",
           "state": "open",
-          "updated": "2026-12-26"
+          "updated": "2027-01-01"
         }
       ],
       "total": 1
